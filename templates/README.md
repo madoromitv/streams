@@ -16,7 +16,6 @@ Reusable templates for clips, Shorts and Lore videos. Text and scripts only: ren
 ## Lore videos
 - **[lore/lore-script-template.md](lore/lore-script-template.md):**
   - **What:** script template for long-form Lore videos
-  - **Note:** added in PR #1
 - **[lore/after-effects/](lore/after-effects/README.md):**
   - **What:** After Effects scripts that rebuild the intro, outro, chapter card and lower third as editable comps
 - **[lore/shorts-kit.md](lore/shorts-kit.md):**
