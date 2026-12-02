@@ -29,7 +29,7 @@ Site root: `https://madoromitv.github.io/streams/`
 | `assets/lore/` | Crystal, rune ring and fonts (Inter, GFS Baskerville; SIL OFL) used by the thumbnail maker | — |
 | `assets/icons/`, `assets/logo-gradient.svg` | Platform icons and logo | — |
 | `setup/streamerbot/` | Streamer.bot rebuild files (no secrets) | Import / paste into Streamer.bot, see below |
-| `madoromi-branding/` | Avatar, banners, offline screen, panels, thumbnail frame | uploaded to Twitch / YouTube / TikTok, not OBS |
+| `madoromi-branding/` | Avatar, banners, offline screen, panels, thumbnail frame, Discord server icon | uploaded to Twitch / YouTube / TikTok, not OBS |
 | `madoromi-twitch/` | Emotes, sub and Bits badges, flair, Dreams points icon (see its README.txt) | uploaded to Twitch |
 | `madoromi-youtube/` | Watermark, live thumbnail, membership badges and emoji | uploaded to YouTube |
 
