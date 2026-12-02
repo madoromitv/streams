@@ -25,9 +25,9 @@ Site root: `https://madoromitv.github.io/streams/`
 | `tools/thumbnail.html` | YouTube thumbnail maker for long-form (MadoromiTV Lore style): drop a screenshot, type 2 lines, download a 1280 × 720 JPG | open https://madoromitv.github.io/streams/tools/thumbnail.html |
 | `tools/short-frame.html` | Shorts frame maker: 1080 × 1920 frame with hook text on top and a transparent 16:9 window for the clip | open https://madoromitv.github.io/streams/tools/short-frame.html |
 | `templates/lore/lore-script-template.md` | Lore video script template: hook, intro sting, chapters, outro in Voice / Visuals tables, plus recording, editing and publishing notes. Copy it per video. | not OBS |
+| `templates/` (other) | Vertical clip template, Lore After Effects scripts, Lore Shorts kit; index in `templates/README.md` | not OBS |
 | `assets/lore/` | Crystal, rune ring and fonts (Inter, GFS Baskerville; SIL OFL) used by the thumbnail maker | — |
 | `assets/icons/`, `assets/logo-gradient.svg` | Platform icons and logo | — |
-| `templates/` | Clip, Lore and Shorts templates: vertical clip layout, Lore After Effects scripts, Shorts kit (see templates/README.md) | not used in OBS |
 | `setup/streamerbot/` | Streamer.bot rebuild files (no secrets) | Import / paste into Streamer.bot, see below |
 | `madoromi-branding/` | Avatar, banners, offline screen, panels, thumbnail frame | uploaded to Twitch / YouTube / TikTok, not OBS |
 | `madoromi-twitch/` | Emotes, sub and Bits badges, flair, Dreams points icon (see its README.txt) | uploaded to Twitch |
