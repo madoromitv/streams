@@ -13,7 +13,7 @@
 ## Scripts
 | # | File | Game | Status |
 |---|---|---|---|
-| 1 | [ff9-every-character.md](ff9-every-character.md) | Final Fantasy IX | Drafted, waiting for review |
+| 1 | [ff9-every-character.md](ff9-every-character.md) | Final Fantasy IX | Approved, ready to record |
 | 2 | [danganronpa-beautiful-tragedy.md](danganronpa-beautiful-tragedy.md) | Danganronpa | Voice recorded, 2 fix-ups |
 | 3 | [fma-equivalent-exchange.md](fma-equivalent-exchange.md) | Fullmetal Alchemist: Brotherhood | Voice recorded, 1 fix-up |
 | 4 | [kh-light-in-the-darkness.md](kh-light-in-the-darkness.md) | Kingdom Hearts | Voice recorded, 1 fix-up |

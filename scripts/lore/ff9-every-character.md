@@ -36,7 +36,7 @@
 - **The one question this video answers:** why does every character in FF IX feel like a different answer to the same question, "what does it mean to be alive?"
 - **Status:**
   - [x] Script drafted (Claude)
-  - [ ] Script approved (you)
+  - [x] Script approved (you), 3 Dec 2026
   - [ ] Voice recorded
   - [ ] Edit locked
   - [ ] Published
