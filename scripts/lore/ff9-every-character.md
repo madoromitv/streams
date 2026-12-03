@@ -29,7 +29,7 @@
 - **Game:** Final Fantasy IX (2000)
 - **Topic:** every main character, their identity, their struggle, their one word, and why it matters to the story
 - **Working title:** Final Fantasy IX: The Meaning of Every Character
-- **Target length:** about 28 to 32 min · about 4,000 spoken words at 140 per minute
+- **Target length:** about 20 to 25 min · about 2,800 spoken words at 140 per minute, plus music pauses
   - **Option:** split into two videos after Chapter III if it runs long (Part 1: world, Zidane, Vivi, Quina · Part 2: the rest)
 - **Spoilers:** full, the whole game including the ending
 - **The one question this video answers:** why does every character in FF IX feel like a different answer to the same question, "what does it mean to be alive?"
