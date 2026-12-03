@@ -11,7 +11,7 @@
 - [Export preset](#export-preset)
 
 ## Files
-Kept in the private `vertical-clip-template` folder, not in this repo:
+Kept in `B:\MADOROMI\clips-vertical\vertical-clip-template` on the streaming PC, not in this repo:
 - **clip-bg-v.png:** mist background, full frame
 - **clip-frame-v.png:** transparent overlay with the logo, the two gradient lines and the socials pill
 - **clip-GUIDE-v.png:** safe-zone guide (red = covered by app buttons and captions)

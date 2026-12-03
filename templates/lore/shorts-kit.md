@@ -19,7 +19,7 @@ How to cut a 1080 × 1920 Short from a Lore video.
 - **End:** "Watch the full video, linked below" card
 
 ## Kit files
-Kept in the private `MadoromiLore_Shorts` folder, not in this repo:
+Kept in `B:\MADOROMI\Lore\MadoromiLore_Shorts` on the streaming PC, not in this repo:
 - **progress-bar-30s / 45s / 60s.mov:** transparent, full frame. Pick the one that matches the Short, or stretch it with Speed/Duration.
 - **end-card.mov:** 2.5 s, transparent, over the last 2.5 s
 - **example-short.jpg:** a finished frame
@@ -49,7 +49,7 @@ Kept in the private `MadoromiLore_Shorts` folder, not in this repo:
 - **Auto captions:** Window › Text › Transcribe sequence › Create captions, then save the style as a Track Style "MDR Captions"
 
 ## Music
-Five original loops, 96 s each, mixed at about −26 LUFS (private, not in this repo):
+Five original loops, 96 s each, mixed at about −26 LUFS. WAV and MP3 are in `B:\MADOROMI\Lore\MadoromiLore_Extras\music`, not in this repo:
 - **01 Drift:** calm harp, default narration bed
 - **02 Lumen:** bright arpeggios for reveals and places
 - **03 Fading Memory:** slow keys for sad beats
