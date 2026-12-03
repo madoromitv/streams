@@ -59,6 +59,7 @@ Index: [`templates/README.md`](templates/README.md)
 | `templates/lore/lore-script-template.md` | Lore video script template; copy it per video |
 | `templates/lore/after-effects/` | After Effects scripts for the Lore intro, outro, chapter card and lower third |
 | `templates/lore/shorts-kit.md` | Lore Shorts layout, Premiere setup and caption style |
+| `scripts/lore/` | Finished lore scripts and the video roadmap ([index](scripts/lore/README.md)) |
 
 Renders, music and kit images for these stay private on B:\MADOROMI, not in this repo.
 
