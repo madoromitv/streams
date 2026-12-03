@@ -16,6 +16,7 @@
   - [Outro](#outro)
 - [3. Fix-ups before the edit](#3-fix-ups-before-the-edit)
 - [4. Publishing checklist](#4-publishing-checklist)
+- [5. Graphics](#5-graphics)
 
 ---
 
@@ -134,3 +135,33 @@
 - **Spoiler warning:** full game, including the final boss
 - **Tags:** Persona 5, Persona 5 Royal, Phantom Thieves, tatemae honne, analysis, explained
 - **Playlist:** MadoromiTV Lore · Persona
+
+---
+
+## 5. Graphics
+- **Folder:** `B:\MADOROMI\Lore\Graphics\p5\`
+- **Format:** QuickTime `.mov`, PNG codec with alpha, 1920×1080, 30 fps. Drop each one on the track above your footage; the transparent parts show the footage through.
+- **Title card:** `p5-01-title-card.mp4` is the same card over the Lore fog, ready to drop in; use the `.mov` instead to lay it over your own footage
+- **Reused from the Lore kit:** `MadoromiLore_Extras\overlays\subscribe-popup-alpha.mov` for the subscribe card, `MadoromiLore_AE\renders\lore-outro.mp4` for the end screen, `MadoromiLore_Extras\overlays\transition-alpha.mov` between chapters
+- **Game footage and stills:** everything else in the Visuals column is your own capture
+
+| # | File | Shows | When | Length |
+|---|---|---|---|---|
+| 1 | `p5-01-title-title-card.mov` | Title card · Take Your Heart | Clips 1 and 1_1 · title card | 8 s |
+| 2 | `p5-02-spoiler-spoiler.mov` | Spoiler card · Full spoilers ahead | Before clip 1_4 | 4 s |
+| 3 | `p5-03-quote-what-does-it-mean-to-be-free.mov` | Quote card · What does it mean to be free? | Clip 1_3 · last line | 5 s |
+| 4 | `p5-04-chapter-the-metaverse.mov` | Chapter card · The Metaverse | Clip 1_4 | 3.5 s |
+| 5 | `p5-05-lower-the-metaverse.mov` | Lower third · The Metaverse | Clip 1_5 | 6 s |
+| 6 | `p5-06-lower-palace.mov` | Lower third · Palace | Clip 1_5 | 6 s |
+| 7 | `p5-07-chapter-the-persona-and-the-mask.mov` | Chapter card · The Persona and the Mask | Clip 1_8 | 3.5 s |
+| 8 | `p5-08-duo-tatemae-honne.mov` | Word pair · 建前 tatemae · 本音 honne | Clip 1_11 · "Text on screen: 建前 tatemae · 本音 honne" | 6.5 s |
+| 9 | `p5-09-chapter-the-sins-of-society.mov` | Chapter card · The Sins of Society | Clip 1_13 | 3.5 s |
+| 10 | `p5-10-lower-suguru-kamoshida.mov` | Lower third · Suguru Kamoshida | Clip 1_15 | 6 s |
+| 11 | `p5-11-lower-ichiryusai-madarame.mov` | Lower third · Ichiryusai Madarame | Clip 1_15 | 6 s |
+| 12 | `p5-12-lower-junya-kaneshiro.mov` | Lower third · Junya Kaneshiro | Clip 1_16 | 6 s |
+| 13 | `p5-13-lower-kunikazu-okumura.mov` | Lower third · Kunikazu Okumura | Clip 1_17 | 6 s |
+| 14 | `p5-14-chapter-rebellion-and-the-confidant-system.mov` | Chapter card · Rebellion and the Confidant System | Clip 1_19 | 3.5 s |
+| 15 | `p5-15-lower-phantom-thieves.mov` | Lower third · Phantom Thieves | Clip 1_20 | 6 s |
+| 16 | `p5-16-chapter-the-true-treasure.mov` | Chapter card · The True Treasure | Clip 1_21 | 3.5 s |
+| 17 | `p5-17-lower-yaldabaoth.mov` | Lower third · Yaldabaoth | Clip 1_22 | 6 s |
+| 18 | `p5-18-quote-take-your-heart.mov` | Quote card · Take your heart. | Clip 1_22 · "So what does it mean to take your heart?" | 5 s |

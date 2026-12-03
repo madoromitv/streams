@@ -16,6 +16,7 @@
   - [Outro](#outro)
 - [3. Fix-ups before the edit](#3-fix-ups-before-the-edit)
 - [4. Publishing checklist](#4-publishing-checklist)
+- [5. Graphics](#5-graphics)
 
 ---
 
@@ -140,3 +141,32 @@ Facts in the recording that don't match the game. Re-record the line, or cut it.
 - **Spoiler warning:** full game, including the mastermind
 - **Tags:** Danganronpa, Trigger Happy Havoc, hope vs despair, analysis, explained, Junko Enoshima
 - **Playlist:** MadoromiTV Lore · Philosophy of Games
+
+---
+
+## 5. Graphics
+- **Folder:** `B:\MADOROMI\Lore\Graphics\danganronpa\`
+- **Format:** QuickTime `.mov`, PNG codec with alpha, 1920×1080, 30 fps. Drop each one on the track above your footage; the transparent parts show the footage through.
+- **Title card:** `danganronpa-01-title-card.mp4` is the same card over the Lore fog, ready to drop in; use the `.mov` instead to lay it over your own footage
+- **Reused from the Lore kit:** `MadoromiLore_Extras\overlays\subscribe-popup-alpha.mov` for the subscribe card, `MadoromiLore_AE\renders\lore-outro.mp4` for the end screen, `MadoromiLore_Extras\overlays\transition-alpha.mov` between chapters
+- **Game footage and stills:** everything else in the Visuals column is your own capture
+
+| # | File | Shows | When | Length |
+|---|---|---|---|---|
+| 1 | `danganronpa-01-title-title-card.mov` | Title card · Danganronpa | Clips 1 and 1_1 · title card | 8 s |
+| 2 | `danganronpa-02-spoiler-spoiler.mov` | Spoiler card · Full spoilers ahead | Before clip 1_5 | 4 s |
+| 3 | `danganronpa-03-quote-what-is-the-ultimate-expression-of-hope.mov` | Quote card · What is the ultimate expression of hope? | Clip 1_2 | 5 s |
+| 4 | `danganronpa-04-chapter-the-ultimate-paradox.mov` | Chapter card · The Ultimate Paradox | Clip 1_5 | 3.5 s |
+| 5 | `danganronpa-05-lower-hopes-peak-academy.mov` | Lower third · Hope's Peak Academy | Clip 1_6 | 6 s |
+| 6 | `danganronpa-06-quote-who-are-you-when-everything-you-are-is-s.mov` | Quote card · Who are you, when everything you are is stripped away? | Clip 1_8 | 6 s |
+| 7 | `danganronpa-07-chapter-the-class-trial.mov` | Chapter card · The Class Trial | Clip 1_9 | 3.5 s |
+| 8 | `danganronpa-08-lower-truth-bullets.mov` | Lower third · Truth Bullets | Clip 1_11 | 6 s |
+| 9 | `danganronpa-09-lower-monokuma.mov` | Lower third · Monokuma | Clip 1_12 | 6 s |
+| 10 | `danganronpa-10-quote-is-finding-the-truth-a-righteous-act-or-.mov` | Quote card · Is finding the truth a righteous act, or just another form of violence? | Clip 1_12 | 6 s |
+| 11 | `danganronpa-11-chapter-the-aesthetics-of-despair.mov` | Chapter card · The Aesthetics of Despair | Clip 1_13 | 3.5 s |
+| 12 | `danganronpa-12-lower-junko-enoshima.mov` | Lower third · Junko Enoshima | Clip 1_15 | 6 s |
+| 13 | `danganronpa-13-chapter-the-battle-of-ideologies.mov` | Chapter card · The Battle of Ideologies | Clip 1_16 | 3.5 s |
+| 14 | `danganronpa-14-lower-makoto-naegi.mov` | Lower third · Makoto Naegi | Clip 1_18 | 6 s |
+| 15 | `danganronpa-15-trio-hope-despair.mov` | Name card · Hope · Despair | Clips 1_17 and 1_18 | 5.5 s |
+| 16 | `danganronpa-16-chapter-the-ugly-truth-of-hope.mov` | Chapter card · The Ugly Truth of Hope | Clip 1_20 | 3.5 s |
+| 17 | `danganronpa-17-quote-hope-isnt-a-gift-its-a-weapon-and-one-we.mov` | Quote card · Hope isn't a gift. It's a weapon, and one we have to forge ourselves. | Clip 1_23 · last line | 6 s |

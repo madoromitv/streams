@@ -14,6 +14,7 @@
   - [IV · The Tapestry of Orsterra](#iv--the-tapestry-of-orsterra)
 - [3. Fix-ups before the edit](#3-fix-ups-before-the-edit)
 - [4. Publishing checklist](#4-publishing-checklist)
+- [5. Graphics](#5-graphics)
 
 ---
 
@@ -119,3 +120,42 @@
 - **Spoiler warning:** light, setups only
 - **Tags:** Octopath Traveler, HD-2D, Olberic, Primrose, Therion, analysis, explained
 - **Playlist:** MadoromiTV Lore · Philosophy of Games
+
+---
+
+## 5. Graphics
+- **Folder:** `B:\MADOROMI\Lore\Graphics\octopath\`
+- **Format:** QuickTime `.mov`, PNG codec with alpha, 1920×1080, 30 fps. Drop each one on the track above your footage; the transparent parts show the footage through.
+- **Title card:** `octopath-01-title-card.mp4` is the same card over the Lore fog, ready to drop in; use the `.mov` instead to lay it over your own footage
+- **Reused from the Lore kit:** `MadoromiLore_Extras\overlays\subscribe-popup-alpha.mov` for the subscribe card, `MadoromiLore_AE\renders\lore-outro.mp4` for the end screen, `MadoromiLore_Extras\overlays\transition-alpha.mov` between chapters
+- **Game footage and stills:** everything else in the Visuals column is your own capture
+
+| # | File | Shows | When | Length |
+|---|---|---|---|---|
+| 1 | `octopath-01-title-title-card.mov` | Title card · Eight Stories, One Journey | Clip 1 · title card | 8 s |
+| 2 | `octopath-02-spoiler-spoiler.mov` | Spoiler card · Light spoilers | Before clip 1_3 | 4 s |
+| 3 | `octopath-03-quote-what-does-it-mean-to-journey.mov` | Quote card · What does it mean to journey? | Clip 1_2 | 5 s |
+| 4 | `octopath-04-chapter-the-eight-burdens.mov` | Chapter card · The Eight Burdens | Clip 1_3 | 3.5 s |
+| 5 | `octopath-05-lower-olberic.mov` | Lower third · Olberic | Clip 1_4 | 6 s |
+| 6 | `octopath-06-lower-primrose.mov` | Lower third · Primrose | Clip 1_5 | 6 s |
+| 7 | `octopath-07-lower-tressa.mov` | Lower third · Tressa | Clip 1_6 | 6 s |
+| 8 | `octopath-08-lower-alfyn.mov` | Lower third · Alfyn | Clip 1_7 | 6 s |
+| 9 | `octopath-09-lower-cyrus.mov` | Lower third · Cyrus | Clip 1_8 | 6 s |
+| 10 | `octopath-10-lower-ophilia.mov` | Lower third · Ophilia | Clip 1_9 | 6 s |
+| 11 | `octopath-11-lower-therion.mov` | Lower third · Therion | Clip 1_10 | 6 s |
+| 12 | `octopath-12-lower-haanit.mov` | Lower third · H'aanit | Clip 1_11 | 6 s |
+| 13 | `octopath-13-chapter-the-paths-we-choose.mov` | Chapter card · The Paths We Choose | Clip 1_12 | 3.5 s |
+| 14 | `octopath-14-chapter-from-isolation-to-connection.mov` | Chapter card · From Isolation to Connection | Clip 1_14 | 3.5 s |
+| 15 | `octopath-15-lower-travel-banter.mov` | Lower third · Travel Banter | Clip 1_15 | 6 s |
+| 16 | `octopath-16-chapter-the-tapestry-of-orsterra.mov` | Chapter card · The Tapestry of Orsterra | Clip 1_18 | 3.5 s |
+| 17 | `octopath-17-lower-orsterra.mov` | Lower third · Orsterra | Clip 1_18 | 6 s |
+| 18 | `octopath-18-grid-eight-threads.mov` | Word grid · Eight threads | Clip 1_19 · "The eight portraits with their word underneath" | 8.5 s |
+| 19 | `octopath-19-word-olberic-honour.mov` | Word card · Olberic: Honour | Clip 1_19 · single word, if you cut portrait by portrait | 2.5 s |
+| 20 | `octopath-20-word-primrose-vengeance.mov` | Word card · Primrose: Vengeance | Clip 1_19 · single word, if you cut portrait by portrait | 2.5 s |
+| 21 | `octopath-21-word-tressa-curiosity.mov` | Word card · Tressa: Curiosity | Clip 1_19 · single word, if you cut portrait by portrait | 2.5 s |
+| 22 | `octopath-22-word-alfyn-compassion.mov` | Word card · Alfyn: Compassion | Clip 1_19 · single word, if you cut portrait by portrait | 2.5 s |
+| 23 | `octopath-23-word-cyrus-intellect.mov` | Word card · Cyrus: Intellect | Clip 1_19 · single word, if you cut portrait by portrait | 2.5 s |
+| 24 | `octopath-24-word-ophilia-faith.mov` | Word card · Ophilia: Faith | Clip 1_19 · single word, if you cut portrait by portrait | 2.5 s |
+| 25 | `octopath-25-word-therion-cunning.mov` | Word card · Therion: Cunning | Clip 1_19 · single word, if you cut portrait by portrait | 2.5 s |
+| 26 | `octopath-26-word-haanit-loyalty.mov` | Word card · H'aanit: Loyalty | Clip 1_19 · single word, if you cut portrait by portrait | 2.5 s |
+| 27 | `octopath-27-quote-our-stories-are-our-own-but-we-dont-have.mov` | Quote card · Our stories are our own, but we don't have to write them alone. | Clip 1_20 | 6 s |

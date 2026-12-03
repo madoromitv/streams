@@ -23,6 +23,8 @@
 
 Scripts 2 to 7 were rebuilt from recorded voiceover in B:\YouTube\Videos\In Progress (transcribed with Whisper, names corrected by hand).
 
+Every script ends with a **Graphics** section listing its on-screen animations (chapter cards, lower thirds, quote and word cards), saved in `B:\MADOROMI\Lore\Graphics\<video>\`. They're made with the [graphics renderer](../../templates/lore/graphics-renderer/README.md).
+
 ## Roadmap
 
 ### Final Fantasy IX series

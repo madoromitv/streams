@@ -15,6 +15,7 @@
   - [V · The Hero Is Us](#v--the-hero-is-us)
 - [3. Fix-ups before the edit](#3-fix-ups-before-the-edit)
 - [4. Publishing checklist](#4-publishing-checklist)
+- [5. Graphics](#5-graphics)
 
 ---
 
@@ -123,3 +124,33 @@
 - **Spoiler warning:** light, series premise
 - **Tags:** Trails, Legend of Heroes, Trails in the Sky, Trails from Zero, Trails of Cold Steel, Zemuria, analysis
 - **Playlist:** MadoromiTV Lore · Trails
+
+---
+
+## 5. Graphics
+- **Folder:** `B:\MADOROMI\Lore\Graphics\trails\`
+- **Format:** QuickTime `.mov`, PNG codec with alpha, 1920×1080, 30 fps. Drop each one on the track above your footage; the transparent parts show the footage through.
+- **Title card:** `trails-01-title-card.mp4` is the same card over the Lore fog, ready to drop in; use the `.mov` instead to lay it over your own footage
+- **Reused from the Lore kit:** `MadoromiLore_Extras\overlays\subscribe-popup-alpha.mov` for the subscribe card, `MadoromiLore_AE\renders\lore-outro.mp4` for the end screen, `MadoromiLore_Extras\overlays\transition-alpha.mov` between chapters
+- **Game footage and stills:** everything else in the Visuals column is your own capture
+
+| # | File | Shows | When | Length |
+|---|---|---|---|---|
+| 1 | `trails-01-title-title-card.mov` | Title card · The Weave of Destiny | Clip 1 · title card | 8 s |
+| 2 | `trails-02-spoiler-spoiler.mov` | Spoiler card · Light spoilers | Before clip 1_3 | 4 s |
+| 3 | `trails-03-quote-what-defines-a-hero.mov` | Quote card · What defines a hero? | Clip 1_1 | 5 s |
+| 4 | `trails-04-chapter-the-living-world-of-zemuria.mov` | Chapter card · The Living World of Zemuria | Clip 1_3 | 3.5 s |
+| 5 | `trails-05-lower-zemuria.mov` | Lower third · Zemuria | Clip 1_4 | 6 s |
+| 6 | `trails-06-lower-the-orbal-revolution.mov` | Lower third · The Orbal Revolution | Clip 1_4 | 6 s |
+| 7 | `trails-07-chapter-the-butterfly-effect-of-connection.mov` | Chapter card · The Butterfly Effect of Connection | Clip 1_5 | 3.5 s |
+| 8 | `trails-08-lower-the-bracer-guild.mov` | Lower third · The Bracer Guild | Clip 1_7 | 6 s |
+| 9 | `trails-09-lower-class-vii.mov` | Lower third · Class VII | Clip 1_7 | 6 s |
+| 10 | `trails-10-chapter-the-shadows-of-history.mov` | Chapter card · The Shadows of History | Clip 1_9 | 3.5 s |
+| 11 | `trails-11-lower-ouroboros.mov` | Lower third · Ouroboros | Clip 1_10 | 6 s |
+| 12 | `trails-12-trio-liberl-crossbell-erebonia.mov` | Name card · Liberl · Crossbell · Erebonia | Clip 1_12 · "Map highlighting Liberl → Crossbell → Erebonia" | 6.25 s |
+| 13 | `trails-13-chapter-the-burden-of-legacy-and-choice.mov` | Chapter card · The Burden of Legacy and Choice | Clip 1_13 | 3.5 s |
+| 14 | `trails-14-lower-estelle-bright.mov` | Lower third · Estelle Bright | Clip 1_14 | 6 s |
+| 15 | `trails-15-lower-lloyd-bannings.mov` | Lower third · Lloyd Bannings | Clip 1_14 | 6 s |
+| 16 | `trails-16-lower-rean-schwarzer.mov` | Lower third · Rean Schwarzer | Clip 1_14 | 6 s |
+| 17 | `trails-17-chapter-the-hero-is-us.mov` | Chapter card · The Hero Is Us | Clip 1_16 | 3.5 s |
+| 18 | `trails-18-quote-the-hero-is-us.mov` | Quote card · The hero is us. | Clip 1_17 · "Title text in gold" | 5 s |
