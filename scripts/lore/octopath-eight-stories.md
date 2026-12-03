@@ -22,7 +22,7 @@
 - **Title:** Eight Stories, One Journey
 - **Subtitle:** The lonely heart of Octopath Traveler
 - **Recorded voice:** about 6.5 min across 21 clips
-- **Music:** MadoromiTV's own Lore loops (royalty-free, no Content ID claims), saved in `B:\MADOROMI\Lore\Music`. The loop for each section is listed under its heading; duck it about 18 dB under the voice.
+- **Music:** MadoromiTV's own Lore loops (royalty-free, no Content ID claims), saved in `B:\MADOROMI\Lore\Music`. This video's own theme, **Eight Roads**, is in `B:\MADOROMI\Lore\Music\Themes` and plays in the hook and the final chapter (marked 🎵). The loop for each section is listed under its heading; duck it about 18 dB under the voice.
 - **Spoilers:** light (each traveller's setup, no endings)
 - **Status:**
   - [x] Voice recorded
@@ -48,7 +48,7 @@
 
 ### Hook
 
-- **Music:** Drift (calm) · `01-drift-calm.wav`
+- **Music:** 🎵 Theme · Eight Roads (folk harp) · `Themes\octopath-eight-roads.wav`
 
 | Clip | Voice | Visuals |
 |---|---|---|
@@ -93,7 +93,7 @@
 
 ### IV · The Tapestry of Orsterra
 
-- **Music:** Lumen (wonder) · `02-lumen-wonder.wav`
+- **Music:** 🎵 Theme · Eight Roads · `Themes\octopath-eight-roads.wav`, fading in under the chapter card (use instead of: Lumen (wonder) · `02-lumen-wonder.wav`)
 
 | Clip | Voice | Visuals |
 |---|---|---|

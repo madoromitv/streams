@@ -24,7 +24,7 @@
 - **Title:** The Light in the Darkness
 - **Subtitle:** The heart's true strength: the philosophy of Kingdom Hearts
 - **Recorded voice:** about 6.5 min across 25 clips
-- **Music:** MadoromiTV's own Lore loops (royalty-free, no Content ID claims), saved in `B:\MADOROMI\Lore\Music`. The loop for each section is listed under its heading; duck it about 18 dB under the voice.
+- **Music:** MadoromiTV's own Lore loops (royalty-free, no Content ID claims), saved in `B:\MADOROMI\Lore\Music`. This video's own theme, **Open Heart**, is in `B:\MADOROMI\Lore\Music\Themes` and plays in the hook and the final chapter (marked 🎵). The loop for each section is listed under its heading; duck it about 18 dB under the voice.
 - **Spoilers:** series-wide (Roxas, Xion, Kingdom Hearts itself)
 - **Status:**
   - [x] Voice recorded
@@ -46,7 +46,7 @@
 
 ### Hook
 
-- **Music:** Lumen (wonder) · `02-lumen-wonder.wav`
+- **Music:** 🎵 Theme · Open Heart (gentle piano) · `Themes\kh-open-heart.wav`
 
 | Clip | Voice | Visuals |
 |---|---|---|
@@ -100,7 +100,7 @@
 
 ### V · My Friends Are My Power
 
-- **Music:** Lumen (wonder) · `02-lumen-wonder.wav`; let it swell after "My friends are my power"
+- **Music:** 🎵 Theme · Open Heart · `Themes\kh-open-heart.wav`, fading in under the chapter card (use instead of: Lumen (wonder) · `02-lumen-wonder.wav`; let it swell after "My friends are my power")
 
 | Clip | Voice | Visuals |
 |---|---|---|

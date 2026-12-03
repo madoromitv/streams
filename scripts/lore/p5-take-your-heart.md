@@ -24,7 +24,7 @@
 - **Title:** Take Your Heart: the Rebellion of Persona 5
 - **Subtitle:** The mask we all wear: Persona 5's fight for the human spirit
 - **Recorded voice:** about 6 min across 24 clips
-- **Music:** MadoromiTV's own Lore loops (royalty-free, no Content ID claims), saved in `B:\MADOROMI\Lore\Music`. The loop for each section is listed under its heading; duck it about 18 dB under the voice.
+- **Music:** MadoromiTV's own Lore loops (royalty-free, no Content ID claims), saved in `B:\MADOROMI\Lore\Music`. This video's own theme, **Velvet Heist**, is in `B:\MADOROMI\Lore\Music\Themes` and plays in the hook and the final chapter (marked 🎵). The loop for each section is listed under its heading; duck it about 18 dB under the voice.
 - **Spoilers:** full, including the final boss
 - **Status:**
   - [x] Voice recorded
@@ -46,7 +46,7 @@
 
 ### Hook
 
-- **Music:** Mist Rising (tense) · `04-mist-rising-tense.wav`
+- **Music:** 🎵 Theme · Velvet Heist (acid jazz) · `Themes\p5-velvet-heist.wav`
 
 | Clip | Voice | Visuals |
 |---|---|---|
@@ -101,7 +101,7 @@
 
 ### V · The True Treasure
 
-- **Music:** Lumen (wonder) · `02-lumen-wonder.wav`; start from Old Runes under Yaldabaoth, cross-fade to Lumen at "So what does it mean to take your heart?"
+- **Music:** 🎵 Theme · Velvet Heist · `Themes\p5-velvet-heist.wav`, fading in under the chapter card (use instead of: Lumen (wonder) · `02-lumen-wonder.wav`; start from Old Runes under Yaldabaoth, cross-fade to Lumen at "So what does it mean to take your heart?")
 
 | Clip | Voice | Visuals |
 |---|---|---|
