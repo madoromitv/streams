@@ -152,6 +152,7 @@
   - Fonts: GFS Baskerville (titles), Inter (body) — in `assets/lore/fonts/`
   - Mist, fog and crystal motifs (`assets/lore/`)
 - **Music files:** the five Lore loops are in `B:\MADOROMI\Lore\Music` (Drift, Lumen, Fading Memory, Mist Rising, Old Runes). They are MadoromiTV originals, so no Content ID claims. Rebuild them with `516_lore_library.py` if lost.
+- **Game theme:** each video also gets one original theme loop in `B:\MADOROMI\Lore\Music\Themes`, played in the hook and the final chapter. Ask Claude to compose one for a new game.
 - **Audio:**
   - Voice on top, music ducked under it
   - Music fades on every `//` pause

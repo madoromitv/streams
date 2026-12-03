@@ -31,7 +31,7 @@
 - **Working title:** Final Fantasy IX: The Meaning of Every Character
 - **Target length:** about 20 to 25 min · about 2,800 spoken words at 140 per minute, plus music pauses
   - **Option:** split into two videos after Chapter III if it runs long (Part 1: world, Zidane, Vivi, Quina · Part 2: the rest)
-- **Music:** MadoromiTV's own Lore loops (royalty-free, no Content ID claims), saved in `B:\MADOROMI\Lore\Music`: `01-drift-calm`, `02-lumen-wonder`, `03-fading-memory-sad`, `04-mist-rising-tense`, `05-old-runes-mystery` (.wav). Each chapter lists its loop; duck it about 18 dB under the voice.
+- **Music:** MadoromiTV's own Lore loops (royalty-free, no Content ID claims), saved in `B:\MADOROMI\Lore\Music`: `01-drift-calm`, `02-lumen-wonder`, `03-fading-memory-sad`, `04-mist-rising-tense`, `05-old-runes-mystery` (.wav). This video's own theme, **Gaia Waltz**, is in `B:\MADOROMI\Lore\Music\Themes` and plays in the hook and Chapter VI (marked 🎵). Each chapter lists its loop; duck it about 18 dB under the voice.
 - **Spoilers:** full, the whole game including the ending
 - **The one question this video answers:** why does every character in FF IX feel like a different answer to the same question, "what does it mean to be alive?"
 - **Status:**
@@ -90,7 +90,7 @@ One word per character. This is our framing for the video, built from each arc; 
 
 ## 3. Hook (15–30 s)
 - **Goal:** one question, no answer yet
-- **Music:** silence, then Mist Rising swells under the last line
+- **Music:** silence, then 🎵 Theme · Gaia Waltz (rustic waltz) · `Themes\ff9-gaia-waltz.wav` swells under the last line
 
 | Voice | Visuals |
 |---|---|
@@ -288,7 +288,7 @@ One word per character. This is our framing for the video, built from each arc; 
 
 ### Chapter VI · Kuja, Garland, Brahne and Necron: The Mirrors
 - **Title card:** "VI · The Mirrors"
-- **Music:** Old Runes, then silence for Necron, then Fading Memory
+- **Music:** Old Runes, then silence for Necron, then 🎵 Theme · Gaia Waltz · `Themes\ff9-gaia-waltz.wav` from the party's answer to the end of the chapter
 - **Key point:** the villains are the heroes' questions answered badly. Necron is the question itself.
 - **Length:** about 5 min
 

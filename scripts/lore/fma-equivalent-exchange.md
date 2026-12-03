@@ -24,7 +24,7 @@
 - **Title:** The Law of Equivalent Exchange
 - **Subtitle:** Fullmetal Alchemist: Brotherhood's lesson on humanity
 - **Recorded voice:** about 6 min across 18 clips
-- **Music:** MadoromiTV's own Lore loops (royalty-free, no Content ID claims), saved in `B:\MADOROMI\Lore\Music`. The loop for each section is listed under its heading; duck it about 18 dB under the voice.
+- **Music:** MadoromiTV's own Lore loops (royalty-free, no Content ID claims), saved in `B:\MADOROMI\Lore\Music`. This video's own theme, **Equivalent Exchange**, is in `B:\MADOROMI\Lore\Music\Themes` and plays in the hook and the final chapter (marked 🎵). The loop for each section is listed under its heading; duck it about 18 dB under the voice.
 - **Spoilers:** full, including the finale
 - **Status:**
   - [x] Voice recorded
@@ -45,7 +45,7 @@
 
 ### Hook
 
-- **Music:** Fading Memory (sad) · `03-fading-memory-sad.wav`
+- **Music:** 🎵 Theme · Equivalent Exchange (solemn strings) · `Themes\fma-equivalent-exchange.wav`
 
 | Clip | Voice | Visuals |
 |---|---|---|
@@ -95,7 +95,7 @@
 
 ### V · The Whole Exceeds the Sum of Its Parts
 
-- **Music:** Lumen (wonder) · `02-lumen-wonder.wav`
+- **Music:** 🎵 Theme · Equivalent Exchange · `Themes\fma-equivalent-exchange.wav`, fading in under the chapter card (use instead of: Lumen (wonder) · `02-lumen-wonder.wav`)
 
 | Clip | Voice | Visuals |
 |---|---|---|

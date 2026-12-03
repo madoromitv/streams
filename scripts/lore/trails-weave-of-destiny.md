@@ -23,7 +23,7 @@
 - **Title:** The Weave of Destiny
 - **Subtitle:** More than a quest: the living world of The Legend of Heroes
 - **Recorded voice:** about 6 min across 20 clips
-- **Music:** MadoromiTV's own Lore loops (royalty-free, no Content ID claims), saved in `B:\MADOROMI\Lore\Music`. The loop for each section is listed under its heading; duck it about 18 dB under the voice.
+- **Music:** MadoromiTV's own Lore loops (royalty-free, no Content ID claims), saved in `B:\MADOROMI\Lore\Music`. This video's own theme, **Zemuria Road**, is in `B:\MADOROMI\Lore\Music\Themes` and plays in the hook and the final chapter (marked 🎵). The loop for each section is listed under its heading; duck it about 18 dB under the voice.
 - **Spoilers:** light, series premise only
 - **Status:**
   - [x] Voice recorded
@@ -47,7 +47,7 @@
 
 ### Hook
 
-- **Music:** Lumen (wonder) · `02-lumen-wonder.wav`
+- **Music:** 🎵 Theme · Zemuria Road (hopeful adventure march) · `Themes\trails-zemuria-road.wav`
 
 | Clip | Voice | Visuals |
 |---|---|---|
@@ -98,7 +98,7 @@
 
 ### V · The Hero Is Us
 
-- **Music:** Lumen (wonder) · `02-lumen-wonder.wav`
+- **Music:** 🎵 Theme · Zemuria Road · `Themes\trails-zemuria-road.wav`, fading in under the chapter card (use instead of: Lumen (wonder) · `02-lumen-wonder.wav`)
 
 | Clip | Voice | Visuals |
 |---|---|---|
