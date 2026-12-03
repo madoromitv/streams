@@ -1,6 +1,6 @@
 # MadoromiTV templates
 
-Reusable templates for clips, Shorts and Lore videos. Text and scripts only: renders, music and video files stay in the private kit folders (see [Not in this repo](#not-in-this-repo)).
+Reusable templates for clips, Shorts and Lore videos. Text and scripts only: renders, music and video files stay on the streaming PC under `B:\MADOROMI` (see [Not in this repo](#not-in-this-repo)).
 
 ## Contents
 - [Clips](#clips)
@@ -27,9 +27,10 @@ Reusable templates for clips, Shorts and Lore videos. Text and scripts only: ren
 - **Shorts frames:** [tools/short-frame.html](https://madoromitv.github.io/streams/tools/short-frame.html)
 
 ## Not in this repo
-This repo is public, so these stay in private storage:
-- **Music:** the five original Lore loops, intro and outro music
-- **Video:** promos, intro and outro renders, alpha `.mov` overlays, progress bars, end card
-- **Kit images:** the PNG layers the After Effects scripts import (`assets/images/`)
-- **Clip template PNGs:** `clip-bg-v.png`, `clip-frame-v.png`, `clip-GUIDE-v.png`, `clip-example-v.png`
+This repo is public, so these stay on the streaming PC:
+- **Lore kit (`Lore\MadoromiLore_AE`):** intro and outro renders, kit images, alpha loops, intro and outro music
+- **Lore extras (`Lore\MadoromiLore_Extras`):** the five original music loops, subscribe pop-up, transition
+- **Lore Shorts kit (`Lore\MadoromiLore_Shorts`):** progress bars, end card, example frame
+- **Promos (`Layout\Promo`):** coming-soon and live-now videos
+- **Clip template PNGs (`clips-vertical\vertical-clip-template`):** `clip-bg-v.png`, `clip-frame-v.png`, `clip-GUIDE-v.png`, `clip-example-v.png`
 - **Never, under any circumstances:** OBS, Streamer.bot, TikFinity or Social Stream Ninja backups, API keys, widget URLs or webhook URLs

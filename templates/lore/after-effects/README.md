@@ -20,7 +20,7 @@ ExtendScript files that build the MadoromiTV Lore graphics as editable After Eff
   - **MDR Lower Third:** 6 s, the box resizes with the text
 
 ## Folder layout
-The scripts import their layers from an `assets` folder next to them. Those files are in the private Lore kit, not in this repo.
+The scripts import their layers from an `assets` folder next to them. The full kit, with these scripts already beside `assets`, is in `B:\MADOROMI\Lore\MadoromiLore_AE` on the streaming PC, not in this repo. Run the scripts from there.
 - **assets/images/:**
   - crystal-still, rune-ring, rune-ring-bold, light-rays, glow-violet, flash, vignette
   - title-rule, chapter-shade, endscreen-frame, subscribe-disc
