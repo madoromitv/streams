@@ -49,7 +49,7 @@ Kept in `B:\MADOROMI\Lore\MadoromiLore_Shorts` on the streaming PC, not in this 
 - **Auto captions:** Window › Text › Transcribe sequence › Create captions, then save the style as a Track Style "MDR Captions"
 
 ## Music
-Five original loops, 96 s each, mixed at about −26 LUFS. WAV and MP3 are in `B:\MADOROMI\Lore\MadoromiLore_Extras\music`, not in this repo:
+Five original loops, 96 s each, mixed at about −26 LUFS. WAV and MP3 are in `B:\MADOROMI\Lore\Music`, not in this repo:
 - **01 Drift:** calm harp, default narration bed
 - **02 Lumen:** bright arpeggios for reveals and places
 - **03 Fading Memory:** slow keys for sad beats

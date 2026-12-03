@@ -29,7 +29,8 @@ Reusable templates for clips, Shorts and Lore videos. Text and scripts only: ren
 ## Not in this repo
 This repo is public, so these stay on the streaming PC:
 - **Lore kit (`Lore\MadoromiLore_AE`):** intro and outro renders, kit images, alpha loops, intro and outro music
-- **Lore extras (`Lore\MadoromiLore_Extras`):** the five original music loops, subscribe pop-up, transition
+- **Lore music (`Lore\Music`):** the five original loops, WAV and MP3
+- **Lore extras (`Lore\MadoromiLore_Extras`):** subscribe pop-up, transition
 - **Lore Shorts kit (`Lore\MadoromiLore_Shorts`):** progress bars, end card, example frame
 - **Promos (`Layout\Promo`):** coming-soon and live-now videos
 - **Clip template PNGs (`clips-vertical\vertical-clip-template`):** `clip-bg-v.png`, `clip-frame-v.png`, `clip-GUIDE-v.png`, `clip-example-v.png`
