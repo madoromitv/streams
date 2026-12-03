@@ -22,6 +22,7 @@
 - **Title:** Eight Stories, One Journey
 - **Subtitle:** The lonely heart of Octopath Traveler
 - **Recorded voice:** about 6.5 min across 21 clips
+- **Music:** MadoromiTV's own Lore loops (royalty-free, no Content ID claims), saved in `B:\MADOROMI\Lore\Music`. The loop for each section is listed under its heading; duck it about 18 dB under the voice.
 - **Spoilers:** light (each traveller's setup, no endings)
 - **Status:**
   - [x] Voice recorded
@@ -47,12 +48,16 @@
 
 ### Hook
 
+- **Music:** Drift (calm) · `01-drift-calm.wav`
+
 | Clip | Voice | Visuals |
 |---|---|---|
 | 1 | Eight stories, one journey: the lonely heart of Octopath Traveler. | Title card, HD-2D landscape |
 | 1_2 | What does it mean to journey? Is it the distance travelled, or the burdens we carry along the way? Octopath Traveler presents itself as eight separate stories: a noble knight, a cunning thief, a devoted cleric, a vengeful… scholar. But to see them as disconnected tales is to miss the point. This is a game about the silent spaces between the stories. It's a sprawling, beautiful meditation on isolation, purpose, and the faint, fragile connections that can light our way in the dark. This is not a story about saving the world. It's a story about saving yourself, and the strangers who help you do it. | Eight character sprites appearing one by one. ⚠ See fix-up 1 |
 
 ### I · The Eight Burdens
+
+- **Music:** Drift (calm) · `01-drift-calm.wav`; switch to Fading Memory under Olberic and Primrose (1_4, 1_5), back to Drift from Tressa
 
 | Clip | Voice | Visuals |
 |---|---|---|
@@ -68,12 +73,16 @@
 
 ### II · The Paths We Choose: Mechanics as Identity
 
+- **Music:** Lumen (wonder) · `02-lumen-wonder.wav`
+
 | Clip | Voice | Visuals |
 |---|---|---|
 | 1_12 | The paths we choose: mechanics as identity. | Chapter card II |
 | 1_13 | In Octopath, how you interact with the world is a direct reflection of who you are. Your Path Action is your philosophy. Olberic challenges people, to prove his worth and test his strength. Primrose allures others, using her charm as a tool, just as she has her entire life. Cyrus scrutinises, seeking truth even if it invades privacy. Therion steals, taking what he needs, because the world has never given him anything freely. Ophilia guides, asking for trust through her inherent goodness. Alfyn inquires with genuine concern, and his talent to concoct potions is an extension of his healing nature. Tressa purchases her way, believing in fair trade and honest dealings. H'aanit provokes with her beastly companion, solving problems with direct force: the language of the wilds. These aren't just game mechanics. They are eight different ways of being in the world of Orsterra. | Each Path Action in use, one after another |
 
 ### III · The Journey from Isolation to Connection
+
+- **Music:** Drift (calm) · `01-drift-calm.wav`
 
 | Clip | Voice | Visuals |
 |---|---|---|
@@ -83,6 +92,8 @@
 | 1_17 | Their bonds are not forced by a grand plot. They are earned and shown. The combat system itself is a metaphor for this. They fight as individuals until they Boost each other, combining their unique strengths to shatter an enemy's defences. They find power not by becoming a single entity, but by being eight individuals who choose to stand together. | Break and Boost in battle |
 
 ### IV · The Tapestry of Orsterra
+
+- **Music:** Lumen (wonder) · `02-lumen-wonder.wav`
 
 | Clip | Voice | Visuals |
 |---|---|---|

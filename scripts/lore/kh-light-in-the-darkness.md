@@ -24,6 +24,7 @@
 - **Title:** The Light in the Darkness
 - **Subtitle:** The heart's true strength: the philosophy of Kingdom Hearts
 - **Recorded voice:** about 6.5 min across 25 clips
+- **Music:** MadoromiTV's own Lore loops (royalty-free, no Content ID claims), saved in `B:\MADOROMI\Lore\Music`. The loop for each section is listed under its heading; duck it about 18 dB under the voice.
 - **Spoilers:** series-wide (Roxas, Xion, Kingdom Hearts itself)
 - **Status:**
   - [x] Voice recorded
@@ -45,6 +46,8 @@
 
 ### Hook
 
+- **Music:** Lumen (wonder) · `02-lumen-wonder.wav`
+
 | Clip | Voice | Visuals |
 |---|---|---|
 | 1 | The heart's true strength: the philosophy of Kingdom Hearts. | Title card, Dive to the Heart stained glass |
@@ -53,6 +56,8 @@
 | 1_3 | Kingdom Hearts presents a universe where Disney princesses fight alongside Final Fantasy heroes, where cartoon ducks wield magic, and key-shaped swords unlock hearts. It's easy to dismiss as a chaotic crossover. But beneath the tangled lore and techno-babble lies one of gaming's most sincere and enduring philosophies. This isn't just a story about a boy looking for his friends. It's a story about the nature of the heart itself, and the light we carry within. | Quick montage of worlds, Donald and Goofy |
 
 ### I · The Three Forces: Light, Darkness and the In-Between
+
+- **Music:** Drift (calm) · `01-drift-calm.wav`; shift to Old Runes under the Riku and Nobodies lines (1_6, 1_7)
 
 | Clip | Voice | Visuals |
 |---|---|---|
@@ -63,6 +68,8 @@
 
 ### II · The Real Power: the Power of Waking
 
+- **Music:** Lumen (wonder) · `02-lumen-wonder.wav`
+
 | Clip | Voice | Visuals |
 |---|---|---|
 | 1_8 | The real power: the power of waking. | Chapter card II |
@@ -71,6 +78,8 @@
 | 1_11 | This is Sora's true strength. He doesn't defeat his enemies by being stronger than them. He often wins by understanding them. He sees the pain in Organization XIII's members, like Roxas and Xion, and he fights not to destroy them, but to give them the peace and belonging they never had. His weapon is a key, because his purpose is to unlock and heal hearts. | The Kingdom Key, Roxas and Xion |
 
 ### III · The Pain of Being a Nobody
+
+- **Music:** Fading Memory (sad) · `03-fading-memory-sad.wav`
 
 | Clip | Voice | Visuals |
 |---|---|---|
@@ -82,12 +91,16 @@
 
 ### IV · The True Kingdom Hearts
 
+- **Music:** Old Runes (mystery) · `05-old-runes-mystery.wav`
+
 | Clip | Voice | Visuals |
 |---|---|---|
 | 1_18 | The true Kingdom Hearts. | Chapter card IV |
 | 1_19 | So what is Kingdom Hearts? The characters chase it as a source of ultimate power: a god, a door to a new world. But the series reveals its true nature slowly. Kingdom Hearts is not a thing to be conquered. It is the collective heart of all worlds: the sum of every connection, every memory, every spark of light that exists. It's not a prize. It's a mirror. It reflects the state of the world. When hearts are connected and full of light, it is benevolent. When consumed by darkness, it becomes a tool for ruin. The goal was never to possess Kingdom Hearts. The goal was to protect it, to protect the fundamental goodness and connection that exists in every heart. | Kingdom Hearts moon over the World That Never Was |
 
 ### V · My Friends Are My Power
+
+- **Music:** Lumen (wonder) · `02-lumen-wonder.wav`; let it swell after "My friends are my power"
 
 | Clip | Voice | Visuals |
 |---|---|---|
@@ -97,6 +110,8 @@
 | 1_23 | The series is a reminder that, in a world that often feels like it's drowning in darkness, our greatest strength isn't found in isolation or power, but in the people we choose to walk with. Our hearts are not locked doors. They are, and always have been, the one true Kingdom Hearts. | The trio on the beach, fade |
 
 ### Outro
+
+- **Music:** Drift (calm) · `01-drift-calm.wav`
 
 | Clip | Voice | Visuals |
 |---|---|---|

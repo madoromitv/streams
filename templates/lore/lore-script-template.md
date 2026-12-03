@@ -151,6 +151,7 @@
   - Gold accent `#E9C98B` for chapter numerals and key terms
   - Fonts: GFS Baskerville (titles), Inter (body) — in `assets/lore/fonts/`
   - Mist, fog and crystal motifs (`assets/lore/`)
+- **Music files:** the five Lore loops are in `B:\MADOROMI\Lore\Music` (Drift, Lumen, Fading Memory, Mist Rising, Old Runes). They are MadoromiTV originals, so no Content ID claims. Rebuild them with `516_lore_library.py` if lost.
 - **Audio:**
   - Voice on top, music ducked under it
   - Music fades on every `//` pause

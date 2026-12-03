@@ -24,6 +24,7 @@
 - **Title:** Danganronpa: The Beautiful Tragedy
 - **Subtitle:** Killing Hope, the savage philosophy of Danganronpa
 - **Recorded voice:** about 7 min across 28 clips (5 are titles or spares)
+- **Music:** MadoromiTV's own Lore loops (royalty-free, no Content ID claims), saved in `B:\MADOROMI\Lore\Music`. The loop for each section is listed under its heading; duck it about 18 dB under the voice.
 - **Spoilers:** full, including the mastermind
 - **Status:**
   - [x] Voice recorded
@@ -46,6 +47,8 @@
 
 ### Hook
 
+- **Music:** Mist Rising (tense) · `04-mist-rising-tense.wav`
+
 | Clip | Voice | Visuals |
 |---|---|---|
 | 1 | Danganronpa: The Beautiful Tragedy. | Title card |
@@ -56,6 +59,8 @@
 
 ### I · The Ultimate Paradox: Talent versus Humanity
 
+- **Music:** Old Runes (mystery) · `05-old-runes-mystery.wav`
+
 | Clip | Voice | Visuals |
 |---|---|---|
 | 1_5 | The Ultimate Paradox: talent versus humanity. | Chapter card I |
@@ -64,6 +69,8 @@
 | 1_8 | The killing game systematically dismantles the idea that talent alone can save you. It reduces these symbols of hope back to their raw, terrified and deeply human core. The question shifts from "what are you?" to "who are you, when everything you are is stripped away?" | Close-ups of frightened faces |
 
 ### II · The Class Trial: the Battle for Truth
+
+- **Music:** Mist Rising (tense) · `04-mist-rising-tense.wav`
 
 | Clip | Voice | Visuals |
 |---|---|---|
@@ -74,6 +81,8 @@
 
 ### III · The Aesthetics of Despair
 
+- **Music:** Old Runes (mystery) · `05-old-runes-mystery.wav`; drop to near-silence under the execution stills
+
 | Clip | Voice | Visuals |
 |---|---|---|
 | 1_13 | The aesthetics of despair. | Chapter card III |
@@ -81,6 +90,8 @@
 | 1_15 | This is orchestrated by the Ultimate Despair, Junko Enoshima. Her genius is her analysis. She isn't motivated by greed or power, but by pure, addictive boredom. She finds the chaos of human emotion, especially despair, to be the most thrilling thing in the universe. She is the embodiment of nihilism, proving that a brilliant mind, devoid of empathy, can become the ultimate virus. | Junko reveal, her shifting poses |
 
 ### IV · The Battle of Ideologies
+
+- **Music:** Mist Rising (tense) · `04-mist-rising-tense.wav`; cross-fade to Lumen at clip 1_18, when Makoto's hope enters
 
 | Clip | Voice | Visuals |
 |---|---|---|
@@ -91,6 +102,8 @@
 
 ### V · The Ugly Truth of Hope
 
+- **Music:** Fading Memory (sad) · `03-fading-memory-sad.wav`
+
 | Clip | Voice | Visuals |
 |---|---|---|
 | 1_20 | The ugly truth of hope. | Chapter card V |
@@ -98,6 +111,8 @@
 | 1_23 | Danganronpa argues that true hope isn't something you're born with, like a talent. It's a choice you make in the aftermath of tragedy. It is built on the graves of the fallen and cemented with the trauma of the survivors. It is ugly, painful and incredibly fragile. But it is also the one thing powerful enough to face a world drenched in a beautiful, captivating despair. The game is a reminder that hope isn't a gift. It's a weapon, and it's one we have to forge ourselves, in the fires of our own suffering. | Light flooding in, slow fade |
 
 ### Outro
+
+- **Music:** Drift (calm) · `01-drift-calm.wav`
 
 | Clip | Voice | Visuals |
 |---|---|---|
