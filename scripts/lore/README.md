@@ -14,6 +14,14 @@
 | # | File | Game | Status |
 |---|---|---|---|
 | 1 | [ff9-every-character.md](ff9-every-character.md) | Final Fantasy IX | Drafted, waiting for review |
+| 2 | [danganronpa-beautiful-tragedy.md](danganronpa-beautiful-tragedy.md) | Danganronpa | Voice recorded, 2 fix-ups |
+| 3 | [fma-equivalent-exchange.md](fma-equivalent-exchange.md) | Fullmetal Alchemist: Brotherhood | Voice recorded, 1 fix-up |
+| 4 | [kh-light-in-the-darkness.md](kh-light-in-the-darkness.md) | Kingdom Hearts | Voice recorded, 1 fix-up |
+| 5 | [octopath-eight-stories.md](octopath-eight-stories.md) | Octopath Traveler | Voice recorded, 2 fix-ups + outro |
+| 6 | [p5-take-your-heart.md](p5-take-your-heart.md) | Persona 5 | Voice recorded, ready to edit |
+| 7 | [trails-weave-of-destiny.md](trails-weave-of-destiny.md) | The Legend of Heroes (Trails) | Voice recorded, 1 fix-up + outro |
+
+Scripts 2 to 7 were rebuilt from recorded voiceover in B:\YouTube\Videos\In Progress (transcribed with Whisper, names corrected by hand).
 
 ## Roadmap
 
