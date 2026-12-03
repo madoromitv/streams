@@ -5,7 +5,27 @@ Overlay pages for **MadoromiTV** (微睡み), hosted on GitHub Pages and loaded 
 Site root: `https://madoromitv.github.io/streams/`
 
 ## Contents
+- [Folder map](#folder-map)
+- [Live overlays (OBS)](#live-overlays-obs)
+- [Browser tools](#browser-tools)
+- [Templates](#templates)
+- [Shared files](#shared-files)
+- [Branding packs](#branding-packs)
+- [Alert parameters (URL #hash)](#alert-parameters-url-hash)
+- [Updating](#updating)
+- [Streamer.bot setup files](#streamerbot-setup-files)
 
+## Folder map
+| Folder | Group | Safe to move? |
+|---|---|---|
+| `alerts/`, `chat/`, `goals/`, `now/`, `theme/`, `index.html` | Live overlays | No: OBS, Streamer.bot and SSN load these URLs |
+| `tools/` | Browser tools | No: bookmarked URLs |
+| `assets/` | Shared files used by the pages | No: the pages load them by path |
+| `templates/` | Clip and Lore templates (docs and scripts) | Yes |
+| `setup/` | Streamer.bot rebuild files (no secrets) | Yes |
+| `branding/` | Images uploaded to Twitch, YouTube, Discord | Yes |
+
+## Live overlays (OBS)
 | Path | What it is | Used in OBS as |
 |---|---|---|
 | `index.html` | Test page with a preview link for every alert type | — |
@@ -16,22 +36,47 @@ Site root: `https://madoromitv.github.io/streams/`
 | `chat/chat.css` | Social Stream Ninja theme (16 px glass cards) | add `&css=https://madoromitv.github.io/streams/chat/chat.css` to the SSN dock URL; 400 × 615 |
 | `goals/twitch-goal-*.css` | Twitch Creator Goal widgets (subs, bits, follows) | paste into the source's Custom CSS; 380 × 96 |
 | `goals/youtube-goal.html` | YouTube goal card (likes, subscribers, viewers), same look as the Twitch cards; data from Streamer.bot (port 8080) and the YouTube Data API | Browser source 380 × 96 on the YouTube canvas; options after `#`: `metric`, `target`, `step`, `label`, `key`, `channel` |
-| `goals/tiktok-goal.html` | TikTok goal card (likes, new followers), same look as the Twitch/YouTube cards; data from TikFinity Desktop's WebSocket server (port 21213) | Browser source 504 × 96, no Custom CSS; options after `#`: `metric`, `target`, `step`, `label`, `demo=1` |
-| `goals/tiktok-goal-*.css` | Legacy: styled TikFinity's old goal widgets; no longer works since TikFinity's November 2026 update (widgets now load in a cross-origin iframe) | kept for reference |
-| `goals/tiktok-likeathon.html` | Likeathon: top likers of the current TikTok LIVE; data from TikFinity Desktop's WebSocket server (port 21213); clears after 6 h without likes | Browser source 360 × 420, no Custom CSS; options after `#`: `count`, `demo=1` |
-| `goals/tiktok-likeathon.css` | Legacy: styled TikFinity's old Likeathon widget; no longer works since TikFinity's November 2026 update | kept for reference |
+| `goals/tiktok-goal.html` | TikTok goal card (likes, new followers); data from TikFinity Desktop's WebSocket server (port 21213) | Browser source 504 × 96, no Custom CSS; options after `#`: `metric`, `target`, `step`, `label`, `demo=1` |
+| `goals/tiktok-likeathon.html` | Likeathon: top likers of the current TikTok LIVE; data from TikFinity (port 21213); clears after 6 h without likes | Browser source 360 × 420, no Custom CSS; options after `#`: `count`, `demo=1` |
+| `goals/legacy/` | Old CSS for TikFinity's own widgets; stopped working with TikFinity's November 2026 update | kept for reference only |
 | `now/now.html` | "Now dreaming" game card; reads the live Twitch category every 60 s | Browser source 400 × 100; `#game=Name` overrides |
-| `tools/title.html` | Clip title maker; downloads a 1080 × 1920 title PNG | open in a browser, not OBS |
-| `tools/thumbnail.html` | YouTube thumbnail maker for long-form (MadoromiTV Lore style): drop a screenshot, type 2 lines, download a 1280 × 720 JPG | open https://madoromitv.github.io/streams/tools/thumbnail.html |
-| `tools/short-frame.html` | Shorts frame maker: 1080 × 1920 frame with hook text on top and a transparent 16:9 window for the clip | open https://madoromitv.github.io/streams/tools/short-frame.html |
-| `templates/lore/lore-script-template.md` | Lore video script template: hook, intro sting, chapters, outro in Voice / Visuals tables, plus recording, editing and publishing notes. Copy it per video. | not OBS |
-| `templates/` (other) | Vertical clip template, Lore After Effects scripts, Lore Shorts kit; index in `templates/README.md` | not OBS |
-| `assets/lore/` | Crystal, rune ring and fonts (Inter, GFS Baskerville; SIL OFL) used by the thumbnail maker | — |
-| `assets/icons/`, `assets/logo-gradient.svg` | Platform icons and logo | — |
-| `setup/streamerbot/` | Streamer.bot rebuild files (no secrets) | Import / paste into Streamer.bot, see below |
-| `madoromi-branding/` | Avatar, banners, offline screen, panels, thumbnail frame, Discord server icon | uploaded to Twitch / YouTube / TikTok, not OBS |
-| `madoromi-twitch/` | Emotes, sub and Bits badges, flair, Dreams points icon (see its README.txt) | uploaded to Twitch |
-| `madoromi-youtube/` | Watermark, live thumbnail, membership badges and emoji | uploaded to YouTube |
+
+## Browser tools
+Open these in a browser, not OBS.
+
+| Path | What it makes |
+|---|---|
+| [`tools/title.html`](https://madoromitv.github.io/streams/tools/title.html) | Vertical clip title, 1080 × 1920 transparent PNG |
+| [`tools/thumbnail.html`](https://madoromitv.github.io/streams/tools/thumbnail.html) | Lore YouTube thumbnail, 1280 × 720 JPG |
+| [`tools/short-frame.html`](https://madoromitv.github.io/streams/tools/short-frame.html) | Lore Shorts frame, 1080 × 1920 with a 16:9 window |
+
+## Templates
+Index: [`templates/README.md`](templates/README.md)
+
+| Path | What it is |
+|---|---|
+| `templates/clips/` | Vertical clip template (TikTok and Shorts) |
+| `templates/lore/lore-script-template.md` | Lore video script template; copy it per video |
+| `templates/lore/after-effects/` | After Effects scripts for the Lore intro, outro, chapter card and lower third |
+| `templates/lore/shorts-kit.md` | Lore Shorts layout, Premiere setup and caption style |
+
+Renders, music and kit images for these stay private on B:\MADOROMI, not in this repo.
+
+## Shared files
+| Path | What it is | Used by |
+|---|---|---|
+| `assets/icons/` | Twitch, YouTube, TikTok icons | alerts |
+| `assets/logo-gradient.svg` | Logo | — |
+| `assets/lore/` | Crystal, rune ring, vertical fog, fonts (Inter, GFS Baskerville; SIL OFL) | thumbnail and Shorts frame makers |
+
+## Branding packs
+Uploaded to each platform, not used in OBS.
+
+| Path | What it is |
+|---|---|
+| `branding/general/` | Avatar, Twitch and YouTube banners, offline screen, panels, thumbnail frame, Discord server icon |
+| `branding/twitch/` | Emotes, sub and Bits badges, flair, Dreams points icon (see its README.txt) |
+| `branding/youtube/` | Watermark, live thumbnail, trailer thumbnail, membership badges and emoji |
 
 ## Alert parameters (URL #hash)
 
