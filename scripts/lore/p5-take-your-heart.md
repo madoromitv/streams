@@ -24,6 +24,7 @@
 - **Title:** Take Your Heart: the Rebellion of Persona 5
 - **Subtitle:** The mask we all wear: Persona 5's fight for the human spirit
 - **Recorded voice:** about 6 min across 24 clips
+- **Music:** MadoromiTV's own Lore loops (royalty-free, no Content ID claims), saved in `B:\MADOROMI\Lore\Music`. The loop for each section is listed under its heading; duck it about 18 dB under the voice.
 - **Spoilers:** full, including the final boss
 - **Status:**
   - [x] Voice recorded
@@ -45,6 +46,8 @@
 
 ### Hook
 
+- **Music:** Mist Rising (tense) · `04-mist-rising-tense.wav`
+
 | Clip | Voice | Visuals |
 |---|---|---|
 | 1 | Take Your Heart: the Rebellion of Persona 5. | Calling card title |
@@ -53,6 +56,8 @@
 | 1_3 | Persona 5 isn't just a game about teenage superheroes. It's a visceral, stylish and deeply philosophical scream of rage against a society that demands conformity, covers up abuse and crushes the individual. It asks one electrifying question: in a world that tells you to sit down and shut up, what does it mean to be free? | Phantom Thieves all-out attack splash |
 
 ### I · The Metaverse: the World as a Prison
+
+- **Music:** Old Runes (mystery) · `05-old-runes-mystery.wav`
 
 | Clip | Voice | Visuals |
 |---|---|---|
@@ -63,6 +68,8 @@
 
 ### II · The Persona and the Mask
 
+- **Music:** Mist Rising (tense) · `04-mist-rising-tense.wav`; hard cut to silence for one beat on the mask rip, then back in
+
 | Clip | Voice | Visuals |
 |---|---|---|
 | 1_8 | The Persona and the mask. | Chapter card II |
@@ -71,6 +78,8 @@
 | 1_12 | The awakening of a Persona is the violent, glorious moment when a character says "no more". They reject the masks society has forced on them, the victim, the outcast, the pushover, and embrace their rebellious true self. Your Persona is your soul screaming: I will not be defined by your corruption. | Ryuji, Ann and Makoto awakenings |
 
 ### III · The Sins of Society
+
+- **Music:** Mist Rising (tense) · `04-mist-rising-tense.wav`
 
 | Clip | Voice | Visuals |
 |---|---|---|
@@ -83,6 +92,8 @@
 
 ### IV · Rebellion and the Confidant System
 
+- **Music:** Drift (calm) · `01-drift-calm.wav`
+
 | Clip | Voice | Visuals |
 |---|---|---|
 | 1_19 | Rebellion and the Confidant system. | Chapter card IV |
@@ -90,12 +101,16 @@
 
 ### V · The True Treasure
 
+- **Music:** Lumen (wonder) · `02-lumen-wonder.wav`; start from Old Runes under Yaldabaoth, cross-fade to Lumen at "So what does it mean to take your heart?"
+
 | Clip | Voice | Visuals |
 |---|---|---|
 | 1_21 | The true treasure. | Chapter card V |
 | 1_22 | The final boss of Persona 5 is not a man. It is a god, Yaldabaoth, born from humanity's collective desire to be controlled: to be told what to do, to have their burdens taken away, to no longer think for themselves. The Phantom Thieves' final heist is to steal back the future from a god that promises peace through slavery. They fight for the right to struggle, to make mistakes, to feel pain, and to be free. So what does it mean to take your heart? It's not about stealing a physical object. It's a call to awakening: to rip off the mask of complacency, to confront the Palaces in our own world, the corruption, the injustice, the apathy, and to realise that our greatest power lies not in a Persona, but in the courage to connect with others and fight for a world where everyone can be their true, rebellious self. | Yaldabaoth, Satanael's final shot, the team walking off |
 
 ### Outro
+
+- **Music:** Drift (calm) · `01-drift-calm.wav`
 
 | Clip | Voice | Visuals |
 |---|---|---|

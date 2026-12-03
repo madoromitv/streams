@@ -24,6 +24,7 @@
 - **Title:** The Law of Equivalent Exchange
 - **Subtitle:** Fullmetal Alchemist: Brotherhood's lesson on humanity
 - **Recorded voice:** about 6 min across 18 clips
+- **Music:** MadoromiTV's own Lore loops (royalty-free, no Content ID claims), saved in `B:\MADOROMI\Lore\Music`. The loop for each section is listed under its heading; duck it about 18 dB under the voice.
 - **Spoilers:** full, including the finale
 - **Status:**
   - [x] Voice recorded
@@ -44,6 +45,8 @@
 
 ### Hook
 
+- **Music:** Fading Memory (sad) · `03-fading-memory-sad.wav`
+
 | Clip | Voice | Visuals |
 |---|---|---|
 | 1 | The Law of Equivalent Exchange. Let's have a look at Fullmetal Alchemist: Brotherhood's lesson on humanity. | Title card over a transmutation circle |
@@ -52,6 +55,8 @@
 | 1_3 | This isn't just a story about two brothers trying to get their bodies back. It's a story about what it costs to be human, and what we're willing to pay for it. | Ed's automail arm close-up |
 
 ### I · The Price of Hubris
+
+- **Music:** Mist Rising (tense) · `04-mist-rising-tense.wav`
 
 | Clip | Voice | Visuals |
 |---|---|---|
@@ -62,6 +67,8 @@
 
 ### II · What Is a Human Soul?
 
+- **Music:** Fading Memory (sad) · `03-fading-memory-sad.wav`
+
 | Clip | Voice | Visuals |
 |---|---|---|
 | 1_8 | What is a human soul? | Chapter card II |
@@ -70,12 +77,16 @@
 
 ### III · The Many Faces of Sacrifice
 
+- **Music:** Drift (calm) · `01-drift-calm.wav`; cross-fade to Lumen when Ed offers his alchemy
+
 | Clip | Voice | Visuals |
 |---|---|---|
 | 1_11 | The many faces of sacrifice. | Chapter card III |
 | 1_12 | Equivalent Exchange is often thought of in cold, transactional terms: a limb for a limb. But Brotherhood masterfully shows us the emotional and moral dimensions of sacrifice. It's not always about losing a body part. It's Izumi Curtis sacrificing her ability to have children for a glimpse of her lost son. It's Van Hohenheim sacrificing his chance at a normal life with his family, to contain a nation's worth of souls. It's Scar sacrificing his mission of vengeance for a path of atonement. It's Roy Mustang being willing to sacrifice his eyesight, and his ambition to lead the country, to save his friend's life. The ultimate evolution of this theme is the finale. Edward doesn't offer his arm or his leg to get Alphonse back. He offers his alchemy, the very thing that defines him: his talent, his purpose. He trades his way of interacting with the world for his brother's chance to live in it. It is the perfect unequal Equivalent Exchange, because a human life is worth more than any power. | Izumi, Hohenheim, Scar, Mustang in turn, then Ed at the Gate |
 
 ### IV · The Pursuit of Truth
+
+- **Music:** Old Runes (mystery) · `05-old-runes-mystery.wav`
 
 | Clip | Voice | Visuals |
 |---|---|---|
@@ -84,12 +95,16 @@
 
 ### V · The Whole Exceeds the Sum of Its Parts
 
+- **Music:** Lumen (wonder) · `02-lumen-wonder.wav`
+
 | Clip | Voice | Visuals |
 |---|---|---|
 | 1_15 | The whole exceeds the sum of its parts. | Chapter card V |
 | 1_16 | Fullmetal Alchemist: Brotherhood concludes with a powerful, quiet rebuttal to its own opening premise. The Law of Equivalent Exchange is a beautiful, harsh law for the physical world, but the final message is that the human heart operates on a different economy. The love between brothers, the bonds of friendship, the trust between soldier and commander: these things cannot be quantified, traded or transmuted. Their value is infinite. The brothers began their journey believing they had to pay a price to get back what they lost. They ended it realising that the journey itself, the people they met, the truths they learned, the love they shared, was the real gain. They didn't get their bodies back, they became complete people. In the end, the story argues that while alchemy is the science of understanding matter, the true magic is being human. | Final episode montage, the photo at the end. ⚠ See fix-up 1 |
 
 ### Outro
+
+- **Music:** Drift (calm) · `01-drift-calm.wav`
 
 | Clip | Voice | Visuals |
 |---|---|---|

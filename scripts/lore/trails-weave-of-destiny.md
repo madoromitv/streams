@@ -23,6 +23,7 @@
 - **Title:** The Weave of Destiny
 - **Subtitle:** More than a quest: the living world of The Legend of Heroes
 - **Recorded voice:** about 6 min across 20 clips
+- **Music:** MadoromiTV's own Lore loops (royalty-free, no Content ID claims), saved in `B:\MADOROMI\Lore\Music`. The loop for each section is listed under its heading; duck it about 18 dB under the voice.
 - **Spoilers:** light, series premise only
 - **Status:**
   - [x] Voice recorded
@@ -46,6 +47,8 @@
 
 ### Hook
 
+- **Music:** Lumen (wonder) · `02-lumen-wonder.wav`
+
 | Clip | Voice | Visuals |
 |---|---|---|
 | 1 | The Weave of Destiny. More than a quest: the living world of The Legend of Heroes. | Title card, map of Zemuria |
@@ -54,12 +57,16 @@
 
 ### I · The Living, Breathing World of Zemuria
 
+- **Music:** Drift (calm) · `01-drift-calm.wav`
+
 | Clip | Voice | Visuals |
 |---|---|---|
 | 1_3 | The living, breathing world of Zemuria. | Chapter card I |
 | 1_4 | The true protagonist of The Legend of Heroes is not Estelle, or Rean, or Lloyd. It is the continent of Zemuria itself. Unlike any other series, Zemuria feels alive. The NPCs have names, jobs and personal dramas that evolve independently of your journey. The shopkeeper you helped in the first chapter might get married, have a child or face a crisis by the final chapter. This creates a profound sense of place and community. The technology of the Orbal Revolution isn't just a backdrop. It's the driving force of societal change, affecting everything from military power to daily communication. You witness history not as a cutscene, but as a citizen living through it. You don't just visit towns. You become part of them, understanding their local politics, their economies and their hearts. | NPC conversations, orbal trams and airships |
 
 ### II · The Butterfly Effect of Connection
+
+- **Music:** Drift (calm) · `01-drift-calm.wav`
 
 | Clip | Voice | Visuals |
 |---|---|---|
@@ -70,6 +77,8 @@
 
 ### III · The Shadows of History: the Grand Narrative
 
+- **Music:** Old Runes (mystery) · `05-old-runes-mystery.wav`; add Mist Rising under the Ouroboros line (1_10)
+
 | Clip | Voice | Visuals |
 |---|---|---|
 | 1_9 | The shadows of history: the grand narrative. | Chapter card III |
@@ -79,6 +88,8 @@
 
 ### IV · The Burden of Legacy and Choice
 
+- **Music:** Fading Memory (sad) · `03-fading-memory-sad.wav`
+
 | Clip | Voice | Visuals |
 |---|---|---|
 | 1_13 | The burden of legacy and choice. | Chapter card IV |
@@ -86,6 +97,8 @@
 | 1_15 | Their conflicts are rarely simple good versus evil. They are forced to make morally grey choices, to understand their enemies, and to fight for a future where understanding can triumph over annihilation. | Rivals facing each other |
 
 ### V · The Hero Is Us
+
+- **Music:** Lumen (wonder) · `02-lumen-wonder.wav`
 
 | Clip | Voice | Visuals |
 |---|---|---|
