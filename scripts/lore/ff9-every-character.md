@@ -432,7 +432,7 @@ Each party member's word and quote come from the top of their page on the [Final
 ---
 
 ## 11. Graphics
-- **Folder:** `B:\MADOROMI\Lore\Graphics\ff9-v2\` (the words from the Final Fantasy Wiki, 4 Dec 2026). The older `Graphics\ff9\` folder has the first words and can be deleted.
+- **Folder:** `B:\MADOROMI\Lore\Graphics\ff9\` (with the words from the Final Fantasy Wiki, 4 Dec 2026)
 - **Format:** QuickTime `.mov`, PNG codec with alpha, 1920×1080, 30 fps. Drop each one on the track above your footage; the transparent parts show the footage through.
 - **Intro:** keep the existing `MadoromiLore_AE\renders\ff9-intro.mp4`
 - **Reused from the Lore kit:** `MadoromiLore_Extras\overlays\subscribe-popup-alpha.mov` for the subscribe card, `MadoromiLore_AE\renders\lore-outro.mp4` for the end screen, `MadoromiLore_Extras\overlays\transition-alpha.mov` between chapters
