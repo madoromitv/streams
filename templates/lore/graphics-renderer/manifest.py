@@ -23,46 +23,54 @@ V['ff9'] = [
     lt('Gaia', 'The living world', 'Chapter I'), lt('Terra', 'The older, dying world', 'Chapter I'),
     lt('Garland', 'Terran', 'Chapter I'), lt('The Iifa Tree', 'Root of the Mist', 'Chapter I'),
     lt('The Mist', "Souls that couldn't return", 'Chapter I'), lt('Genomes', 'Vessels made on Terra', 'Chapter I'),
-    ch('II', 'Zidane', 'Belonging', 'Chapter II title card'),
+    ch('II', 'Zidane', 'Virtue', 'Chapter II title card'),
     lt('Zidane Tribal', 'Thief of Tantalus', 'Chapter II'), lt('Tantalus', 'Theatre troupe of thieves', 'Chapter II'),
-    lt('Baku', 'Boss of Tantalus', 'Chapter II'), lt('Genome', 'Made by Garland', 'Chapter II'),
-    lt('Mikoto', "Zidane's sister", 'Chapter II'),
-    wd('Zidane', 'Belonging', 'Chapter II · his word'),
+    lt('Baku', 'Boss of Tantalus', 'Chapter II'),
     q("You don't need a reason to help people.", 'Chapter II · "Text on screen in gold"', kicker='Zidane'),
-    ch('III', 'Vivi & Quina', 'Existence · Appetite', 'Chapter III title card'),
+    wd('Zidane', 'Virtue', 'Chapter II · "His word is virtue"'),
+    lt('Genome', 'Made by Garland', 'Chapter II'), lt('Mikoto', "Zidane's sister", 'Chapter II'),
+    ch('III', 'Vivi & Quina', 'Sorrow · Indulgence', 'Chapter III title card'),
     lt('Vivi Ornitier', 'Black mage', 'Chapter III'), lt('Black Mages', 'Made to fight, made to stop', 'Chapter III'),
     lt('Black Mage Village', 'A home they built themselves', 'Chapter III'), lt('Quan', "Vivi's grandpa", 'Chapter III'),
+    wd('Vivi', 'Sorrow', 'Chapter III · "Vivi\'s word is sorrow"'),
+    q("How do you prove that you exist...? Maybe we don't exist...", 'Chapter III · "Text on screen in gold"', kicker='Vivi'),
     lt('Quina Quen', 'Of the Qu', 'Chapter III'), lt('The Qu', 'Gourmands of the marshes', 'Chapter III'),
-    wd('Vivi', 'Existence', 'Chapter III · "Vivi\'s word is existence"'),
-    q('How do you prove that you exist?', 'Chapter III · "Text on screen in gold"', kicker='Vivi'),
-    wd('Quina', 'Appetite', 'Chapter III · "Quina\'s word is appetite"'),
-    ch('IV', 'Garnet & Eiko', 'Identity · Family', 'Chapter IV title card'),
+    wd('Quina', 'Indulgence', 'Chapter III · "Quina\'s word is indulgence"'),
+    q('I do what I want! You have problem!?', 'Chapter III · "Text on screen in gold"', kicker='Quina'),
+    ch('IV', 'Garnet & Eiko', 'Devotion · Solitude', 'Chapter IV title card'),
     lt('Garnet til Alexandros XVII', 'Princess of Alexandria', 'Chapter IV'), lt('Madain Sari', 'Village of the summoners', 'Chapter IV'),
-    lt('Summoners', 'Callers of eidolons', 'Chapter IV'), lt('Eiko Carol', 'Last of the summoners', 'Chapter IV'),
-    lt('Mog / Madeen', 'Moogle and eidolon', 'Chapter IV'), lt('Regent Cid', 'Ruler of Lindblum', 'Chapter IV'),
+    lt('Summoners', 'Callers of eidolons', 'Chapter IV'),
     trio(['Sarah', 'Garnet', 'Dagger'], 'Chapter IV · "Text on screen: Sarah · Garnet · Dagger"', kicker='Three names'),
-    wd('Garnet', 'Identity', 'Chapter IV · "Her word is identity"'),
-    wd('Eiko', 'Family', 'Chapter IV · "Her word is family"'),
-    ch('V', 'Steiner · Beatrix · Freya · Amarant', 'Duty · Conscience · Memory · Trust', 'Chapter V title card'),
+    wd('Garnet', 'Devotion', 'Chapter IV · "Her word is devotion"'),
+    q('Someday I will be Queen, but I will always be myself.', 'Chapter IV · "Her line"', kicker='Garnet'),
+    lt('Eiko Carol', 'Last of the summoners', 'Chapter IV'),
+    wd('Eiko', 'Solitude', 'Chapter IV · "Her word is solitude"'),
+    q("I don't wanna be alone anymore...", 'Chapter IV · "Text on screen in gold"', kicker='Eiko'),
+    lt('Mog / Madeen', 'Moogle and eidolon', 'Chapter IV'), lt('Regent Cid', 'Ruler of Lindblum', 'Chapter IV'),
+    ch('V', 'Steiner · Beatrix · Freya · Amarant', 'Dilemma · Conscience · Despair · Arrogance', 'Chapter V title card'),
     lt('Adelbert Steiner', 'Captain, Knights of Pluto', 'Chapter V'), lt('Knights of Pluto', "Alexandria's royal guard", 'Chapter V'),
-    lt('General Beatrix', "Alexandria's general", 'Chapter V'), lt('Freya Crescent', 'Dragon knight of Burmecia', 'Chapter V'),
+    wd('Steiner', 'Dilemma', 'Chapter V · "His word is dilemma"'),
+    q('Having sworn fealty, must I spend my life in servitude?', 'Chapter V · "Text on screen in gold"', kicker='Steiner'),
+    lt('General Beatrix', "Alexandria's general", 'Chapter V'),
+    wd('Beatrix', 'Conscience', 'Chapter V · "here\'s ours: conscience"'),
+    lt('Freya Crescent', 'Dragon knight of Burmecia', 'Chapter V'),
     lt('Burmecia', 'Kingdom of rain', 'Chapter V'), lt('Cleyra', 'City in the sandstorm', 'Chapter V'),
-    lt('Sir Fratley', "Freya's lost love", 'Chapter V'), lt('Amarant Coral', 'The Flaming Amarant', 'Chapter V'),
-    wd('Steiner', 'Duty', 'Chapter V · "His word is duty"'),
-    wd('Beatrix', 'Conscience', 'Chapter V · "Her word is conscience"'),
-    wd('Freya', 'Memory', 'Chapter V · "Her word is memory"'),
-    q('Does love count if only one person remembers it?', 'Chapter V · "Text on screen in gold"', kicker='Freya'),
-    wd('Amarant', 'Trust', 'Chapter V · "His word is trust"'),
+    lt('Sir Fratley', "Freya's lost love", 'Chapter V'),
+    wd('Freya', 'Despair', 'Chapter V · "Her word is despair"'),
+    q('To be forgotten is worse than death.', 'Chapter V · "Text on screen in gold"', kicker='Freya'),
+    lt('Amarant Coral', 'The Flaming Amarant', 'Chapter V'),
+    wd('Amarant', 'Arrogance', 'Chapter V · "His word is arrogance"'),
+    q('The only dependable thing about the future is uncertainty.', 'Chapter V · "Text on screen in gold"', kicker='Amarant'),
     ch('VI', 'The Mirrors', 'Kuja · Garland · Brahne · Necron', 'Chapter VI title card'),
-    lt('Queen Brahne', 'Queen of Alexandria', 'Chapter VI'), lt('Garland', 'Keeper of Terra', 'Chapter VI'),
-    lt('Kuja', 'Angel of Death', 'Chapter VI'), lt('Necron', 'The wish for oblivion', 'Chapter VI'),
-    lt('The Crystal World', 'Where all life began', 'Chapter VI'),
+    lt('Queen Brahne', 'Queen of Alexandria', 'Chapter VI'), wd('Brahne', 'Greed', 'Chapter VI · Brahne'),
+    lt('Garland', 'Keeper of Terra', 'Chapter VI'), wd('Garland', 'Purpose', 'Chapter VI · Garland'),
+    lt('Kuja', 'Angel of Death', 'Chapter VI'),
     wd('Kuja', 'Mortality', 'Chapter VI · "Kuja\'s word is mortality"'),
-    wd('Garland', 'Purpose', 'Chapter VI · Garland'),
-    wd('Brahne', 'Greed', 'Chapter VI · Brahne'),
+    lt('The Crystal World', 'Where all life began', 'Chapter VI'),
+    lt('Necron', 'The wish for oblivion', 'Chapter VI'),
     wd('Necron', 'Oblivion', 'Chapter VI · "wishes for oblivion"'),
     q('Everything that lives fears death. Wouldn\'t it be kinder if nothing existed at all?', 'Chapter VI · "Necron\'s speech, text on screen"', kicker="Necron's argument"),
-    grid([{'word': w} for w in ['Belonging', 'Existence', 'Appetite', 'Identity', 'Family', 'Duty', 'Memory', 'Trust']],
+    grid([{'word': w} for w in ['Virtue', 'Sorrow', 'Indulgence', 'Devotion', 'Solitude', 'Dilemma', 'Despair', 'Arrogance']],
          'Outro · "Text on screen: the eight words"', title='Which word is yours?'),
 ]
 
@@ -181,6 +189,7 @@ V['trails'] = [
     q('The hero is us.', 'Clip 1_17 · "Title text in gold"'),
 ]
 
+FOLDER = {'ff9': 'ff9-v2'}  # v2: FF IX words from the Final Fantasy Wiki (4 Dec 2026)
 DUR = dict(chapter=3.5, lower=6, word=2.5, trio=5, grid=8, duo=6.5, spoiler=4, title=8)
 jobs, cues = [], {}
 for vid, items in V.items():
@@ -197,7 +206,7 @@ for vid, items in V.items():
         if typ == 'trio': dur = 4 + 0.75 * len(spec['items'])
         spec.update(type=typ, dur=dur)
         fn = {"title": f"{vid}-{i:02d}-title-card.mov", "spoiler": f"{vid}-{i:02d}-spoiler.mov"}.get(typ, f"{vid}-{i:02d}-{typ}-{slug(name)}.mov")
-        jobs.append(dict(out=f"out/{vid}/{fn}", spec=dict(spec, lite=True) if typ == 'title' else spec, stills=[round(dur * 0.6, 2)]))
+        jobs.append(dict(out=f"out/{FOLDER.get(vid, vid)}/{fn}", spec=dict(spec, lite=True) if typ == 'title' else spec, stills=[round(dur * 0.6, 2)]))
         if typ == 'title':  # full version with the rune ring, only used to build the .mp4 over fog
             jobs.append(dict(out=f"full/{vid}/{fn}", spec=spec, stills=[round(dur * 0.6, 2)]))
         cues[vid].append(dict(file=fn, cue=cue, type=typ, dur=dur, label=label))
