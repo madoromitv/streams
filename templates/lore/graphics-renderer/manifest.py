@@ -189,7 +189,7 @@ V['trails'] = [
     q('The hero is us.', 'Clip 1_17 · "Title text in gold"'),
 ]
 
-FOLDER = {'ff9': 'ff9-v2'}  # v2: FF IX words from the Final Fantasy Wiki (4 Dec 2026)
+FOLDER = {}  # video -> output folder, when it differs from the video id
 DUR = dict(chapter=3.5, lower=6, word=2.5, trio=5, grid=8, duo=6.5, spoiler=4, title=8)
 jobs, cues = [], {}
 for vid, items in V.items():
