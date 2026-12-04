@@ -145,8 +145,8 @@
 
 | # | File | Shows | When | Length |
 |---|---|---|---|---|
-| 1 | `kh-01-title-title-card.mov` | Title card · The Light in the Darkness | Clips 1 and 1_1 · title card | 8 s |
-| 2 | `kh-02-spoiler-spoiler.mov` | Spoiler card · Series-wide spoilers | Before clip 1_4 | 4 s |
+| 1 | `kh-01-title-card.mov` | Title card · The Light in the Darkness | Clips 1 and 1_1 · title card | 8 s |
+| 2 | `kh-02-spoiler.mov` | Spoiler card · Series-wide spoilers | Before clip 1_4 | 4 s |
 | 3 | `kh-03-quote-what-is-the-one-thing-that-connects-us-a.mov` | Quote card · What is the one thing that connects us all? | Clip 1_2 | 5 s |
 | 4 | `kh-04-chapter-the-three-forces.mov` | Chapter card · The Three Forces | Clip 1_4 | 3.5 s |
 | 5 | `kh-05-trio-light-darkness-the-in-between.mov` | Name card · Light · Darkness · The In-Between | Clips 1_5 to 1_7 | 6.25 s |

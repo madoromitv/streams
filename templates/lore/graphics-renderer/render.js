@@ -39,7 +39,7 @@ function serve() {
     }
     const n = Math.round(job.spec.dur * FPS);
     const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'png', '-i', '-',
-      '-c:v', 'png', '-pix_fmt', 'rgba', '-r', String(FPS), job.out], { stdio: ['pipe', 'inherit', 'inherit'] });
+      '-c:v', 'png', '-compression_level', '9', '-pix_fmt', 'rgba', '-r', String(FPS), job.out], { stdio: ['pipe', 'inherit', 'inherit'] });
     const done = new Promise((res, rej) => ff.on('close', c => c ? rej(new Error('ffmpeg ' + c)) : res()));
     for (let f = 0; f < n; f++) {
       const b64 = await page.evaluate(([s, t]) => { window.renderFrame(s, t); return document.getElementById('c').toDataURL('image/png').split(',')[1]; }, [job.spec, f / FPS]);

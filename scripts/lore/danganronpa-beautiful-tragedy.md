@@ -153,8 +153,8 @@ Facts in the recording that don't match the game. Re-record the line, or cut it.
 
 | # | File | Shows | When | Length |
 |---|---|---|---|---|
-| 1 | `danganronpa-01-title-title-card.mov` | Title card · Danganronpa | Clips 1 and 1_1 · title card | 8 s |
-| 2 | `danganronpa-02-spoiler-spoiler.mov` | Spoiler card · Full spoilers ahead | Before clip 1_5 | 4 s |
+| 1 | `danganronpa-01-title-card.mov` | Title card · Danganronpa | Clips 1 and 1_1 · title card | 8 s |
+| 2 | `danganronpa-02-spoiler.mov` | Spoiler card · Full spoilers ahead | Before clip 1_5 | 4 s |
 | 3 | `danganronpa-03-quote-what-is-the-ultimate-expression-of-hope.mov` | Quote card · What is the ultimate expression of hope? | Clip 1_2 | 5 s |
 | 4 | `danganronpa-04-chapter-the-ultimate-paradox.mov` | Chapter card · The Ultimate Paradox | Clip 1_5 | 3.5 s |
 | 5 | `danganronpa-05-lower-hopes-peak-academy.mov` | Lower third · Hope's Peak Academy | Clip 1_6 | 6 s |
@@ -162,7 +162,7 @@ Facts in the recording that don't match the game. Re-record the line, or cut it.
 | 7 | `danganronpa-07-chapter-the-class-trial.mov` | Chapter card · The Class Trial | Clip 1_9 | 3.5 s |
 | 8 | `danganronpa-08-lower-truth-bullets.mov` | Lower third · Truth Bullets | Clip 1_11 | 6 s |
 | 9 | `danganronpa-09-lower-monokuma.mov` | Lower third · Monokuma | Clip 1_12 | 6 s |
-| 10 | `danganronpa-10-quote-is-finding-the-truth-a-righteous-act-or-.mov` | Quote card · Is finding the truth a righteous act, or just another form of violence? | Clip 1_12 | 6 s |
+| 10 | `danganronpa-10-quote-is-finding-the-truth-a-righteous-act-or.mov` | Quote card · Is finding the truth a righteous act, or just another form of violence? | Clip 1_12 | 6 s |
 | 11 | `danganronpa-11-chapter-the-aesthetics-of-despair.mov` | Chapter card · The Aesthetics of Despair | Clip 1_13 | 3.5 s |
 | 12 | `danganronpa-12-lower-junko-enoshima.mov` | Lower third · Junko Enoshima | Clip 1_15 | 6 s |
 | 13 | `danganronpa-13-chapter-the-battle-of-ideologies.mov` | Chapter card · The Battle of Ideologies | Clip 1_16 | 3.5 s |

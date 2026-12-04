@@ -132,8 +132,8 @@
 
 | # | File | Shows | When | Length |
 |---|---|---|---|---|
-| 1 | `octopath-01-title-title-card.mov` | Title card · Eight Stories, One Journey | Clip 1 · title card | 8 s |
-| 2 | `octopath-02-spoiler-spoiler.mov` | Spoiler card · Light spoilers | Before clip 1_3 | 4 s |
+| 1 | `octopath-01-title-card.mov` | Title card · Eight Stories, One Journey | Clip 1 · title card | 8 s |
+| 2 | `octopath-02-spoiler.mov` | Spoiler card · Light spoilers | Before clip 1_3 | 4 s |
 | 3 | `octopath-03-quote-what-does-it-mean-to-journey.mov` | Quote card · What does it mean to journey? | Clip 1_2 | 5 s |
 | 4 | `octopath-04-chapter-the-eight-burdens.mov` | Chapter card · The Eight Burdens | Clip 1_3 | 3.5 s |
 | 5 | `octopath-05-lower-olberic.mov` | Lower third · Olberic | Clip 1_4 | 6 s |
@@ -149,7 +149,7 @@
 | 15 | `octopath-15-lower-travel-banter.mov` | Lower third · Travel Banter | Clip 1_15 | 6 s |
 | 16 | `octopath-16-chapter-the-tapestry-of-orsterra.mov` | Chapter card · The Tapestry of Orsterra | Clip 1_18 | 3.5 s |
 | 17 | `octopath-17-lower-orsterra.mov` | Lower third · Orsterra | Clip 1_18 | 6 s |
-| 18 | `octopath-18-grid-eight-threads.mov` | Word grid · Eight threads | Clip 1_19 · "The eight portraits with their word underneath" | 8.5 s |
+| 18 | `octopath-18-grid-eight-threads.mov` | Word grid · Eight threads | Clip 1_19 · "The eight portraits with their word underneath" | 8 s |
 | 19 | `octopath-19-word-olberic-honour.mov` | Word card · Olberic: Honour | Clip 1_19 · single word, if you cut portrait by portrait | 2.5 s |
 | 20 | `octopath-20-word-primrose-vengeance.mov` | Word card · Primrose: Vengeance | Clip 1_19 · single word, if you cut portrait by portrait | 2.5 s |
 | 21 | `octopath-21-word-tressa-curiosity.mov` | Word card · Tressa: Curiosity | Clip 1_19 · single word, if you cut portrait by portrait | 2.5 s |

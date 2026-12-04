@@ -136,8 +136,8 @@
 
 | # | File | Shows | When | Length |
 |---|---|---|---|---|
-| 1 | `trails-01-title-title-card.mov` | Title card · The Weave of Destiny | Clip 1 · title card | 8 s |
-| 2 | `trails-02-spoiler-spoiler.mov` | Spoiler card · Light spoilers | Before clip 1_3 | 4 s |
+| 1 | `trails-01-title-card.mov` | Title card · The Weave of Destiny | Clip 1 · title card | 8 s |
+| 2 | `trails-02-spoiler.mov` | Spoiler card · Light spoilers | Before clip 1_3 | 4 s |
 | 3 | `trails-03-quote-what-defines-a-hero.mov` | Quote card · What defines a hero? | Clip 1_1 | 5 s |
 | 4 | `trails-04-chapter-the-living-world-of-zemuria.mov` | Chapter card · The Living World of Zemuria | Clip 1_3 | 3.5 s |
 | 5 | `trails-05-lower-zemuria.mov` | Lower third · Zemuria | Clip 1_4 | 6 s |

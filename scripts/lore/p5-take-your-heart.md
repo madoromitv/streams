@@ -147,8 +147,8 @@
 
 | # | File | Shows | When | Length |
 |---|---|---|---|---|
-| 1 | `p5-01-title-title-card.mov` | Title card · Take Your Heart | Clips 1 and 1_1 · title card | 8 s |
-| 2 | `p5-02-spoiler-spoiler.mov` | Spoiler card · Full spoilers ahead | Before clip 1_4 | 4 s |
+| 1 | `p5-01-title-card.mov` | Title card · Take Your Heart | Clips 1 and 1_1 · title card | 8 s |
+| 2 | `p5-02-spoiler.mov` | Spoiler card · Full spoilers ahead | Before clip 1_4 | 4 s |
 | 3 | `p5-03-quote-what-does-it-mean-to-be-free.mov` | Quote card · What does it mean to be free? | Clip 1_3 · last line | 5 s |
 | 4 | `p5-04-chapter-the-metaverse.mov` | Chapter card · The Metaverse | Clip 1_4 | 3.5 s |
 | 5 | `p5-05-lower-the-metaverse.mov` | Lower third · The Metaverse | Clip 1_5 | 6 s |

@@ -135,12 +135,10 @@ function roundRect(c, x, y, w, h, r) {
   c.beginPath(); c.moveTo(x + r, y); c.arcTo(x + w, y, x + w, y + h, r); c.arcTo(x + w, y + h, x, y + h, r);
   c.arcTo(x, y + h, x, y, r); c.arcTo(x, y, x + w, y, r); c.closePath();
 }
-function scrim(c, a) {
+function scrim(c, a, level = 0.74) {
+  // flat on purpose: dithered gradients make every PNG frame several times bigger
   if (a <= 0) return;
-  c.save(); c.globalAlpha = a;
-  const g = c.createRadialGradient(W / 2, H / 2, 120, W / 2, H / 2, 1150);
-  g.addColorStop(0, 'rgba(11,8,18,0.62)'); g.addColorStop(1, 'rgba(11,8,18,0.92)');
-  c.fillStyle = g; c.fillRect(0, 0, W, H); c.restore();
+  c.save(); c.globalAlpha = a * level; c.fillStyle = C.night; c.fillRect(0, 0, W, H); c.restore();
 }
 function embers(c, t, a, seed = 7, n = 46, area = [0, 0, W, H]) {
   if (a <= 0) return;
@@ -167,7 +165,7 @@ const G = {};
 // Chapter card · 3.5 s · follows MadoromiLore_Graphics.jsx
 G.chapter = (c, t, s) => {
   const out = prog(t, 2.85, 3.45, E.inOut), vis = 1 - out;
-  img(c, 'chapter-shade', W / 2, H / 2, W, H, kf(t, 0, 0.5, 0, 1) * vis);
+  scrim(c, kf(t, 0, 0.5, 0, 1) * vis, 0.5);
   const rs = kf(t, 0, 1.2, 0.9, 1) + out * 0.1;
   ring(c, 960, 520, 640 * rs, kf(t, 0.1, 0.8, 0, 0.22) * vis, t);
   crystal(c, 960, kf(t, 0, 1.0, 392, 372), 58, kf(t, 0.1, 0.7, 0, 1) * vis, t);
@@ -211,7 +209,6 @@ G.lower = (c, t, s) => {
 G.quote = (c, t, s) => {
   const D = s.dur, out = prog(t, D - 0.7, D - 0.1, E.inOut), vis = 1 - out;
   scrim(c, kf(t, 0, 0.6, 0, 1) * vis);
-  embers(c, t, 0.5 * vis, 11);
   let size = s.size || 66;
   let lines = wrap(s.text, SERIF, size, 10, 1400, true);
   while (lines.length > 3 && size > 44) { size -= 4; lines = wrap(s.text, SERIF, size, 10, 1400, true); }
@@ -220,7 +217,7 @@ G.quote = (c, t, s) => {
   if (s.kicker) kicker(c, s.kicker, y0 - size - 30, kf(t, 0.15, 0.7, 0, 1) * vis);
   lines.forEach((ln, i) => {
     const a = i * 0.28;
-    drawText(c, ln, 960, y0 + i * lh, { family: SERIF, size, track: 10, italic: true, fill: 'gold', alpha: vis, glow: 'rgba(233,201,139,0.25)', glowBlur: 20, charFx: reveal(t, 0.3 + a, 1.2 + a, 10, 0.5) });
+    drawText(c, ln, 960, y0 + i * lh, { family: SERIF, size, track: 10, italic: true, fill: 'gold', alpha: vis, charFx: reveal(t, 0.3 + a, 1.2 + a, 10, 0.5) });
   });
   const ry = y0 + blockH + 52;
   rule(c, 960, ry, 900, vis, kf(t, 0.9, 1.7, 0, 0.6));
@@ -242,7 +239,6 @@ G.word = (c, t, s) => {
 G.trio = (c, t, s) => {
   const D = s.dur, out = prog(t, D - 0.7, D - 0.1, E.inOut), vis = 1 - out;
   scrim(c, kf(t, 0, 0.6, 0, 1) * vis);
-  embers(c, t, 0.45 * vis, 23);
   const sep = s.sep || '  ·  ';
   let size = s.size || 92;
   const full = s.items.join(sep);
@@ -268,7 +264,6 @@ G.trio = (c, t, s) => {
 G.grid = (c, t, s) => {
   const D = s.dur, out = prog(t, D - 0.7, D - 0.1, E.inOut), vis = 1 - out;
   scrim(c, kf(t, 0, 0.6, 0, 1) * vis);
-  embers(c, t, 0.4 * vis, 31);
   const n = s.items.length, cols = Math.min(4, n), rows = Math.ceil(n / cols);
   const cw = 400, rh = s.items[0].name ? 190 : 150;
   const top = 540 - (rows - 1) * rh / 2 + (s.title ? 70 : 0);
@@ -280,7 +275,7 @@ G.grid = (c, t, s) => {
     const t0 = (s.title ? 1.0 : 0.4) + i * 0.28, a = prog(t, t0, t0 + 0.6) * vis, dy = (1 - prog(t, t0, t0 + 0.6)) * 16;
     if (it.name) drawText(c, it.name.toUpperCase(), cx, cy - 58 + dy, { family: SANS, size: 20, track: 360, fill: C.lavender, alpha: a });
     const ws = fitSize(it.word, SERIF, 62, 30, cw - 40);
-    drawText(c, it.word, cx, cy + dy, { family: SERIF, size: ws, track: 30, fill: 'gold', alpha: a, glow: 'rgba(233,201,139,0.3)', glowBlur: 18 });
+    drawText(c, it.word, cx, cy + dy, { family: SERIF, size: ws, track: 30, fill: 'gold', alpha: a });
     rule(c, cx, cy + 30 + dy, 260, a * 0.8, 1);
   });
 };
@@ -289,7 +284,6 @@ G.grid = (c, t, s) => {
 G.duo = (c, t, s) => {
   const D = s.dur, out = prog(t, D - 0.7, D - 0.1, E.inOut), vis = 1 - out;
   scrim(c, kf(t, 0, 0.6, 0, 1) * vis);
-  embers(c, t, 0.45 * vis, 41);
   s.items.forEach((it, i) => {
     const cx = 960 + (i ? 1 : -1) * 380, t0 = 0.3 + i * 1.1, a = prog(t, t0, t0 + 0.7) * vis, dy = (1 - prog(t, t0, t0 + 0.7)) * 20;
     drawText(c, it.jp, cx, 560 + dy, { family: JP, size: 170, track: 80, fill: 'gold', alpha: a, glow: 'rgba(233,201,139,0.35)', glowBlur: 30 });
@@ -305,10 +299,7 @@ G.duo = (c, t, s) => {
 G.spoiler = (c, t, s) => {
   const D = s.dur, vis = Math.min(kf(t, 0, 0.35, 0, 1), 1 - prog(t, D - 0.45, D - 0.05, E.inOut));
   c.save(); c.globalAlpha = vis; c.fillStyle = C.night; c.fillRect(0, 0, W, H); c.restore();
-  img(c, 'glow-violet', 960, 520, W * 1.1, H * 1.1, 0.7 * vis);
-  img(c, 'vignette', 960, 540, W, H, vis);
-  embers(c, t, 0.55 * vis, 51);
-  ring(c, 960, 520, 700, 0.14 * vis, t);
+  embers(c, t, 0.55 * vis, 51, 28);
   crystal(c, 960, 330, 74, kf(t, 0.15, 0.7, 0, 1) * vis, t);
   kicker(c, 'Spoiler warning', 452, kf(t, 0.25, 0.7, 0, 1) * vis, { fill: '#E46AB0' });
   const size = fitSize(s.title, SERIF, 84, 40, 1500);
@@ -320,10 +311,10 @@ G.spoiler = (c, t, s) => {
 // Title card / intro · 8 s alpha overlay (composited over fog for the .mp4 version)
 G.title = (c, t, s) => {
   const D = s.dur, out = prog(t, D - 0.9, D - 0.1, E.inOut), vis = 1 - out;
-  embers(c, t, kf(t, 0, 1.5, 0, 0.9) * vis, 61, 70);
-  ring(c, 960, 520, kf(t, 0, 2.5, 940, 1000) * (1 + out * 0.08), kf(t, 0.1, 1.6, 0, 0.3) * vis, t, 0.02);
+  // lite: no rune ring, keeps the alpha .mov small enough to copy (the .mp4 over fog has it)
+  if (!s.lite) ring(c, 960, 520, kf(t, 0, 2.5, 940, 1000) * (1 + out * 0.08), kf(t, 0.1, 1.6, 0, 0.3) * vis, t, 0.02);
   const cy = kf(t, 0.3, 1.8, 236, 214);
-  crystal(c, 960, cy, 190, kf(t, 0.3, 1.4, 0, 1) * vis, t);
+  crystal(c, 960, cy, 190, kf(t, 0.3, 1.4, 0, 1) * vis, t, !s.lite);
   // kicker MADOROMI · LORE
   const ka = kf(t, 0.9, 1.6, 0, 1) * vis;
   const k1 = 'MADOROMI', k2 = '  ·  ', k3 = 'LORE';

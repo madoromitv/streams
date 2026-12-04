@@ -426,7 +426,7 @@ One word per character. This is our framing for the video, built from each arc; 
 | # | File | Shows | When | Length |
 |---|---|---|---|---|
 | 1 | `ff9-01-quote-why-live-when-everything-ends.mov` | Quote card · Why live, when everything ends? | Hook · "It's a question" | 5 s |
-| 2 | `ff9-02-spoiler-spoiler.mov` | Spoiler card · Full spoilers ahead | Intro sting · spoiler line | 4 s |
+| 2 | `ff9-02-spoiler.mov` | Spoiler card · Full spoilers ahead | Intro sting · spoiler line | 4 s |
 | 3 | `ff9-03-chapter-two-worlds-one-mist.mov` | Chapter card · Two Worlds, One Mist | Chapter I title card | 3.5 s |
 | 4 | `ff9-04-lower-gaia.mov` | Lower third · Gaia | Chapter I | 6 s |
 | 5 | `ff9-05-lower-terra.mov` | Lower third · Terra | Chapter I | 6 s |
@@ -487,4 +487,4 @@ One word per character. This is our framing for the video, built from each arc; 
 | 60 | `ff9-60-word-brahne-greed.mov` | Word card · Brahne: Greed | Chapter VI · Brahne | 2.5 s |
 | 61 | `ff9-61-word-necron-oblivion.mov` | Word card · Necron: Oblivion | Chapter VI · "wishes for oblivion" | 2.5 s |
 | 62 | `ff9-62-quote-everything-that-lives-fears-death-wouldn.mov` | Quote card · Everything that lives fears death. Wouldn't it be kinder if nothing existed at all? | Chapter VI · "Necron's speech, text on screen" | 6 s |
-| 63 | `ff9-63-grid-which-word-is-yours.mov` | Word grid · Which word is yours? | Outro · "Text on screen: the eight words" | 8.5 s |
+| 63 | `ff9-63-grid-which-word-is-yours.mov` | Word grid · Which word is yours? | Outro · "Text on screen: the eight words" | 8 s |

@@ -13,11 +13,11 @@
 - **Types:**
   - **chapter:** 3.5 s, matches `after-effects/MadoromiLore_Graphics.jsx`
   - **lower:** 6 s lower third
-  - **quote:** 5 to 6 s gold italic line over a dark scrim
+  - **quote:** 5 to 6 s gold italic line over a flat dark scrim (flat on purpose: gradients make PNG frames much bigger)
   - **word:** 2.5 s dedicated word
   - **trio / grid / duo:** name sequences, word grids, kanji pairs
   - **spoiler:** 4 s, opaque
-  - **title:** 8 s title card overlay
+  - **title:** 8 s title card overlay (the alpha `.mov` skips the rune ring to stay small; the `.mp4` over fog has it)
 - **Output home:** `B:\MADOROMI\Lore\Graphics\<video>\`
 
 ## Set up
@@ -30,7 +30,7 @@
 ## Render
 - **Build the job list:** `python3 manifest.py` writes `jobs.json` and `cues.json`
 - **Check stills first:** `node render.js jobs.json --stills`
-- **Render, 4 workers:** `node render.js jobs.json 0 4` … `node render.js jobs.json 3 4`
+- **Render, 4 workers:** `node render.js jobs.json 0 4` … `node render.js jobs.json 3 4`. Keep each file under 25 MB so it can be copied to PLUTO.
 - **Title card over fog (.mp4):** overlay the title `.mov` on `fog-loop.mp4` with `vignette.png` in ffmpeg
 
 ## Add a new video

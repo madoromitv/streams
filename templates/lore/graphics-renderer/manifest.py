@@ -3,7 +3,7 @@ python3 manifest.py -> jobs.json (for render.js) + cues.json (for the script tab
 import json, re
 
 def slug(s):
-    return re.sub(r'[^a-z0-9]+', '-', s.lower().replace("'", '')).strip('-')[:40]
+    return re.sub(r'[^a-z0-9]+', '-', s.lower().replace("'", ''))[:40].strip('-')
 
 V = {}  # video -> list of (cue, type, spec)
 
@@ -181,7 +181,7 @@ V['trails'] = [
     q('The hero is us.', 'Clip 1_17 · "Title text in gold"'),
 ]
 
-DUR = dict(chapter=3.5, lower=6, word=2.5, trio=5, grid=8.5, duo=6.5, spoiler=4, title=8)
+DUR = dict(chapter=3.5, lower=6, word=2.5, trio=5, grid=8, duo=6.5, spoiler=4, title=8)
 jobs, cues = [], {}
 for vid, items in V.items():
     cues[vid] = []
@@ -196,8 +196,10 @@ for vid, items in V.items():
         dur = DUR.get(typ) or (6 if len(spec['text']) > 48 else 5)
         if typ == 'trio': dur = 4 + 0.75 * len(spec['items'])
         spec.update(type=typ, dur=dur)
-        fn = f"{vid}-{i:02d}-{typ}-{slug(name)}.mov"
-        jobs.append(dict(out=f"out/{vid}/{fn}", spec=spec, stills=[round(dur * 0.6, 2)]))
+        fn = {"title": f"{vid}-{i:02d}-title-card.mov", "spoiler": f"{vid}-{i:02d}-spoiler.mov"}.get(typ, f"{vid}-{i:02d}-{typ}-{slug(name)}.mov")
+        jobs.append(dict(out=f"out/{vid}/{fn}", spec=dict(spec, lite=True) if typ == 'title' else spec, stills=[round(dur * 0.6, 2)]))
+        if typ == 'title':  # full version with the rune ring, only used to build the .mp4 over fog
+            jobs.append(dict(out=f"full/{vid}/{fn}", spec=spec, stills=[round(dur * 0.6, 2)]))
         cues[vid].append(dict(file=fn, cue=cue, type=typ, dur=dur, label=label))
 json.dump(jobs, open('jobs.json', 'w'), ensure_ascii=False, indent=1)
 json.dump(cues, open('cues.json', 'w'), ensure_ascii=False, indent=1)

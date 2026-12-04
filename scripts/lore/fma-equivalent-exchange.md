@@ -138,9 +138,9 @@
 
 | # | File | Shows | When | Length |
 |---|---|---|---|---|
-| 1 | `fma-01-title-title-card.mov` | Title card · The Law of Equivalent Exchange | Clip 1 · title card | 8 s |
-| 2 | `fma-02-spoiler-spoiler.mov` | Spoiler card · Full spoilers ahead | Before clip 1_1 | 4 s |
-| 3 | `fma-03-quote-to-obtain-something-of-equal-value-must-.mov` | Quote card · To obtain, something of equal value must be lost. | Clip 1_1 | 6 s |
+| 1 | `fma-01-title-card.mov` | Title card · The Law of Equivalent Exchange | Clip 1 · title card | 8 s |
+| 2 | `fma-02-spoiler.mov` | Spoiler card · Full spoilers ahead | Before clip 1_1 | 4 s |
+| 3 | `fma-03-quote-to-obtain-something-of-equal-value-must.mov` | Quote card · To obtain, something of equal value must be lost. | Clip 1_1 | 6 s |
 | 4 | `fma-04-lower-edward-elric.mov` | Lower third · Edward Elric | Clip 1_2 | 6 s |
 | 5 | `fma-05-lower-alphonse-elric.mov` | Lower third · Alphonse Elric | Clip 1_2 | 6 s |
 | 6 | `fma-06-chapter-the-price-of-hubris.mov` | Chapter card · The Price of Hubris | Clip 1_4 | 3.5 s |
