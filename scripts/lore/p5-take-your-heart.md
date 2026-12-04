@@ -51,10 +51,10 @@
 
 | Clip | Voice | Visuals |
 |---|---|---|
-| 1 | Take Your Heart: the Rebellion of Persona 5. | Calling card title |
+| 1 | Take Your Heart: the Rebellion of Persona 5. | Calling card title · 🎴 #1 |
 | 1_1 | The mask we all wear: Persona 5's fight for the human spirit. | Subtitle, Joker's mask |
 | 1_2 | Look around. The corrupt adult in power. The system that protects him. The victim forced into silence. Now, what if you could do something about it? What if you could break into that man's soul, and force a confession? | Shujin Academy, then the Metaverse Nav app |
-| 1_3 | Persona 5 isn't just a game about teenage superheroes. It's a visceral, stylish and deeply philosophical scream of rage against a society that demands conformity, covers up abuse and crushes the individual. It asks one electrifying question: in a world that tells you to sit down and shut up, what does it mean to be free? | Phantom Thieves all-out attack splash |
+| 1_3 | Persona 5 isn't just a game about teenage superheroes. It's a visceral, stylish and deeply philosophical scream of rage against a society that demands conformity, covers up abuse and crushes the individual. It asks one electrifying question: in a world that tells you to sit down and shut up, what does it mean to be free? | Phantom Thieves all-out attack splash · 🎴 #3 |
 
 ### I · The Metaverse: the World as a Prison
 
@@ -62,8 +62,8 @@
 
 | Clip | Voice | Visuals |
 |---|---|---|
-| 1_4 | The Metaverse: the world as a prison. | Chapter card I |
-| 1_5 | The core mechanic of Persona 5 is the Metaverse, a world born from the distorted desires of the human heart. A corrupt person's inner world manifests as a Palace, a fortified dungeon reflecting their sin. | Palace entrance transition |
+| 1_4 | The Metaverse: the world as a prison. | Chapter card I · 🎴 #2 before this clip · 🎴 #4 |
+| 1_5 | The core mechanic of Persona 5 is the Metaverse, a world born from the distorted desires of the human heart. A corrupt person's inner world manifests as a Palace, a fortified dungeon reflecting their sin. | Palace entrance transition · 🎴 #5 #6 |
 | 1_6 | This isn't just a cool gameplay hook. It's the game's central metaphor. The Palace is the hidden inner truth of a person, while the real world is the carefully constructed lie they present to society. | Split screen: Shujin vs Kamoshida's castle |
 | 1_7 | Kamoshida's castle isn't a metaphor. It's a literal manifestation of his view of the school as his personal castle, and the students as his slaves. Kaneshiro's bank is how he sees the world: a transaction, where everything and everyone has a price. The Phantom Thieves don't just fight monsters. They battle the warped perceptions that allow evil to thrive in the light of day. | Kamoshida's castle, Kaneshiro's bank |
 
@@ -73,9 +73,9 @@
 
 | Clip | Voice | Visuals |
 |---|---|---|
-| 1_8 | The Persona and the mask. | Chapter card II |
+| 1_8 | The Persona and the mask. | Chapter card II · 🎴 #7 |
 | 1_10 | To fight in this world, the characters must summon their Persona: a powerful manifestation of their inner self, their true face. But to do so, they must first tear off their mask. | Joker ripping off his mask, Arsène |
-| 1_11 | This act is the ultimate rebellion. In Japanese society, and in many of our own, we wear a public face, *tatemae*, to conform and keep the peace. Our true feelings, *honne*, are hidden away. | Text on screen: 建前 tatemae · 本音 honne |
+| 1_11 | This act is the ultimate rebellion. In Japanese society, and in many of our own, we wear a public face, *tatemae*, to conform and keep the peace. Our true feelings, *honne*, are hidden away. | Text on screen: 建前 tatemae · 本音 honne · 🎴 #8 |
 | 1_12 | The awakening of a Persona is the violent, glorious moment when a character says "no more". They reject the masks society has forced on them, the victim, the outcast, the pushover, and embrace their rebellious true self. Your Persona is your soul screaming: I will not be defined by your corruption. | Ryuji, Ann and Makoto awakenings |
 
 ### III · The Sins of Society
@@ -84,11 +84,11 @@
 
 | Clip | Voice | Visuals |
 |---|---|---|
-| 1_13 | The sins of society. | Chapter card III |
+| 1_13 | The sins of society. | Chapter card III · 🎴 #9 |
 | 1_14 | The villains of Persona 5 are not fantasy monsters. They are chillingly real archetypes of societal rot. | Target portraits |
-| 1_15 | Suguru Kamoshida is the abusive authority figure who believes his position makes him untouchable. Ichiryusai Madarame is a celebrated artist who exploits the vulnerable for his own gain, representing the corruption of art and mentorship. | Kamoshida, Madarame |
-| 1_16 | Junya Kaneshiro is the predatory capitalist, seeing human beings as nothing but wallets. | Kaneshiro |
-| 1_17 | Kunikazu Okumura is a heartless corporate CEO, treating his employees as disposable cogs in a machine. | Okumura's spaceport |
+| 1_15 | Suguru Kamoshida is the abusive authority figure who believes his position makes him untouchable. Ichiryusai Madarame is a celebrated artist who exploits the vulnerable for his own gain, representing the corruption of art and mentorship. | Kamoshida, Madarame · 🎴 #10 #11 |
+| 1_16 | Junya Kaneshiro is the predatory capitalist, seeing human beings as nothing but wallets. | Kaneshiro · 🎴 #12 |
+| 1_17 | Kunikazu Okumura is a heartless corporate CEO, treating his employees as disposable cogs in a machine. | Okumura's spaceport · 🎴 #13 |
 | 1_18 | The game argues that these are not isolated bad apples. They are symptoms of a sick system: a society that prioritises reputation over truth, power over justice, and conformity over integrity. | Shibuya crossing, crowds |
 
 ### IV · Rebellion and the Confidant System
@@ -97,8 +97,8 @@
 
 | Clip | Voice | Visuals |
 |---|---|---|
-| 1_19 | Rebellion and the Confidant system. | Chapter card IV |
-| 1_20 | But Persona 5 isn't just about tearing down the corrupt. It's about building something better. This is embodied in the Confidant system. By day, you are a student. You build relationships with a troubled politician, a disgraced doctor and an exploited teacher. You hear their stories. You help them reclaim their own agency. These aren't side quests. They are the heart of the rebellion. The ultimate power of the Phantom Thieves doesn't come from a god or a weapon. It comes from the unbreakable bonds of trust they forge. The Confidant system is a quiet, personal revolution. It's the game arguing that true change starts not with a grand heist, but with helping the person right next to you. | Yoshida, Takemi, Kawakami Confidant rank-ups |
+| 1_19 | Rebellion and the Confidant system. | Chapter card IV · 🎴 #14 |
+| 1_20 | But Persona 5 isn't just about tearing down the corrupt. It's about building something better. This is embodied in the Confidant system. By day, you are a student. You build relationships with a troubled politician, a disgraced doctor and an exploited teacher. You hear their stories. You help them reclaim their own agency. These aren't side quests. They are the heart of the rebellion. The ultimate power of the Phantom Thieves doesn't come from a god or a weapon. It comes from the unbreakable bonds of trust they forge. The Confidant system is a quiet, personal revolution. It's the game arguing that true change starts not with a grand heist, but with helping the person right next to you. | Yoshida, Takemi, Kawakami Confidant rank-ups · 🎴 #15 |
 
 ### V · The True Treasure
 
@@ -106,8 +106,8 @@
 
 | Clip | Voice | Visuals |
 |---|---|---|
-| 1_21 | The true treasure. | Chapter card V |
-| 1_22 | The final boss of Persona 5 is not a man. It is a god, Yaldabaoth, born from humanity's collective desire to be controlled: to be told what to do, to have their burdens taken away, to no longer think for themselves. The Phantom Thieves' final heist is to steal back the future from a god that promises peace through slavery. They fight for the right to struggle, to make mistakes, to feel pain, and to be free. So what does it mean to take your heart? It's not about stealing a physical object. It's a call to awakening: to rip off the mask of complacency, to confront the Palaces in our own world, the corruption, the injustice, the apathy, and to realise that our greatest power lies not in a Persona, but in the courage to connect with others and fight for a world where everyone can be their true, rebellious self. | Yaldabaoth, Satanael's final shot, the team walking off |
+| 1_21 | The true treasure. | Chapter card V · 🎴 #16 |
+| 1_22 | The final boss of Persona 5 is not a man. It is a god, Yaldabaoth, born from humanity's collective desire to be controlled: to be told what to do, to have their burdens taken away, to no longer think for themselves. The Phantom Thieves' final heist is to steal back the future from a god that promises peace through slavery. They fight for the right to struggle, to make mistakes, to feel pain, and to be free. So what does it mean to take your heart? It's not about stealing a physical object. It's a call to awakening: to rip off the mask of complacency, to confront the Palaces in our own world, the corruption, the injustice, the apathy, and to realise that our greatest power lies not in a Persona, but in the courage to connect with others and fight for a world where everyone can be their true, rebellious self. | Yaldabaoth, Satanael's final shot, the team walking off · 🎴 #17 #18 |
 
 ### Outro
 
@@ -144,6 +144,7 @@
 - **Title card:** `p5-01-title-card.mp4` is the same card over the Lore fog, ready to drop in; use the `.mov` instead to lay it over your own footage
 - **Reused from the Lore kit:** `MadoromiLore_Extras\overlays\subscribe-popup-alpha.mov` for the subscribe card, `MadoromiLore_AE\renders\lore-outro.mp4` for the end screen, `MadoromiLore_Extras\overlays\transition-alpha.mov` between chapters
 - **Game footage and stills:** everything else in the Visuals column is your own capture
+- **In the script:** 🎴 #N in the Visuals column (or on a chapter's title card or lower-thirds line) is graphic N in the table below
 
 | # | File | Shows | When | Length |
 |---|---|---|---|---|

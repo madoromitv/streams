@@ -98,7 +98,7 @@ Each party member's word and quote come from the top of their page on the [Final
 | Voice | Visuals |
 |---|---|
 | At the very end of Final Fantasy IX / the last enemy you fight isn't a king, or a god, or a villain with a plan. // | Black screen, then the Crystal World slowly fades in |
-| It's a **question**. / ~slow~ *Why live, when everything ends?* // | Necron's first appearance, slow push-in |
+| It's a **question**. / ~slow~ *Why live, when everything ends?* // | Necron's first appearance, slow push-in · 🎴 #1 |
 | And every single character you've travelled with / has already been answering it, / in their own way, / from the very first scene. // | Fast, soft montage: Zidane, Vivi, Garnet, Steiner, Freya, Quina, Eiko, Amarant |
 | So tonight, / let's drift through all of them. // | Fade to night `#0B0812` |
 
@@ -111,14 +111,14 @@ Each party member's word and quote come from the top of their page on the [Final
 | Voice | Visuals |
 |---|---|
 | ~slow~ Welcome back, dreamers. / Get cosy. / This one's a long one. // | Intro animation · sleepy-moon mascot |
-| Full spoilers for Final Fantasy IX, / ending included. // | Spoiler card, gold text on night |
+| Full spoilers for Final Fantasy IX, / ending included. // | Spoiler card, gold text on night · 🎴 #2 |
 
 ---
 
 ## 5. Chapters
 
 ### Chapter I · Two Worlds, One Mist
-- **Title card:** "I · Two Worlds, One Mist"
+- **Title card:** "I · Two Worlds, One Mist" · 🎴 #3
 - **Music:** Old Runes
 - **Key point:** Gaia's souls are being blocked to feed a dying world, Terra. The Mist is those trapped souls. Every character's struggle grows out of this, and each carries one word.
 - **Length:** about 4 min
@@ -138,12 +138,12 @@ Each party member's word and quote come from the top of their page on the [Final
 | Keep that in mind. / Because every character we're about to meet / is stuck too. // | Fade |
 | And each of them carries **one word**. / Not always a kind one. / Sorrow. / Solitude. / Despair. // The word is the weight they carry. / Their story is what they do with it. // | The party's portraits, one by one |
 
-- **Lower thirds:** Gaia · Terra · Garland, Terran · The Iifa Tree · The Mist · Genomes
+- **Lower thirds (🎴):** Gaia #4 · Terra #5 · Garland #6 · The Iifa Tree #7 · The Mist #8 · Genomes #9 · place each on the first shot of that name
 
 ---
 
 ### Chapter II · Zidane: Virtue
-- **Title card:** "II · Zidane · *Virtue*"
+- **Title card:** "II · Zidane · *Virtue*" · 🎴 #10
 - **Music:** Drift
 - **Key point:** Zidane's virtue is goodness that asks for nothing back. Then he learns he was built to destroy Gaia, and his virtue has to survive the truth about himself.
 - **Length:** about 4 min
@@ -152,8 +152,8 @@ Each party member's word and quote come from the top of their page on the [Final
 |---|---|
 | **Zidane Tribal.** / Thief. / Flirt. / Member of Tantalus. / And the one who always jumps first. // | Opening scene on the Prima Vista |
 | He was found as a child / and raised by **Baku**, / the boss of the Tantalus theatre troupe. / He has no memory of where he came from, / only a vague dream / of a **blue light**. // | Baku, Tantalus hideout · lower third |
-| His line, / the one the whole game is built on, / is simple: / **"You don't need a reason to help people."** // | Text on screen in gold |
-| His word is **virtue**. / Not the polished kind. / He's a thief, / a flirt, / a show-off. / It's simpler than that: / he does the right thing / and never asks what it's worth. // | Zidane helping a stranger in Lindblum |
+| His line, / the one the whole game is built on, / is simple: / **"You don't need a reason to help people."** // | Text on screen in gold · 🎴 #14 |
+| His word is **virtue**. / Not the polished kind. / He's a thief, / a flirt, / a show-off. / It's simpler than that: / he does the right thing / and never asks what it's worth. // | Zidane helping a stranger in Lindblum · 🎴 #15 |
 | For three discs / that line feels like a personality. / Then we reach Terra, / and it becomes a **choice**. // | Bran Bal |
 | Because Zidane is a Genome. / Made by Garland. / The blue light was Terra. / He was built to be the next Angel of Death, / and Kuja, / afraid of being replaced, / dropped him on Gaia as a baby. // | Garland revealing the truth in Pandemonium |
 | ~slow~ Everything he thought was his / turns out to have been planned for him. // | Zidane alone, camera slowly pulls away |
@@ -163,12 +163,12 @@ Each party member's word and quote come from the top of their page on the [Final
 | That's what his **virtue** was building all along. / Not a reward. / People who refuse to leave him. / Where he was made / stops mattering. // | Fade |
 | And at the very end, / he goes back into the collapsing Iifa Tree / to save **Kuja**, / the brother who threw him away. / Because if you don't need a reason to help people, / that has to include him. // That's the test of a virtue: / whether it holds / for the person who least deserves it. // | Zidane running into the roots |
 
-- **Lower thirds:** Zidane Tribal · Tantalus · Baku · Genome · Mikoto
+- **Lower thirds (🎴):** Zidane Tribal #11 · Tantalus #12 · Baku #13 · Genome #16 · Mikoto #17 · place each on the first shot of that name
 
 ---
 
 ### Chapter III · Vivi and Quina: Sorrow and Indulgence
-- **Title card:** "III · Vivi · *Sorrow* — Quina · *Indulgence*"
+- **Title card:** "III · Vivi · *Sorrow* — Quina · *Indulgence*" · 🎴 #18
 - **Music:** Fading Memory (Vivi), then Lumen (Quina)
 - **Key point:** Vivi carries sorrow: a made thing asking if it is truly alive. Quina carries indulgence: life is understood by living, and tasting, all of it.
 - **Length:** about 5 min
@@ -181,7 +181,7 @@ Each party member's word and quote come from the top of their page on the [Final
 | He thinks he's a boy / raised by his grandpa, **Quan**. / Then, in the village of Dali, / he finds an underground factory / turning out **Black Mages** / that look exactly like him. // | Dali windmill, the factory |
 | They're weapons, / made with Mist, / built by Kuja for Queen Brahne. / And they don't last. / Most of them **stop** / after about a year. // | Black Mage soldiers marching |
 | ~slow~ Imagine learning that. / That you were made. / That you have an end date. / That you might not be a person at all. // | Vivi alone on a hill at night |
-| Vivi's word is **sorrow**. / Not tragedy. / Not anger. / A quiet sadness, / with the most honest question in the game underneath it: / *"How do you prove that you exist…? / Maybe we don't exist…"* // | Text on screen in gold |
+| Vivi's word is **sorrow**. / Not tragedy. / Not anger. / A quiet sadness, / with the most honest question in the game underneath it: / *"How do you prove that you exist…? / Maybe we don't exist…"* // | Text on screen in gold · 🎴 #23 #24 |
 | ~slow~ It's the sorrow of a child / who has just learned what the adults around him / have spent their lives not thinking about. // | Vivi looking at the stars |
 | He meets the Black Mages who woke up. / The ones who left the army, / built a village, / and tried to learn what living means. / They name each other. / They bury the ones who stop. / One of them asks what a grave is for. // | Black Mage Village, the cemetery |
 | And slowly, / Vivi's answer changes. / Not "am I real?" / but "what will I do with the time I have?" // | Vivi in battle, casting |
@@ -195,18 +195,18 @@ Each party member's word and quote come from the top of their page on the [Final
 |---|---|
 | And then / there's **⟨Quina Quen⟩**. // | Quina at the Qu's Marsh, frog in mouth |
 | A Qu. / Student of the same Quan who raised Vivi. / Sent out by their master with one goal: / **travel the world, / and eat everything.** // | Qu's Marsh, Quale |
-| Quina's word is **indulgence**. / And their motto: / *"I do what I want! / You have problem!?"* // | Text on screen in gold |
+| Quina's word is **indulgence**. / And their motto: / *"I do what I want! / You have problem!?"* // | Text on screen in gold · 🎴 #27 #28 |
 | It sounds like a joke. / It's not. / It's a philosophy. // | Quina's Eat command |
 | The Qu believe / you can't understand something / until you've experienced it. / Tasted it. / Not from a book, / not from a lecture. / By living. // | Quina in every town, curious |
 | In a game full of characters / asking what life **means**, / Quina is the one who just… / **lives** it. / Hungry for all of it. // Indulgence, / in a world this short, / might be the wisest answer anyone gives. // | Montage of Quina scenes |
 | ~slow~ And in the ending, / Quina is cooking in the castle kitchens. / Still learning the world / one taste at a time. // | Ending kitchen scene |
 
-- **Lower thirds:** Vivi Ornitier · Black Mages · Black Mage Village · Quan · Quina Quen · The Qu
+- **Lower thirds (🎴):** Vivi Ornitier #19 · Black Mages #20 · Black Mage Village #21 · Quan #22 · Quina Quen #25 · The Qu #26 · place each on the first shot of that name
 
 ---
 
 ### Chapter IV · Garnet and Eiko: Devotion and Solitude
-- **Title card:** "IV · Garnet · *Devotion* — Eiko · *Solitude*"
+- **Title card:** "IV · Garnet · *Devotion* — Eiko · *Solitude*" · 🎴 #29
 - **Music:** Mist Rising
 - **Key point:** the last two summoners. Garnet's devotion nearly costs her herself; Eiko's solitude ends when she lets people in.
 - **Length:** about 5 min
@@ -221,12 +221,12 @@ Each party member's word and quote come from the top of their page on the [Final
 | But she isn't who she thinks she is either. / She was born **Sarah**, / in ⟨Madain Sari⟩, / village of the **summoners**. // | Madain Sari ruins · lower third |
 | When she was a little girl, / a great **eye** appeared in the sky / and the village was destroyed. / She and her mother escaped by boat / through a storm. / Her mother didn't survive. // | The Eye of the Invincible, storm at sea |
 | The King and Queen of Alexandria / had just lost their own daughter. / They took Sarah in / and raised her as **Garnet**. // | Alexandria, the old royal family |
-| Three names. / A summoner, / a princess, / a girl who wants to be ordinary. // | Text on screen: Sarah · Garnet · Dagger |
-| Her word is **devotion**. / To her people. / To her duty. / To a mother / who no longer deserves it. // | Garnet praying in the castle chapel |
+| Three names. / A summoner, / a princess, / a girl who wants to be ordinary. // | Text on screen: Sarah · Garnet · Dagger · 🎴 #33 |
+| Her word is **devotion**. / To her people. / To her duty. / To a mother / who no longer deserves it. // | Garnet praying in the castle chapel · 🎴 #34 |
 | Her eidolons get ripped out of her. / Her adoptive mother is consumed by greed. / Alexandria burns. / And Garnet loses her **voice**. // | Bahamut over Alexandria, Garnet silent |
 | ~slow~ She doesn't speak / because she doesn't know / who she's supposed to be speaking as. // | Garnet's silence in battle, failed commands |
 | Then she cuts her hair. / Not to become someone new, / but to stop letting others decide who she is. // | The hair-cutting scene |
-| Her line: / *"Someday I will be Queen, / but I will always be myself."* // | Text on screen in gold |
+| Her line: / *"Someday I will be Queen, / but I will always be myself."* // | Text on screen in gold · 🎴 #35 |
 | That's devotion done right. / Giving yourself to something / without giving yourself away. // | Coronation |
 | By the end she is **Queen Garnet**, / but she chose it. / She stands on the stage, / and she's the one who runs down the steps / to Zidane. // | Ending: Garnet running to Zidane |
 
@@ -236,19 +236,19 @@ Each party member's word and quote come from the top of their page on the [Final
 |---|---|
 | And then there's the other survivor. / **Eiko Carol.** / Six years old. / Living alone in the ruins of Madain Sari / with a group of **moogles**. // | Eiko in Madain Sari, the moogles |
 | She's loud, / bossy, / and desperately trying to be grown up. / Because she has no one. // | Eiko scolding Zidane |
-| She's the last of the summoners / who still lives in the village, / keeping watch over the Eidolon Wall. / Her word is **solitude**. // | Eidolon Wall |
-| And under all the bossiness, / one line: / *"I don't wanna be alone anymore…"* // | Text on screen in gold |
+| She's the last of the summoners / who still lives in the village, / keeping watch over the Eidolon Wall. / Her word is **solitude**. // | Eidolon Wall · 🎴 #37 |
+| And under all the bossiness, / one line: / *"I don't wanna be alone anymore…"* // | Text on screen in gold · 🎴 #38 |
 | When Kuja tries to take her eidolons, / her moogle friend **Mog** / reveals she was an eidolon all along, / **Madeen**, / protecting her. // | Mog transforming into Madeen |
 | ~slow~ She was never as alone as she thought. // | Hold on Eiko |
 | And in the ending, / she's adopted by **Regent Cid** and his wife **Hilda**. / The girl who had no family / gets one. / Found, / not born. // | Lindblum, Cid and Hilda |
 | Two summoners. / One so devoted to everyone else / she nearly lost herself. / One so alone / she had no one to be devoted to. / And both end up choosing who they are. // | Garnet and Eiko side by side |
 
-- **Lower thirds:** Garnet / Sarah / Dagger · Madain Sari · Summoners · Eiko Carol · Mog / Madeen · Regent Cid
+- **Lower thirds (🎴):** Garnet til Alexandros XVII #30 · Madain Sari #31 · Summoners #32 · Eiko Carol #36 · Mog / Madeen #39 · Regent Cid #40 · place each on the first shot of that name
 
 ---
 
 ### Chapter V · Steiner, Beatrix, Freya and Amarant: Dilemma, Conscience, Despair and Arrogance
-- **Title card:** "V · Steiner · Beatrix · Freya · Amarant" (subtitle: *Dilemma · Conscience · Despair · Arrogance*)
+- **Title card:** "V · Steiner · Beatrix · Freya · Amarant" (subtitle: *Dilemma · Conscience · Despair · Arrogance*) · 🎴 #41
 - **Music:** Lumen, then Drift for Freya
 - **Key point:** four warriors and four burdens: a dilemma, a conscience, despair and arrogance. Each is forced to choose what they're really loyal to.
 - **Length:** about 6 min
@@ -258,9 +258,9 @@ Each party member's word and quote come from the top of their page on the [Final
 | Voice | Visuals |
 |---|---|
 | **Adelbert Steiner.** / Captain of the Knights of Pluto. / Clanks when he walks. / Calls Zidane a monkey. // | Steiner chasing Zidane |
-| His word is **dilemma**. / He serves the **crown** of Alexandria, / without question. / And then the questions start. // | Knights of Pluto lined up |
+| His word is **dilemma**. / He serves the **crown** of Alexandria, / without question. / And then the questions start. // | Knights of Pluto lined up · 🎴 #44 |
 | So when the crown starts doing terrible things, / Steiner is stuck. / The Queen he serves / is hunting the princess he's sworn to protect. // | Brahne's armies |
-| *"Having sworn fealty, / must I spend my life in servitude?"* // | Text on screen in gold |
+| *"Having sworn fealty, / must I spend my life in servitude?"* // | Text on screen in gold · 🎴 #45 |
 | His whole arc is one slow answer to that dilemma: / loyalty was never about the throne. / It was about **Garnet**. / The person. // | Steiner kneeling to Garnet |
 | ~slow~ He learns to trust the "monkey" he despised. / And he learns that being loyal / sometimes means saying no. // | Steiner and Zidane fighting side by side |
 
@@ -268,7 +268,7 @@ Each party member's word and quote come from the top of their page on the [Final
 
 | Voice | Visuals |
 |---|---|
-| Beatrix, / Alexandria's general, / is the same story in a mirror. / The game doesn't give her a word, / so here's ours: / **conscience**. // | Beatrix's entrance, sword drawn |
+| Beatrix, / Alexandria's general, / is the same story in a mirror. / The game doesn't give her a word, / so here's ours: / **conscience**. // | Beatrix's entrance, sword drawn · 🎴 #47 |
 | She cuts down the party / three times. / She leads the attack on Burmecia. / She's the best soldier the Queen has. // | Beatrix battles, Burmecia |
 | Until she sees what the Queen is willing to do to her own daughter. / And she turns her sword around. // | Beatrix choosing Garnet |
 | She and Steiner defend Alexandria together, / and in the end, / they stand guard side by side. / Two people who learned / that an order doesn't make something right. // | Steiner and Beatrix in the ending |
@@ -281,7 +281,7 @@ Each party member's word and quote come from the top of their page on the [Final
 | She left home / to search for the man she loved, / **Sir ⟨Fratley⟩**, / who went off to prove himself / and never came back. // | Burmecia in the rain |
 | While she's away, / her home, Burmecia, / is crushed by Brahne's Black Mages. / The refuge of ⟨Cleyra⟩ / is erased by a summoned eidolon. / Her people scatter. // | Burmecia falling, Odin at Cleyra |
 | And when she finally finds Fratley, / he's alive. / But he doesn't **remember** her. // | Fratley not recognising Freya |
-| Her word is **despair**. / *"To be forgotten / is worse than death."* // | Text on screen in gold |
+| Her word is **despair**. / *"To be forgotten / is worse than death."* // | Text on screen in gold · 🎴 #52 #53 |
 | And her question is the most painful one in the game: / does love count / if only one person remembers it? // | Freya alone in the rain |
 | She chooses to stay anyway. / Not to make him remember, / but to start again. / In the ending, / Fratley tells her / he'd like to get to know her. // | Ending: Freya and Fratley in Burmecia |
 | ~slow~ Despair isn't where she ends. / Being remembered isn't only the past. / Sometimes it's something you build, / one more time. // | Hold, music swell |
@@ -292,16 +292,16 @@ Each party member's word and quote come from the top of their page on the [Final
 |---|---|
 | And then / **Amarant Coral**. / "The Flaming Amarant." / A bounty hunter / with a grudge against Zidane. // | Amarant's first appearance |
 | He joins the party / not out of friendship / but to understand / how someone like Zidane / keeps winning. // | Amarant watching Zidane |
-| His word is **arrogance**. / He's always worked alone. / He thinks relying on others is weakness. / *"The only dependable thing about the future / is uncertainty."* / So he depends on no one. // | Text on screen in gold, over Amarant alone at the edge of a scene |
+| His word is **arrogance**. / He's always worked alone. / He thinks relying on others is weakness. / *"The only dependable thing about the future / is uncertainty."* / So he depends on no one. // | Text on screen in gold, over Amarant alone at the edge of a scene · 🎴 #55 #56 |
 | And slowly he sees it. / The party doesn't win / in spite of needing each other. / They win **because** of it. // | Party together in battle |
 | ~slow~ In the ending he's still rough, / still sarcastic, / but he's set the arrogance down. / He's not alone anymore. // | Ending: Amarant and Lani |
 
-- **Lower thirds:** Adelbert Steiner · Knights of Pluto · General Beatrix · Freya Crescent · Burmecia · Cleyra · Sir Fratley · Amarant Coral
+- **Lower thirds (🎴):** Adelbert Steiner #42 · Knights of Pluto #43 · General Beatrix #46 · Freya Crescent #48 · Burmecia #49 · Cleyra #50 · Sir Fratley #51 · Amarant Coral #54 · place each on the first shot of that name
 
 ---
 
 ### Chapter VI · Kuja, Garland, Brahne and Necron: The Mirrors
-- **Title card:** "VI · The Mirrors"
+- **Title card:** "VI · The Mirrors" · 🎴 #57
 - **Music:** Old Runes, then silence for Necron, then 🎵 Theme · Gaia Waltz · `Themes\ff9-gaia-waltz.wav` from the party's answer to the end of the chapter
 - **Key point:** the villains are the heroes' questions answered badly. Necron is the question itself.
 - **Length:** about 5 min
@@ -309,25 +309,25 @@ Each party member's word and quote come from the top of their page on the [Final
 | Voice | Visuals |
 |---|---|
 | Every hero in this game has a **mirror**. // | Kuja on the Invincible |
-| **Queen Brahne** / is grief that turned into **greed**. / She lost her husband and her daughter, / took Kuja's weapons, / and wanted more, / until the power she reached for / turned on her. // | Brahne, then Bahamut over the fleet |
-| **Garland** / is **purpose** without heart. / He made Genomes / with no souls of their own, / and believed a creation / is only what it's made for. // | Garland in Pandemonium |
+| **Queen Brahne** / is grief that turned into **greed**. / She lost her husband and her daughter, / took Kuja's weapons, / and wanted more, / until the power she reached for / turned on her. // | Brahne, then Bahamut over the fleet · 🎴 #59 |
+| **Garland** / is **purpose** without heart. / He made Genomes / with no souls of their own, / and believed a creation / is only what it's made for. // | Garland in Pandemonium · 🎴 #61 |
 | That's the very thing Zidane refuses. / And Vivi. / And every Genome who wakes up / and learns to feel. // | Mikoto and the Genomes in Black Mage Village |
 | And then / **⟨Kuja⟩**. // | Kuja's theatrical entrance |
-| Kuja's word is **mortality**. / He's an artist, / a performer, / beautiful and cruel. / He wanted to be the one in control / of Garland, / of Brahne, / of the whole stage. // | Kuja manipulating Brahne |
+| Kuja's word is **mortality**. / He's an artist, / a performer, / beautiful and cruel. / He wanted to be the one in control / of Garland, / of Brahne, / of the whole stage. // | Kuja manipulating Brahne · 🎴 #63 |
 | Then, on Terra, / Garland tells him the truth. / Kuja was made with a **limit**. / Built to last only as long as he was useful. / Now that Zidane exists, / his time is almost up. // | Kuja learning the truth |
 | ~slow~ It's the same thing Vivi learned. / The same thing. // | Split screen: Vivi and Kuja |
 | Vivi answered it / by living. / Kuja answers it / by deciding that if he has to die, / **everything** dies with him. // | Kuja in Trance, Terra destroyed |
 | He destroys Terra. / He goes to the Crystal World / to destroy the source of all life. // | Crystal World |
 | And when he reaches for the crystal, / something answers. // | Screen goes dark |
 | **⟨Necron⟩.** // Silence. // | Necron |
-| Necron isn't a person. / It's what appears / when a living thing wishes for **oblivion**. / Its argument: / everything that lives fears death, / so wouldn't it be kinder / if nothing existed at all? // | Necron's speech, text on screen |
+| Necron isn't a person. / It's what appears / when a living thing wishes for **oblivion**. / Its argument: / everything that lives fears death, / so wouldn't it be kinder / if nothing existed at all? // | Necron's speech, text on screen · 🎴 #66 #67 |
 | ~slow~ That's the question from the start of this video. // | Hold |
-| And the party answers it. / Not with a speech. / With everything we've just talked about. / Zidane's virtue. / Vivi's sorrow, turned to gratitude. / Quina's indulgence. / Garnet's devotion. / Eiko's solitude, ended. / Steiner's dilemma, answered. / Freya's despair, outlasted. / Amarant's arrogance, set down. // | Montage of each character, word under each in gold |
+| And the party answers it. / Not with a speech. / With everything we've just talked about. / Zidane's virtue. / Vivi's sorrow, turned to gratitude. / Quina's indulgence. / Garnet's devotion. / Eiko's solitude, ended. / Steiner's dilemma, answered. / Freya's despair, outlasted. / Amarant's arrogance, set down. // | Montage of each character, word under each in gold · 🎴 #15 #23 #27 #34 #37 #44 #52 #55 |
 | Life is worth it / **because** it ends, / and because of what we do with it. // | Party facing Necron |
 | And Kuja, / dying under the Iifa Tree, / finally understands. / He uses the last of his strength / to teleport the others out. / He helps. // | Kuja in the roots, helping |
 | ~slow~ His last moments are spent / doing the one thing that matters in this game: / helping someone, / without needing a reason. // | Zidane holding Kuja |
 
-- **Lower thirds:** Queen Brahne · Garland · Kuja · Necron · The Crystal World
+- **Lower thirds (🎴):** Queen Brahne #58 · Garland #60 · Kuja #62 · The Crystal World #64 · Necron #65 · place each on the first shot of that name
 
 ---
 
@@ -338,7 +338,7 @@ Each party member's word and quote come from the top of their page on the [Final
 | Voice | Visuals |
 |---|---|
 | So that's Final Fantasy IX. / A world stuck in Mist, / a dying planet next door, / and eight people / each holding one piece of the answer / to *"why live?"* // | Montage of chapter highlights |
-| I'd love to know: / **which word is yours?** / Virtue, sorrow, indulgence, devotion, solitude, dilemma, despair, arrogance? / Tell me in the comments. // | Text on screen: the eight words |
+| I'd love to know: / **which word is yours?** / Virtue, sorrow, indulgence, devotion, solitude, dilemma, despair, arrogance? / Tell me in the comments. // | Text on screen: the eight words · 🎴 #68 |
 | Next time, / we go deeper into Terra, / Garland, / and the Genomes. / The world that tried to replace this one. // | Teaser: Bran Bal |
 | ~slow~ If you'd like to drift with us live, / I stream chill but chaotic JRPGs on YouTube and Twitch. // Sleep well, dreamers. | Subscribe card → outro · links to Discord, Twitch, YouTube |
 
@@ -437,6 +437,7 @@ Each party member's word and quote come from the top of their page on the [Final
 - **Intro:** keep the existing `MadoromiLore_AE\renders\ff9-intro.mp4`
 - **Reused from the Lore kit:** `MadoromiLore_Extras\overlays\subscribe-popup-alpha.mov` for the subscribe card, `MadoromiLore_AE\renders\lore-outro.mp4` for the end screen, `MadoromiLore_Extras\overlays\transition-alpha.mov` between chapters
 - **Game footage and stills:** everything else in the Visuals column is your own capture
+- **In the script:** 🎴 #N in the Visuals column (or on a chapter's title card or lower-thirds line) is graphic N in the table below
 
 | # | File | Shows | When | Length |
 |---|---|---|---|---|

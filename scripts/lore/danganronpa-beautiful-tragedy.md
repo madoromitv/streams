@@ -52,9 +52,9 @@
 
 | Clip | Voice | Visuals |
 |---|---|---|
-| 1 | Danganronpa: The Beautiful Tragedy. | Title card |
+| 1 | Danganronpa: The Beautiful Tragedy. | Title card · 🎴 #1 |
 | 1_1 | Killing Hope: the savage philosophy of Danganronpa. | Subtitle under title |
-| 1_2 | What is the ultimate expression of hope? Is it kindness, cooperation? Or is it the will to survive, even if it means shattering the trust of everyone around you? | Monokuma silhouette, slow push-in |
+| 1_2 | What is the ultimate expression of hope? Is it kindness, cooperation? Or is it the will to survive, even if it means shattering the trust of everyone around you? | Monokuma silhouette, slow push-in · 🎴 #3 |
 | 1_3 | Danganronpa presents a simple, horrific premise: a group of elite high school students, trapped and forced by a sadistic bear to take part in a killing game. The only way to graduate is to get away with murder. But this isn't just a bloody whodunit. It's a brutal theatrical arena where the very concepts of hope and despair are dissected with a chainsaw. | Hope's Peak Academy exterior, the class gathered in the gym |
 | 1_4 | This is the story of what happens when you push the ultimate examples of humanity to their absolute breaking point. | Student portraits flicker one by one |
 
@@ -64,10 +64,10 @@
 
 | Clip | Voice | Visuals |
 |---|---|---|
-| 1_5 | The Ultimate Paradox: talent versus humanity. | Chapter card I |
-| 1_6 | The students of Hope's Peak Academy are not defined by their names, but by their talents. The Ultimate Soldier. The Ultimate Moral Compass. They are walking, talking symbols of human potential, and that is precisely why they are the perfect pawns for this game. Their talents, the very things that make them special, become their greatest weaknesses. | Talent title cards from the game |
+| 1_5 | The Ultimate Paradox: talent versus humanity. | Chapter card I · 🎴 #2 before this clip · 🎴 #4 |
+| 1_6 | The students of Hope's Peak Academy are not defined by their names, but by their talents. The Ultimate Soldier. The Ultimate Moral Compass. They are walking, talking symbols of human potential, and that is precisely why they are the perfect pawns for this game. Their talents, the very things that make them special, become their greatest weaknesses. | Talent title cards from the game · 🎴 #5 |
 | 1_7 | The Ultimate Clairvoyant is killed because of the future she sees. The Ultimate Martial Artist is defeated by a trap, not strength. The Ultimate Programmer cannot code her way out of a moral dilemma. | ⚠ See fix-up 1 |
-| 1_8 | The killing game systematically dismantles the idea that talent alone can save you. It reduces these symbols of hope back to their raw, terrified and deeply human core. The question shifts from "what are you?" to "who are you, when everything you are is stripped away?" | Close-ups of frightened faces |
+| 1_8 | The killing game systematically dismantles the idea that talent alone can save you. It reduces these symbols of hope back to their raw, terrified and deeply human core. The question shifts from "what are you?" to "who are you, when everything you are is stripped away?" | Close-ups of frightened faces · 🎴 #6 |
 
 ### II · The Class Trial: the Battle for Truth
 
@@ -75,10 +75,10 @@
 
 | Clip | Voice | Visuals |
 |---|---|---|
-| 1_9 | The Class Trial: the battle for truth. | Chapter card II |
+| 1_9 | The Class Trial: the battle for truth. | Chapter card II · 🎴 #7 |
 | 1_10 | The core of Danganronpa is not the murder. It's the class trial. This is where the game's philosophy comes to life. The trial is a violent, stylised metaphor for the search for truth itself. | Trial room, the circle of podiums |
-| 1_11 | Students don't just discuss. They battle with words. They fire Truth Bullets to shoot down lies. The Nonstop Debate is a torrent of panic, misinformation and hidden clues. This isn't a clean, logical process. It's messy, emotional and desperate. | Nonstop Debate gameplay, Truth Bullet hits |
-| 1_12 | Finding the truth isn't a noble pursuit here. It's a death sentence. Unmasking the blackened culprit means condemning a former friend to a gruesome theatrical execution. The game forces you to take part in this brutal system, making you complicit. It asks: is finding the truth a righteous act, or is it just another form of violence? | Voting slot machine, the "guilty" reveal |
+| 1_11 | Students don't just discuss. They battle with words. They fire Truth Bullets to shoot down lies. The Nonstop Debate is a torrent of panic, misinformation and hidden clues. This isn't a clean, logical process. It's messy, emotional and desperate. | Nonstop Debate gameplay, Truth Bullet hits · 🎴 #8 |
+| 1_12 | Finding the truth isn't a noble pursuit here. It's a death sentence. Unmasking the blackened culprit means condemning a former friend to a gruesome theatrical execution. The game forces you to take part in this brutal system, making you complicit. It asks: is finding the truth a righteous act, or is it just another form of violence? | Voting slot machine, the "guilty" reveal · 🎴 #9 #10 |
 
 ### III · The Aesthetics of Despair
 
@@ -86,9 +86,9 @@
 
 | Clip | Voice | Visuals |
 |---|---|---|
-| 1_13 | The aesthetics of despair. | Chapter card III |
+| 1_13 | The aesthetics of despair. | Chapter card III · 🎴 #11 |
 | 1_14 | Danganronpa doesn't just tell you about despair. It makes you experience it, through a perverted pop aesthetic. The executions are not just deaths. They are masterpieces of despair, tailored to the victim's talent, turning their greatest strength into the instrument of their demise. The Ultimate Baseball Star is forced to face pitch after pitch until he dies. The Ultimate Gambler is turned into a slot machine. This is the ultimate insult: to be killed by a twisted parody of your own identity. | Execution stills (pink blood, pop colours). ⚠ See fix-up 2 |
-| 1_15 | This is orchestrated by the Ultimate Despair, Junko Enoshima. Her genius is her analysis. She isn't motivated by greed or power, but by pure, addictive boredom. She finds the chaos of human emotion, especially despair, to be the most thrilling thing in the universe. She is the embodiment of nihilism, proving that a brilliant mind, devoid of empathy, can become the ultimate virus. | Junko reveal, her shifting poses |
+| 1_15 | This is orchestrated by the Ultimate Despair, Junko Enoshima. Her genius is her analysis. She isn't motivated by greed or power, but by pure, addictive boredom. She finds the chaos of human emotion, especially despair, to be the most thrilling thing in the universe. She is the embodiment of nihilism, proving that a brilliant mind, devoid of empathy, can become the ultimate virus. | Junko reveal, her shifting poses · 🎴 #12 |
 
 ### IV · The Battle of Ideologies
 
@@ -96,9 +96,9 @@
 
 | Clip | Voice | Visuals |
 |---|---|---|
-| 1_16 | The battle of ideologies. | Chapter card IV |
-| 1_17 | The final conflict in Danganronpa is never a physical fight. It's a clash of ideologies. On one side, you have Junko Enoshima's despair. She argues that hope is boring, predictable and fragile. Despair, with its shocking, unpredictable and intense emotional high, is the ultimate truth of the human condition. | Final trial, Junko on her throne |
-| 1_18 | On the other side, you have Makoto Naegi's hope. But his hope isn't naive optimism. It's a stubborn, relentless choice. It's a hope forged in the face of overwhelming despair. A choice to trust, to cooperate, and to move forward, even after witnessing the worst of humanity. | Makoto standing up in the trial |
+| 1_16 | The battle of ideologies. | Chapter card IV · 🎴 #13 |
+| 1_17 | The final conflict in Danganronpa is never a physical fight. It's a clash of ideologies. On one side, you have Junko Enoshima's despair. She argues that hope is boring, predictable and fragile. Despair, with its shocking, unpredictable and intense emotional high, is the ultimate truth of the human condition. | Final trial, Junko on her throne · 🎴 #15 |
+| 1_18 | On the other side, you have Makoto Naegi's hope. But his hope isn't naive optimism. It's a stubborn, relentless choice. It's a hope forged in the face of overwhelming despair. A choice to trust, to cooperate, and to move forward, even after witnessing the worst of humanity. | Makoto standing up in the trial · 🎴 #14 |
 | 1_19 | The game doesn't present hope as an easy victory. It's a desperate, bloody struggle. True hope isn't the absence of despair. It's the will to keep fighting despite it. | Survivors side by side |
 
 ### V · The Ugly Truth of Hope
@@ -107,9 +107,9 @@
 
 | Clip | Voice | Visuals |
 |---|---|---|
-| 1_20 | The ugly truth of hope. | Chapter card V |
+| 1_20 | The ugly truth of hope. | Chapter card V · 🎴 #16 |
 | 1_21 | So what is Danganronpa's final answer? What is the ultimate outcome? The survivors don't escape unscathed. They are traumatised, burdened by the memories of their dead friends. The hope they carry is not pure or bright. It's scarred, complex and heavy. | The school doors opening |
-| 1_23 | Danganronpa argues that true hope isn't something you're born with, like a talent. It's a choice you make in the aftermath of tragedy. It is built on the graves of the fallen and cemented with the trauma of the survivors. It is ugly, painful and incredibly fragile. But it is also the one thing powerful enough to face a world drenched in a beautiful, captivating despair. The game is a reminder that hope isn't a gift. It's a weapon, and it's one we have to forge ourselves, in the fires of our own suffering. | Light flooding in, slow fade |
+| 1_23 | Danganronpa argues that true hope isn't something you're born with, like a talent. It's a choice you make in the aftermath of tragedy. It is built on the graves of the fallen and cemented with the trauma of the survivors. It is ugly, painful and incredibly fragile. But it is also the one thing powerful enough to face a world drenched in a beautiful, captivating despair. The game is a reminder that hope isn't a gift. It's a weapon, and it's one we have to forge ourselves, in the fires of our own suffering. | Light flooding in, slow fade · 🎴 #17 |
 
 ### Outro
 
@@ -150,6 +150,7 @@ Facts in the recording that don't match the game. Re-record the line, or cut it.
 - **Title card:** `danganronpa-01-title-card.mp4` is the same card over the Lore fog, ready to drop in; use the `.mov` instead to lay it over your own footage
 - **Reused from the Lore kit:** `MadoromiLore_Extras\overlays\subscribe-popup-alpha.mov` for the subscribe card, `MadoromiLore_AE\renders\lore-outro.mp4` for the end screen, `MadoromiLore_Extras\overlays\transition-alpha.mov` between chapters
 - **Game footage and stills:** everything else in the Visuals column is your own capture
+- **In the script:** 🎴 #N in the Visuals column (or on a chapter's title card or lower-thirds line) is graphic N in the table below
 
 | # | File | Shows | When | Length |
 |---|---|---|---|---|

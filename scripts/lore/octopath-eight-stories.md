@@ -53,8 +53,8 @@
 
 | Clip | Voice | Visuals |
 |---|---|---|
-| 1 | Eight stories, one journey: the lonely heart of Octopath Traveler. | Title card, HD-2D landscape |
-| 1_2 | What does it mean to journey? Is it the distance travelled, or the burdens we carry along the way? Octopath Traveler presents itself as eight separate stories: a noble knight, a cunning thief, a devoted cleric, a vengeful… scholar. But to see them as disconnected tales is to miss the point. This is a game about the silent spaces between the stories. It's a sprawling, beautiful meditation on isolation, purpose, and the faint, fragile connections that can light our way in the dark. This is not a story about saving the world. It's a story about saving yourself, and the strangers who help you do it. | Eight character sprites appearing one by one. ⚠ See fix-up 1 |
+| 1 | Eight stories, one journey: the lonely heart of Octopath Traveler. | Title card, HD-2D landscape · 🎴 #1 |
+| 1_2 | What does it mean to journey? Is it the distance travelled, or the burdens we carry along the way? Octopath Traveler presents itself as eight separate stories: a noble knight, a cunning thief, a devoted cleric, a vengeful… scholar. But to see them as disconnected tales is to miss the point. This is a game about the silent spaces between the stories. It's a sprawling, beautiful meditation on isolation, purpose, and the faint, fragile connections that can light our way in the dark. This is not a story about saving the world. It's a story about saving yourself, and the strangers who help you do it. | Eight character sprites appearing one by one. ⚠ See fix-up 1 · 🎴 #3 |
 
 ### I · The Eight Burdens
 
@@ -62,15 +62,15 @@
 
 | Clip | Voice | Visuals |
 |---|---|---|
-| 1_3 | The eight burdens. | Chapter card I |
-| 1_4 | Each traveller carries a unique weight that defines their entire journey. Olberic, the unbending blade, is a knight disgraced, living with the shame of failing to protect his king. His sword arm is strong, but his purpose is broken. He journeys to find meaning in his strength once more. | Olberic in Cobbleston |
-| 1_5 | Primrose, a dancer in the dark, is consumed by a vow of vengeance for her murdered father. She sells her smiles and dances in shadows, her grace a weapon to track the men who destroyed her life. | Primrose in Sunshade |
-| 1_6 | Tressa, the merchant with a golden heart, seeks not revenge or glory, but her own path. Her journey is one of pure discovery, finding value not just in coin, but in the stories and connections she makes along the way. | Tressa in Rippletide, her journal |
-| 1_7 | Alfyn, the kind-hearted apothecary, travels to honour the man who saved his life. But his unwavering idealism is tested when he must confront a painful truth: can he heal everyone, even those who might be beyond redemption? | Alfyn in Clearbrook |
-| 1_8 | Cyrus, the scholarly seeker, is a genius who pursues forbidden knowledge. His quest is for a lost book, but his journey is understanding the consequences of knowledge, and the human hearts he often overlooks. | Cyrus in Atlasdam. ⚠ See fix-up 2 |
-| 1_9 | Ophilia, the cleric of faith, embarks on a sacred pilgrimage to kindle the holy flame. Her journey is one of deep faith, and it forces her to confront the very nature of that faith when faced with darkness and deception. | Ophilia in Flamesgrace |
-| 1_10 | Therion, the cynical thief, is bound by a literal shackle, and a metaphorical one of mistrust. Forced to steal legendary treasures, his journey is a reluctant path toward learning to rely on others again. | Therion in Bolderfall, the bracelet |
-| 1_11 | And H'aanit, the resolute hunter, searches for her missing master. Her story is one of loyalty and tradition, challenging her self-reliance as she ventures far from the woods she calls home. | H'aanit and Linde in S'warkii |
+| 1_3 | The eight burdens. | Chapter card I · 🎴 #2 before this clip · 🎴 #4 |
+| 1_4 | Each traveller carries a unique weight that defines their entire journey. Olberic, the unbending blade, is a knight disgraced, living with the shame of failing to protect his king. His sword arm is strong, but his purpose is broken. He journeys to find meaning in his strength once more. | Olberic in Cobbleston · 🎴 #5 |
+| 1_5 | Primrose, a dancer in the dark, is consumed by a vow of vengeance for her murdered father. She sells her smiles and dances in shadows, her grace a weapon to track the men who destroyed her life. | Primrose in Sunshade · 🎴 #6 |
+| 1_6 | Tressa, the merchant with a golden heart, seeks not revenge or glory, but her own path. Her journey is one of pure discovery, finding value not just in coin, but in the stories and connections she makes along the way. | Tressa in Rippletide, her journal · 🎴 #7 |
+| 1_7 | Alfyn, the kind-hearted apothecary, travels to honour the man who saved his life. But his unwavering idealism is tested when he must confront a painful truth: can he heal everyone, even those who might be beyond redemption? | Alfyn in Clearbrook · 🎴 #8 |
+| 1_8 | Cyrus, the scholarly seeker, is a genius who pursues forbidden knowledge. His quest is for a lost book, but his journey is understanding the consequences of knowledge, and the human hearts he often overlooks. | Cyrus in Atlasdam. ⚠ See fix-up 2 · 🎴 #9 |
+| 1_9 | Ophilia, the cleric of faith, embarks on a sacred pilgrimage to kindle the holy flame. Her journey is one of deep faith, and it forces her to confront the very nature of that faith when faced with darkness and deception. | Ophilia in Flamesgrace · 🎴 #10 |
+| 1_10 | Therion, the cynical thief, is bound by a literal shackle, and a metaphorical one of mistrust. Forced to steal legendary treasures, his journey is a reluctant path toward learning to rely on others again. | Therion in Bolderfall, the bracelet · 🎴 #11 |
+| 1_11 | And H'aanit, the resolute hunter, searches for her missing master. Her story is one of loyalty and tradition, challenging her self-reliance as she ventures far from the woods she calls home. | H'aanit and Linde in S'warkii · 🎴 #12 |
 
 ### II · The Paths We Choose: Mechanics as Identity
 
@@ -78,7 +78,7 @@
 
 | Clip | Voice | Visuals |
 |---|---|---|
-| 1_12 | The paths we choose: mechanics as identity. | Chapter card II |
+| 1_12 | The paths we choose: mechanics as identity. | Chapter card II · 🎴 #13 |
 | 1_13 | In Octopath, how you interact with the world is a direct reflection of who you are. Your Path Action is your philosophy. Olberic challenges people, to prove his worth and test his strength. Primrose allures others, using her charm as a tool, just as she has her entire life. Cyrus scrutinises, seeking truth even if it invades privacy. Therion steals, taking what he needs, because the world has never given him anything freely. Ophilia guides, asking for trust through her inherent goodness. Alfyn inquires with genuine concern, and his talent to concoct potions is an extension of his healing nature. Tressa purchases her way, believing in fair trade and honest dealings. H'aanit provokes with her beastly companion, solving problems with direct force: the language of the wilds. These aren't just game mechanics. They are eight different ways of being in the world of Orsterra. | Each Path Action in use, one after another |
 
 ### III · The Journey from Isolation to Connection
@@ -87,8 +87,8 @@
 
 | Clip | Voice | Visuals |
 |---|---|---|
-| 1_14 | The journey from isolation to connection. | Chapter card III |
-| 1_15 | The genius of the narrative is that these eight solitary paths inevitably cross. The quiet magic happens in the Travel Banter, the optional conversations where these vastly different personalities truly meet. | Travel Banter prompt on screen |
+| 1_14 | The journey from isolation to connection. | Chapter card III · 🎴 #14 |
+| 1_15 | The genius of the narrative is that these eight solitary paths inevitably cross. The quiet magic happens in the Travel Banter, the optional conversations where these vastly different personalities truly meet. | Travel Banter prompt on screen · 🎴 #15 |
 | 1_16 | It's here that Primrose, who has known the worst of people, offers hardened wisdom to the innocent Tressa. It's where Alfyn's boundless optimism clashes with Therion's world-weary cynicism, and where Olberic, the seasoned warrior, becomes a reluctant mentor to the proud hunter H'aanit. | Banter scenes for each pair |
 | 1_17 | Their bonds are not forced by a grand plot. They are earned and shown. The combat system itself is a metaphor for this. They fight as individuals until they Boost each other, combining their unique strengths to shatter an enemy's defences. They find power not by becoming a single entity, but by being eight individuals who choose to stand together. | Break and Boost in battle |
 
@@ -98,9 +98,9 @@
 
 | Clip | Voice | Visuals |
 |---|---|---|
-| 1_18 | The tapestry of Orsterra. | Chapter card IV |
-| 1_19 | Octopath Traveler masterfully weaves this tapestry from eight distinct threads: Olberic's honour, Primrose's vengeance, Tressa's curiosity, Alfyn's compassion, Cyrus's intellect, Ophilia's faith, Therion's cunning and H'aanit's loyalty. | The eight portraits with their word underneath |
-| 1_20 | The game argues that a journey is not defined by a single, world-saving destiny. Sometimes, purpose is a knight reclaiming his name, a dancer finding peace, a merchant writing her first chapter, or a healer affirming his oath. It is a scholar learning humility, a cleric testing her devotion, a thief rediscovering trust, and a hunter honouring a promise. Our stories are our own, but we don't have to write them alone. In the end, the eightfold path becomes one: not a road to a final battle, but a shared journey that gives meaning to every step. | World map zoom-out, fade |
+| 1_18 | The tapestry of Orsterra. | Chapter card IV · 🎴 #16 #17 |
+| 1_19 | Octopath Traveler masterfully weaves this tapestry from eight distinct threads: Olberic's honour, Primrose's vengeance, Tressa's curiosity, Alfyn's compassion, Cyrus's intellect, Ophilia's faith, Therion's cunning and H'aanit's loyalty. | The eight portraits with their word underneath · 🎴 #18 #19 #20 #21 #22 #23 #24 #25 #26 |
+| 1_20 | The game argues that a journey is not defined by a single, world-saving destiny. Sometimes, purpose is a knight reclaiming his name, a dancer finding peace, a merchant writing her first chapter, or a healer affirming his oath. It is a scholar learning humility, a cleric testing her devotion, a thief rediscovering trust, and a hunter honouring a promise. Our stories are our own, but we don't have to write them alone. In the end, the eightfold path becomes one: not a road to a final battle, but a shared journey that gives meaning to every step. | World map zoom-out, fade · 🎴 #27 |
 
 ---
 
@@ -129,6 +129,7 @@
 - **Title card:** `octopath-01-title-card.mp4` is the same card over the Lore fog, ready to drop in; use the `.mov` instead to lay it over your own footage
 - **Reused from the Lore kit:** `MadoromiLore_Extras\overlays\subscribe-popup-alpha.mov` for the subscribe card, `MadoromiLore_AE\renders\lore-outro.mp4` for the end screen, `MadoromiLore_Extras\overlays\transition-alpha.mov` between chapters
 - **Game footage and stills:** everything else in the Visuals column is your own capture
+- **In the script:** 🎴 #N in the Visuals column (or on a chapter's title card or lower-thirds line) is graphic N in the table below
 
 | # | File | Shows | When | Length |
 |---|---|---|---|---|
