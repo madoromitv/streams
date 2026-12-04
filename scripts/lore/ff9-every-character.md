@@ -29,7 +29,7 @@
 ## 0. Video card
 - **Game:** Final Fantasy IX (2000)
 - **Topic:** every main character, their identity, their struggle, their one word, and why it matters to the story
-- **Working title:** Final Fantasy IX: The Meaning of Every Character
+- **Title:** Final Fantasy IX Explained: Why Live? (chosen 4 Dec 2026)
 - **Target length:** about 20 to 25 min · about 2,800 spoken words at 140 per minute, plus music pauses
   - **Option:** split into two videos after Chapter III if it runs long (Part 1: world, Zidane, Vivi, Quina · Part 2: the rest)
 - **Music:** MadoromiTV's own Lore loops (royalty-free, no Content ID claims), saved in `B:\MADOROMI\Lore\Music`: `01-drift-calm`, `02-lumen-wonder`, `03-fading-memory-sad`, `04-mist-rising-tense`, `05-old-runes-mystery` (.wav). This video's own theme, **Gaia Waltz**, is in `B:\MADOROMI\Lore\Music\Themes` and plays in the hook and Chapter VI (marked 🎵). Each chapter lists its loop; duck it about 18 dB under the voice.
@@ -394,10 +394,7 @@ Each party member's word and quote come from the top of their page on the [Final
 ---
 
 ## 9. Publishing checklist
-- **Title options (under 60 characters):**
-  - Final Fantasy IX: The Meaning of Every Character
-  - Every FF9 Character Is Answering One Question
-  - Final Fantasy IX Explained: Why Live?
+- **Title:** Final Fantasy IX Explained: Why Live?
 - **Thumbnail:** made with the [thumbnail maker](https://madoromitv.github.io/streams/tools/thumbnail.html), 2 short lines, e.g. "8 HEROES / 1 QUESTION"
 - **Description:**
   - [ ] One-line summary
