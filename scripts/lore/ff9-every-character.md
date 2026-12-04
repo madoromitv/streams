@@ -22,6 +22,7 @@
 - [8. Editing notes](#8-editing-notes)
 - [9. Publishing checklist](#9-publishing-checklist)
 - [10. Sources](#10-sources)
+- [11. Graphics](#11-graphics)
 
 ---
 
@@ -353,7 +354,7 @@ One word per character. This is our framing for the video, built from each arc; 
   - Gold accent `#E9C98B` for chapter numerals and each dedicated word
   - Fonts: GFS Baskerville (titles), Inter (body), in `assets/lore/fonts/`
   - Mist, fog and crystal motifs (`assets/lore/`); the Mist fits Chapter I especially
-- **Word cards:** when a character's word is spoken, show it in gold, centred, for about 2 s
+- **Word cards:** when a character's word is spoken, show its word card (2.5 s, files in [section 11](#11-graphics))
 - **Audio:**
   - Voice on top, music ducked under it
   - Music fades on every `//` pause
@@ -412,3 +413,78 @@ One word per character. This is our framing for the video, built from each arc; 
   - **Our framing, not canon:** the one-word themes, and "the villains are mirrors of the heroes"
   - **Canon:** Garland's plan, the Iifa Tree and Mist, Genomes, Kuja's limited lifespan, Zidane's origin, Garnet as Sarah from Madain Sari, Mog as Madeen, Black Mage lifespans, the ending scenes
   - **Paraphrased, check against your capture before recording:** Vivi's ending monologue, Necron's speech, Fratley's ending line. Quote the exact in-game text on screen if you want it word for word.
+
+---
+
+## 11. Graphics
+- **Folder:** `B:\MADOROMI\Lore\Graphics\ff9\`
+- **Format:** QuickTime `.mov`, PNG codec with alpha, 1920×1080, 30 fps. Drop each one on the track above your footage; the transparent parts show the footage through.
+- **Intro:** keep the existing `MadoromiLore_AE\renders\ff9-intro.mp4`
+- **Reused from the Lore kit:** `MadoromiLore_Extras\overlays\subscribe-popup-alpha.mov` for the subscribe card, `MadoromiLore_AE\renders\lore-outro.mp4` for the end screen, `MadoromiLore_Extras\overlays\transition-alpha.mov` between chapters
+- **Game footage and stills:** everything else in the Visuals column is your own capture
+
+| # | File | Shows | When | Length |
+|---|---|---|---|---|
+| 1 | `ff9-01-quote-why-live-when-everything-ends.mov` | Quote card · Why live, when everything ends? | Hook · "It's a question" | 5 s |
+| 2 | `ff9-02-spoiler.mov` | Spoiler card · Full spoilers ahead | Intro sting · spoiler line | 4 s |
+| 3 | `ff9-03-chapter-two-worlds-one-mist.mov` | Chapter card · Two Worlds, One Mist | Chapter I title card | 3.5 s |
+| 4 | `ff9-04-lower-gaia.mov` | Lower third · Gaia | Chapter I | 6 s |
+| 5 | `ff9-05-lower-terra.mov` | Lower third · Terra | Chapter I | 6 s |
+| 6 | `ff9-06-lower-garland.mov` | Lower third · Garland | Chapter I | 6 s |
+| 7 | `ff9-07-lower-the-iifa-tree.mov` | Lower third · The Iifa Tree | Chapter I | 6 s |
+| 8 | `ff9-08-lower-the-mist.mov` | Lower third · The Mist | Chapter I | 6 s |
+| 9 | `ff9-09-lower-genomes.mov` | Lower third · Genomes | Chapter I | 6 s |
+| 10 | `ff9-10-chapter-zidane.mov` | Chapter card · Zidane | Chapter II title card | 3.5 s |
+| 11 | `ff9-11-lower-zidane-tribal.mov` | Lower third · Zidane Tribal | Chapter II | 6 s |
+| 12 | `ff9-12-lower-tantalus.mov` | Lower third · Tantalus | Chapter II | 6 s |
+| 13 | `ff9-13-lower-baku.mov` | Lower third · Baku | Chapter II | 6 s |
+| 14 | `ff9-14-lower-genome.mov` | Lower third · Genome | Chapter II | 6 s |
+| 15 | `ff9-15-lower-mikoto.mov` | Lower third · Mikoto | Chapter II | 6 s |
+| 16 | `ff9-16-word-zidane-belonging.mov` | Word card · Zidane: Belonging | Chapter II · his word | 2.5 s |
+| 17 | `ff9-17-quote-you-dont-need-a-reason-to-help-people.mov` | Quote card · You don't need a reason to help people. | Chapter II · "Text on screen in gold" | 5 s |
+| 18 | `ff9-18-chapter-vivi-quina.mov` | Chapter card · Vivi & Quina | Chapter III title card | 3.5 s |
+| 19 | `ff9-19-lower-vivi-ornitier.mov` | Lower third · Vivi Ornitier | Chapter III | 6 s |
+| 20 | `ff9-20-lower-black-mages.mov` | Lower third · Black Mages | Chapter III | 6 s |
+| 21 | `ff9-21-lower-black-mage-village.mov` | Lower third · Black Mage Village | Chapter III | 6 s |
+| 22 | `ff9-22-lower-quan.mov` | Lower third · Quan | Chapter III | 6 s |
+| 23 | `ff9-23-lower-quina-quen.mov` | Lower third · Quina Quen | Chapter III | 6 s |
+| 24 | `ff9-24-lower-the-qu.mov` | Lower third · The Qu | Chapter III | 6 s |
+| 25 | `ff9-25-word-vivi-existence.mov` | Word card · Vivi: Existence | Chapter III · "Vivi's word is existence" | 2.5 s |
+| 26 | `ff9-26-quote-how-do-you-prove-that-you-exist.mov` | Quote card · How do you prove that you exist? | Chapter III · "Text on screen in gold" | 5 s |
+| 27 | `ff9-27-word-quina-appetite.mov` | Word card · Quina: Appetite | Chapter III · "Quina's word is appetite" | 2.5 s |
+| 28 | `ff9-28-chapter-garnet-eiko.mov` | Chapter card · Garnet & Eiko | Chapter IV title card | 3.5 s |
+| 29 | `ff9-29-lower-garnet-til-alexandros-xvii.mov` | Lower third · Garnet til Alexandros XVII | Chapter IV | 6 s |
+| 30 | `ff9-30-lower-madain-sari.mov` | Lower third · Madain Sari | Chapter IV | 6 s |
+| 31 | `ff9-31-lower-summoners.mov` | Lower third · Summoners | Chapter IV | 6 s |
+| 32 | `ff9-32-lower-eiko-carol.mov` | Lower third · Eiko Carol | Chapter IV | 6 s |
+| 33 | `ff9-33-lower-mog-madeen.mov` | Lower third · Mog / Madeen | Chapter IV | 6 s |
+| 34 | `ff9-34-lower-regent-cid.mov` | Lower third · Regent Cid | Chapter IV | 6 s |
+| 35 | `ff9-35-trio-sarah-garnet-dagger.mov` | Name card · Sarah · Garnet · Dagger | Chapter IV · "Text on screen: Sarah · Garnet · Dagger" | 6.25 s |
+| 36 | `ff9-36-word-garnet-identity.mov` | Word card · Garnet: Identity | Chapter IV · "Her word is identity" | 2.5 s |
+| 37 | `ff9-37-word-eiko-family.mov` | Word card · Eiko: Family | Chapter IV · "Her word is family" | 2.5 s |
+| 38 | `ff9-38-chapter-steiner-beatrix-freya-amarant.mov` | Chapter card · Steiner · Beatrix · Freya · Amarant | Chapter V title card | 3.5 s |
+| 39 | `ff9-39-lower-adelbert-steiner.mov` | Lower third · Adelbert Steiner | Chapter V | 6 s |
+| 40 | `ff9-40-lower-knights-of-pluto.mov` | Lower third · Knights of Pluto | Chapter V | 6 s |
+| 41 | `ff9-41-lower-general-beatrix.mov` | Lower third · General Beatrix | Chapter V | 6 s |
+| 42 | `ff9-42-lower-freya-crescent.mov` | Lower third · Freya Crescent | Chapter V | 6 s |
+| 43 | `ff9-43-lower-burmecia.mov` | Lower third · Burmecia | Chapter V | 6 s |
+| 44 | `ff9-44-lower-cleyra.mov` | Lower third · Cleyra | Chapter V | 6 s |
+| 45 | `ff9-45-lower-sir-fratley.mov` | Lower third · Sir Fratley | Chapter V | 6 s |
+| 46 | `ff9-46-lower-amarant-coral.mov` | Lower third · Amarant Coral | Chapter V | 6 s |
+| 47 | `ff9-47-word-steiner-duty.mov` | Word card · Steiner: Duty | Chapter V · "His word is duty" | 2.5 s |
+| 48 | `ff9-48-word-beatrix-conscience.mov` | Word card · Beatrix: Conscience | Chapter V · "Her word is conscience" | 2.5 s |
+| 49 | `ff9-49-word-freya-memory.mov` | Word card · Freya: Memory | Chapter V · "Her word is memory" | 2.5 s |
+| 50 | `ff9-50-quote-does-love-count-if-only-one-person-remem.mov` | Quote card · Does love count if only one person remembers it? | Chapter V · "Text on screen in gold" | 5 s |
+| 51 | `ff9-51-word-amarant-trust.mov` | Word card · Amarant: Trust | Chapter V · "His word is trust" | 2.5 s |
+| 52 | `ff9-52-chapter-the-mirrors.mov` | Chapter card · The Mirrors | Chapter VI title card | 3.5 s |
+| 53 | `ff9-53-lower-queen-brahne.mov` | Lower third · Queen Brahne | Chapter VI | 6 s |
+| 54 | `ff9-54-lower-garland.mov` | Lower third · Garland | Chapter VI | 6 s |
+| 55 | `ff9-55-lower-kuja.mov` | Lower third · Kuja | Chapter VI | 6 s |
+| 56 | `ff9-56-lower-necron.mov` | Lower third · Necron | Chapter VI | 6 s |
+| 57 | `ff9-57-lower-the-crystal-world.mov` | Lower third · The Crystal World | Chapter VI | 6 s |
+| 58 | `ff9-58-word-kuja-mortality.mov` | Word card · Kuja: Mortality | Chapter VI · "Kuja's word is mortality" | 2.5 s |
+| 59 | `ff9-59-word-garland-purpose.mov` | Word card · Garland: Purpose | Chapter VI · Garland | 2.5 s |
+| 60 | `ff9-60-word-brahne-greed.mov` | Word card · Brahne: Greed | Chapter VI · Brahne | 2.5 s |
+| 61 | `ff9-61-word-necron-oblivion.mov` | Word card · Necron: Oblivion | Chapter VI · "wishes for oblivion" | 2.5 s |
+| 62 | `ff9-62-quote-everything-that-lives-fears-death-wouldn.mov` | Quote card · Everything that lives fears death. Wouldn't it be kinder if nothing existed at all? | Chapter VI · "Necron's speech, text on screen" | 6 s |
+| 63 | `ff9-63-grid-which-word-is-yours.mov` | Word grid · Which word is yours? | Outro · "Text on screen: the eight words" | 8 s |

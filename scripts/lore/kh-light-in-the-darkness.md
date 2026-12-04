@@ -16,6 +16,7 @@
   - [Outro](#outro)
 - [3. Fix-ups before the edit](#3-fix-ups-before-the-edit)
 - [4. Publishing checklist](#4-publishing-checklist)
+- [5. Graphics](#5-graphics)
 
 ---
 
@@ -132,3 +133,34 @@
 - **Spoiler warning:** series-wide
 - **Tags:** Kingdom Hearts, Sora, Riku, Roxas, Xion, philosophy, analysis, explained
 - **Playlist:** MadoromiTV Lore · Kingdom Hearts
+
+---
+
+## 5. Graphics
+- **Folder:** `B:\MADOROMI\Lore\Graphics\kh\`
+- **Format:** QuickTime `.mov`, PNG codec with alpha, 1920×1080, 30 fps. Drop each one on the track above your footage; the transparent parts show the footage through.
+- **Title card:** `kh-01-title-card.mp4` is the same card over the Lore fog, ready to drop in; use the `.mov` instead to lay it over your own footage
+- **Reused from the Lore kit:** `MadoromiLore_Extras\overlays\subscribe-popup-alpha.mov` for the subscribe card, `MadoromiLore_AE\renders\lore-outro.mp4` for the end screen, `MadoromiLore_Extras\overlays\transition-alpha.mov` between chapters
+- **Game footage and stills:** everything else in the Visuals column is your own capture
+
+| # | File | Shows | When | Length |
+|---|---|---|---|---|
+| 1 | `kh-01-title-card.mov` | Title card · The Light in the Darkness | Clips 1 and 1_1 · title card | 8 s |
+| 2 | `kh-02-spoiler.mov` | Spoiler card · Series-wide spoilers | Before clip 1_4 | 4 s |
+| 3 | `kh-03-quote-what-is-the-one-thing-that-connects-us-a.mov` | Quote card · What is the one thing that connects us all? | Clip 1_2 | 5 s |
+| 4 | `kh-04-chapter-the-three-forces.mov` | Chapter card · The Three Forces | Clip 1_4 | 3.5 s |
+| 5 | `kh-05-trio-light-darkness-the-in-between.mov` | Name card · Light · Darkness · The In-Between | Clips 1_5 to 1_7 | 6.25 s |
+| 6 | `kh-06-lower-sora.mov` | Lower third · Sora | Clip 1_5 | 6 s |
+| 7 | `kh-07-lower-riku.mov` | Lower third · Riku | Clip 1_6 | 6 s |
+| 8 | `kh-08-lower-nobodies.mov` | Lower third · Nobodies | Clip 1_7 | 6 s |
+| 9 | `kh-09-chapter-the-power-of-waking.mov` | Chapter card · The Power of Waking | Clip 1_8 | 3.5 s |
+| 10 | `kh-10-lower-organization-xiii.mov` | Lower third · Organization XIII | Clip 1_11 | 6 s |
+| 11 | `kh-11-chapter-the-pain-of-being-a-nobody.mov` | Chapter card · The Pain of Being a Nobody | Clip 1_12 | 3.5 s |
+| 12 | `kh-12-lower-roxas.mov` | Lower third · Roxas | Clip 1_14 | 6 s |
+| 13 | `kh-13-lower-xion.mov` | Lower third · Xion | Clip 1_15 | 6 s |
+| 14 | `kh-14-lower-axel.mov` | Lower third · Axel | Clip 1_17 | 6 s |
+| 15 | `kh-15-chapter-the-true-kingdom-hearts.mov` | Chapter card · The True Kingdom Hearts | Clip 1_18 | 3.5 s |
+| 16 | `kh-16-lower-kingdom-hearts.mov` | Lower third · Kingdom Hearts | Clip 1_19 | 6 s |
+| 17 | `kh-17-chapter-my-friends-are-my-power.mov` | Chapter card · My Friends Are My Power | Clip 1_20 | 3.5 s |
+| 18 | `kh-18-quote-my-friends-are-my-power.mov` | Quote card · My friends are my power! | Clip 1_21 | 5 s |
+| 19 | `kh-19-quote-our-hearts-are-not-locked-doors.mov` | Quote card · Our hearts are not locked doors. | Clip 1_23 | 5 s |

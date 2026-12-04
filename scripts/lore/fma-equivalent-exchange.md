@@ -16,6 +16,7 @@
   - [Outro](#outro)
 - [3. Fix-ups before the edit](#3-fix-ups-before-the-edit)
 - [4. Publishing checklist](#4-publishing-checklist)
+- [5. Graphics](#5-graphics)
 
 ---
 
@@ -125,3 +126,34 @@
 - **Spoiler warning:** full series, including the finale
 - **Tags:** Fullmetal Alchemist Brotherhood, FMAB, equivalent exchange, analysis, explained, Edward Elric, Alphonse Elric
 - **Playlist:** MadoromiTV Lore · Philosophy of Games (and anime)
+
+---
+
+## 5. Graphics
+- **Folder:** `B:\MADOROMI\Lore\Graphics\fma\`
+- **Format:** QuickTime `.mov`, PNG codec with alpha, 1920×1080, 30 fps. Drop each one on the track above your footage; the transparent parts show the footage through.
+- **Title card:** `fma-01-title-card.mp4` is the same card over the Lore fog, ready to drop in; use the `.mov` instead to lay it over your own footage
+- **Reused from the Lore kit:** `MadoromiLore_Extras\overlays\subscribe-popup-alpha.mov` for the subscribe card, `MadoromiLore_AE\renders\lore-outro.mp4` for the end screen, `MadoromiLore_Extras\overlays\transition-alpha.mov` between chapters
+- **Game footage and stills:** everything else in the Visuals column is your own capture
+
+| # | File | Shows | When | Length |
+|---|---|---|---|---|
+| 1 | `fma-01-title-card.mov` | Title card · The Law of Equivalent Exchange | Clip 1 · title card | 8 s |
+| 2 | `fma-02-spoiler.mov` | Spoiler card · Full spoilers ahead | Before clip 1_1 | 4 s |
+| 3 | `fma-03-quote-to-obtain-something-of-equal-value-must.mov` | Quote card · To obtain, something of equal value must be lost. | Clip 1_1 | 6 s |
+| 4 | `fma-04-lower-edward-elric.mov` | Lower third · Edward Elric | Clip 1_2 | 6 s |
+| 5 | `fma-05-lower-alphonse-elric.mov` | Lower third · Alphonse Elric | Clip 1_2 | 6 s |
+| 6 | `fma-06-chapter-the-price-of-hubris.mov` | Chapter card · The Price of Hubris | Clip 1_4 | 3.5 s |
+| 7 | `fma-07-lower-amestris.mov` | Lower third · Amestris | Clip 1_7 | 6 s |
+| 8 | `fma-08-lower-father.mov` | Lower third · Father | Clip 1_7 | 6 s |
+| 9 | `fma-09-chapter-what-is-a-human-soul.mov` | Chapter card · What Is a Human Soul? | Clip 1_8 | 3.5 s |
+| 10 | `fma-10-lower-the-homunculi.mov` | Lower third · The Homunculi | Clip 1_10 | 6 s |
+| 11 | `fma-11-chapter-the-many-faces-of-sacrifice.mov` | Chapter card · The Many Faces of Sacrifice | Clip 1_11 | 3.5 s |
+| 12 | `fma-12-lower-izumi-curtis.mov` | Lower third · Izumi Curtis | Clip 1_12 | 6 s |
+| 13 | `fma-13-lower-van-hohenheim.mov` | Lower third · Van Hohenheim | Clip 1_12 | 6 s |
+| 14 | `fma-14-lower-scar.mov` | Lower third · Scar | Clip 1_12 | 6 s |
+| 15 | `fma-15-lower-roy-mustang.mov` | Lower third · Roy Mustang | Clip 1_12 | 6 s |
+| 16 | `fma-16-chapter-the-pursuit-of-truth.mov` | Chapter card · The Pursuit of Truth | Clip 1_13 | 3.5 s |
+| 17 | `fma-17-lower-truth.mov` | Lower third · Truth | Clip 1_14 | 6 s |
+| 18 | `fma-18-quote-understand-the-value-of-what-you-have-be.mov` | Quote card · Understand the value of what you have before you ask for more. | Clip 1_14 | 6 s |
+| 19 | `fma-19-chapter-the-whole-exceeds-the-sum-of-its-parts.mov` | Chapter card · The Whole Exceeds the Sum of Its Parts | Clip 1_15 | 3.5 s |
