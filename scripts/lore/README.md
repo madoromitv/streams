@@ -16,14 +16,20 @@
 |---|---|---|---|
 | 1 | [ff9-why-live-full.md](ff9-why-live-full.md) | Final Fantasy IX | Full edition drafted 8 Dec 2026, waiting for approval |
 | 1a | [ff9-every-character.md](ff9-every-character.md) | Final Fantasy IX | Earlier character-only version, recorded 5 Dec 2026 (edit built) |
-| 2 | [danganronpa-beautiful-tragedy.md](danganronpa-beautiful-tragedy.md) | Danganronpa | Voice recorded, 2 fix-ups |
-| 3 | [fma-equivalent-exchange.md](fma-equivalent-exchange.md) | Fullmetal Alchemist: Brotherhood | Voice recorded, 1 fix-up |
-| 4 | [kh-light-in-the-darkness.md](kh-light-in-the-darkness.md) | Kingdom Hearts | Voice recorded, 1 fix-up |
-| 5 | [octopath-eight-stories.md](octopath-eight-stories.md) | Octopath Traveler | Voice recorded, 2 fix-ups + outro |
-| 6 | [p5-take-your-heart.md](p5-take-your-heart.md) | Persona 5 | Voice recorded, ready to edit |
-| 7 | [trails-weave-of-destiny.md](trails-weave-of-destiny.md) | The Legend of Heroes (Trails) | Voice recorded, 1 fix-up + outro |
+| 2 | [danganronpa-beautiful-tragedy-full.md](danganronpa-beautiful-tragedy-full.md) | Danganronpa | Full edition drafted 8 Dec 2026, waiting for approval |
+| 2a | [danganronpa-beautiful-tragedy.md](danganronpa-beautiful-tragedy.md) | Danganronpa | Earlier version, voice recorded (fix-ups resolved in the full edition) |
+| 3 | [fma-equivalent-exchange-full.md](fma-equivalent-exchange-full.md) | Fullmetal Alchemist: Brotherhood | Full edition drafted 8 Dec 2026, waiting for approval |
+| 3a | [fma-equivalent-exchange.md](fma-equivalent-exchange.md) | Fullmetal Alchemist: Brotherhood | Earlier version, voice recorded (fix-ups resolved in the full edition) |
+| 4 | [kh-light-in-the-darkness-full.md](kh-light-in-the-darkness-full.md) | Kingdom Hearts | Full edition drafted 8 Dec 2026, waiting for approval |
+| 4a | [kh-light-in-the-darkness.md](kh-light-in-the-darkness.md) | Kingdom Hearts | Earlier version, voice recorded (fix-ups resolved in the full edition) |
+| 5 | [octopath-eight-stories-full.md](octopath-eight-stories-full.md) | Octopath Traveler | Full edition drafted 8 Dec 2026, waiting for approval |
+| 5a | [octopath-eight-stories.md](octopath-eight-stories.md) | Octopath Traveler | Earlier version, voice recorded (fix-ups resolved in the full edition) |
+| 6 | [p5-take-your-heart-full.md](p5-take-your-heart-full.md) | Persona 5 (and Royal) | Full edition drafted 8 Dec 2026, waiting for approval |
+| 6a | [p5-take-your-heart.md](p5-take-your-heart.md) | Persona 5 (and Royal) | Earlier version, voice recorded (fix-ups resolved in the full edition) |
+| 7 | [trails-weave-of-destiny-full.md](trails-weave-of-destiny-full.md) | The Legend of Heroes (Trails) | Full edition drafted 8 Dec 2026, waiting for approval |
+| 7a | [trails-weave-of-destiny.md](trails-weave-of-destiny.md) | The Legend of Heroes (Trails) | Earlier version, voice recorded (fix-ups resolved in the full edition) |
 
-Scripts 2 to 7 were rebuilt from recorded voiceover in B:\YouTube\Videos\In Progress (transcribed with Whisper, names corrected by hand).
+The earlier versions 2a to 7a were rebuilt from recorded voiceover in B:\YouTube\Videos\In Progress (transcribed with Whisper, names corrected by hand).
 
 Every script ends with a **Graphics** section listing its on-screen animations (chapter cards, lower thirds, quote and word cards), saved in `B:\MADOROMI\Lore\Graphics\<video>\`. They're made with the [graphics renderer](../../templates/lore/graphics-renderer/README.md).
 
