@@ -1,6 +1,7 @@
 # 🌙 Lore and long-form scripts
 
 > Finished scripts for MadoromiTV lore dives and long-form videos.
+> Since 8 Dec 2026 every script is a full, philosophical look at the whole game (world, story, characters, relationships, meaning), written in plain sentences with no reading marks.
 > Each script is a copy of [`templates/lore/lore-script-template.md`](../../templates/lore/lore-script-template.md).
 
 ## Contents
@@ -13,7 +14,8 @@
 ## Scripts
 | # | File | Game | Status |
 |---|---|---|---|
-| 1 | [ff9-every-character.md](ff9-every-character.md) | Final Fantasy IX | Approved, ready to record |
+| 1 | [ff9-why-live-full.md](ff9-why-live-full.md) | Final Fantasy IX | Full edition drafted 8 Dec 2026, waiting for approval |
+| 1a | [ff9-every-character.md](ff9-every-character.md) | Final Fantasy IX | Earlier character-only version, recorded 5 Dec 2026 (edit built) |
 | 2 | [danganronpa-beautiful-tragedy.md](danganronpa-beautiful-tragedy.md) | Danganronpa | Voice recorded, 2 fix-ups |
 | 3 | [fma-equivalent-exchange.md](fma-equivalent-exchange.md) | Fullmetal Alchemist: Brotherhood | Voice recorded, 1 fix-up |
 | 4 | [kh-light-in-the-darkness.md](kh-light-in-the-darkness.md) | Kingdom Hearts | Voice recorded, 1 fix-up |
