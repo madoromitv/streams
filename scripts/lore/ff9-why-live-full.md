@@ -472,8 +472,9 @@ The video's spine. Each chapter takes one of these and lets the game answer it.
 |---|---|
 | So that's Final Fantasy IX. A storybook world running on stolen souls, a dying planet next door, and a group of people who each found their own answer to why live. | Montage of chapter highlights |
 | I'd love to know which word is yours. Virtue, sorrow, indulgence, devotion, solitude, dilemma, despair or arrogance? Tell me in the comments, and tell me which relationship hit you hardest too. | The eight words · 🎴 #68 |
-| Next time, we go deeper into Terra, Garland and the Genomes, the world that tried to replace this one. | Teaser: Bran Bal |
-| If you'd like to drift with us live, I stream chill but chaotic JRPGs on YouTube and Twitch. Sleep well, dreamers. | Subscribe card, then outro |
+| I was considering going deeper into Terra, Garland and the Genomes, the world that tried to replace this one. | Teaser: Bran Bal |
+| Anyone interested in that? Let me know the comments. |
+| Thanks for being here, take care, until the next time. |
 
 ---
 
