@@ -28,6 +28,7 @@
 | 6a | [p5-take-your-heart.md](p5-take-your-heart.md) | Persona 5 (and Royal) | Earlier version, voice recorded (fix-ups resolved in the full edition) |
 | 7 | [trails-weave-of-destiny-full.md](trails-weave-of-destiny-full.md) | The Legend of Heroes (Trails) | Full edition drafted 8 Dec 2026, waiting for approval |
 | 7a | [trails-weave-of-destiny.md](trails-weave-of-destiny.md) | The Legend of Heroes (Trails) | Earlier version, voice recorded (fix-ups resolved in the full edition) |
+| 8 | [ff-ultimate-illusion.md](ff-ultimate-illusion.md) | Final Fantasy series (one universe) | Drafted 18 Dec 2026, waiting for approval |
 
 The earlier versions 2a to 7a were rebuilt from recorded voiceover in B:\YouTube\Videos\In Progress (transcribed with Whisper, names corrected by hand).
 
