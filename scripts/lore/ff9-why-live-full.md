@@ -325,6 +325,7 @@ The video's spine. Each chapter takes one of these and lets the game answer it.
 | Aristotle called people social animals. Someone who lives entirely alone, he said, is either a beast or a god. Eiko is neither. She's a child, and she can't become herself without someone to become herself with. | Eiko alone at the Eidolon Wall |
 | When Kuja tries to take her eidolons, her moogle friend Mog reveals she was an eidolon all along, Madeen, protecting her. She was never as alone as she thought. | Mog becoming Madeen · 🎴 #39 |
 | And in the ending, Regent Cid and his wife Hilda adopt her. The girl who had no family gets one. Found, not born. | Lindblum, Cid and Hilda · 🎴 #40 |
+| And in the very last moments of the game, she calls them mother and father. Cid can hardly believe what he's heard, and he's overjoyed. The girl who lived alone with the moogles, who once said she didn't want to be alone anymore, finally gets to say those words to someone. And a man who spent part of this story turned into a bug gets to hear them. Her solitude ends there. | Eiko with Cid and Hilda in the ending |
 | Two summoners. One so devoted to everyone else she nearly lost herself. One so alone she had no one to be devoted to. Both end up choosing who they are. | Garnet and Eiko side by side |
 
 ---
