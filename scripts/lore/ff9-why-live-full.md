@@ -2,6 +2,7 @@
 
 > 微睡み: *the drowsy half-state between sleep and waking.*
 > Lore dive #1, rewritten on 8 Dec 2026 as a philosophical look at the whole game: its world, its making, its story, its characters, their relationships and its ending. Claude wrote the script; you read, record and edit.
+> Deepened on 19 Dec 2026 with the details most people miss: hidden mechanics, cut content, name meanings, the game's links to Final Fantasy I and Shakespeare, and what the Ultimania says about Necron. See [12. Changes](#12-changes) for exactly what changed.
 > The earlier character-only version is kept as [ff9-every-character.md](ff9-every-character.md), and so is the edit built from its recording.
 
 ## Contents
@@ -22,13 +23,16 @@
   - [IX · The Ties That Hold](#chapter-ix--the-ties-that-hold)
   - [X · How the Game Thinks](#chapter-x--how-the-game-thinks)
   - [XI · The Mirrors](#chapter-xi--the-mirrors)
-  - [XII · Why Live?](#chapter-xii--why-live)
+  - [XII · Hidden in Plain Sight](#chapter-xii--hidden-in-plain-sight)
+  - [XIII · The Game That Remembers](#chapter-xiii--the-game-that-remembers)
+  - [XIV · Why Live?](#chapter-xiv--why-live)
 - [6. Outro](#6-outro)
 - [7. Recording notes](#7-recording-notes)
 - [8. Editing notes](#8-editing-notes)
 - [9. Publishing checklist](#9-publishing-checklist)
 - [10. Sources](#10-sources)
 - [11. Graphics](#11-graphics)
+- [12. Changes](#12-changes)
 
 ---
 
@@ -39,8 +43,8 @@
   - every main character, their word and quote, and the question each one embodies
   - the relationships between them, how the game's systems carry its ideas, and the ending
 - **Title:** Final Fantasy IX Explained: Why Live? (kept; it fits the new version even better)
-- **Target length:** about 50 min, about 6,800 spoken words
-  - **Option:** two parts. Part 1 is the world and the story (Chapters I–IV); Part 2 is the people and the meaning (Chapters V–XII).
+- **Target length:** about 65 min, about 9,000 spoken words
+  - **Option:** two parts. Part 1 is the world and the story (Chapters I–IV); Part 2 is the people and the meaning (Chapters V–XIV).
 - **Music:** MadoromiTV Lore loops in `B:\MADOROMI\Lore\Music`, plus the 🎵 Gaia Waltz theme in `Music\Themes`. Each chapter names its loop.
 - **Spoilers:** the whole game, including the ending
 - **The one question:** why live, when everything ends? Every place, person and system in the game is a different answer to it.
@@ -88,7 +92,9 @@ The video's spine. Each chapter takes one of these and lets the game answer it.
 | IX | Can we become ourselves alone? | No. We become ourselves through each other |
 | X | Can a game think? | Yes: through what it makes you do |
 | XI | What happens when the question is answered badly? | Greed, cold purpose and destruction |
-| XII | Why live, when everything ends? | Because it ends, and because of what we do with it |
+| XII | What is the game hiding in its details? | That kindness, weakness and letting go are strengths |
+| XIII | What does the game remember? | The whole series, and the oldest stories we tell |
+| XIV | Why live, when everything ends? | Because it ends, and because of what we do with it. And because we'd live it again |
 
 ---
 
@@ -129,6 +135,8 @@ The video's spine. Each chapter takes one of these and lets the game answer it.
 | Nine went back. Back to castles and knights, black mages in pointed hats, crystals and moogles. A world that looks like a storybook. | Alexandria skyline at sunset |
 | The director, Hiroyuki Ito, has described the theme of the project as a return to the roots. Not only the roots of the series, but the roots of storytelling itself. Much of the team made it far from Tokyo, at Square's studio in Hawaii, and it doesn't look like anything else from that year. | Text on screen: "Returning to the roots" · Lindblum's painted backgrounds |
 | The characters are small and round, almost like puppets. Nobuo Uematsu's music is full of waltzes and village tunes, and it's often named as one of his own favourite scores. | Party on the world map, Uematsu credit |
+| For the music, Uematsu travelled around Europe for two weeks, visiting old castles in Germany. He used instruments you rarely hear in games, like the kazoo and the dulcimer. He also said a purely medieval score would have been a little boring, so he didn't make one. | Text card: "Two weeks in Europe" · old castle footage |
+| And there's a timing to this game that's easy to forget. It was the last numbered Final Fantasy on the original PlayStation. The next one, XI, went online. So the series, just before it changed forever, stopped and looked back at everything it had been. Hold on to that. It's the key to Chapter Thirteen. | Text card: "The last one before everything changed" |
 | But that softness is a disguise. Under it is the darkest question the series has ever asked. | Slow push on Vivi's face |
 | And there's a reason to tell it this way. Loss only matters when the thing you lose was loved. A grim world makes death feel normal. A warm one makes every ending hurt. | Townsfolk laughing in Lindblum |
 | So the game spends hours making you love its world, so that when it asks whether that world was worth it, you already know the answer. | Fade |
@@ -170,7 +178,7 @@ The video's spine. Each chapter takes one of these and lets the game answer it.
 | To understand any of this, we need to talk about souls. | Iifa Tree in the Mist |
 | On Gaia, when something lives and dies, its soul returns to the planet's crystal and comes back as new life. It's a cycle, and an old idea. Many religions and philosophies picture death not as an ending, but as a return. | Crystal glow, particles drifting upward · 🎴 #4 |
 | But Gaia isn't alone. There's another world, Terra. Older, more advanced, and dying. | Terra's blue sky · 🎴 #5 |
-| Terra's first plan to survive was a collision: merge with Gaia all at once. It failed, and what was left of Terra was hidden away. So its people sleep, their souls waiting, while one Terran, Garland, works on a slower plan. Take over Gaia's cycle, one soul at a time. | Text card: "The first merge failed" · Garland at Pandemonium · 🎴 #6 |
+| Terra's first plan to survive was a collision: merge with Gaia all at once. It failed, and what was left of Terra was hidden away. So its people sleep, their souls waiting, while one Terran, Garland, works on a slower plan. Take over Gaia's cycle, one soul at a time. He has been doing it for more than five thousand years. | Text card: "The first merge failed" · Garland at Pandemonium · 🎴 #6 |
 | To do it, he plants the Iifa Tree. Its roots block Gaia's souls, so they can't return to the crystal. And those stalled souls spill out as the Mist. | The Iifa Tree's roots, Mist rolling · 🎴 #8 |
 | The Mist breeds monsters. It stirs up the urge to fight. And it powers the airships. | Monsters in the Mist, airship engines |
 | Sit with that for a moment. The whole continent, its trade, its travel and its wars, runs on the souls of its own dead. A civilisation literally fuelled by what it refuses to let go of. | Slow push on a Lindblum airship |
@@ -239,6 +247,7 @@ The video's spine. Each chapter takes one of these and lets the game answer it.
 | Voice | Visuals |
 |---|---|
 | Zidane Tribal. Thief, flirt, member of Tantalus, and the one who always jumps first. | Opening scene on the Prima Vista · 🎴 #11 |
+| Even the name of his gang is a clue. In Greek myth, Tantalus was a king who stole from the gods and was punished forever: standing in water he could never drink, under fruit he could never reach. A troupe of thieves named after a man who could never have what he reached for. And Zidane, all game, reaches for a home he can't remember. | Text card: "Tantalus" |
 | He's built as a deliberate change. The two heroes before him kept everyone at arm's length. Zidane is open. He talks to everyone. He jokes. He's warm before he's cool. | Zidane chatting to townsfolk |
 | He was found as a child and raised by Baku, the boss of Tantalus. All he remembers of where he came from is a dream of a blue light. | Baku, the hideout · 🎴 #13 |
 | His line, the one the whole game rests on: "You don't need a reason to help people." | Gold quote · 🎴 #14 |
@@ -268,6 +277,9 @@ The video's spine. Each chapter takes one of these and lets the game answer it.
 | He's drawn like the black mage from the very first Final Fantasy: pointed hat, shadowed face, two glowing eyes. The series' oldest symbol of magic. And the game asks: what if that little figure had feelings? | Vivi's face under the hat |
 | He thinks he's a boy raised by his grandpa, Quan. Then in Dali he finds a factory turning out black mages that look exactly like him. Weapons, made with Mist, built by Kuja for Queen Brahne. And they don't last. Most of them stop after about a year. | Dali factory, black mages marching · 🎴 #20 #22 |
 | Imagine learning that. That you were made. That you have an end date. That you might not be a person at all. | Vivi alone on a hill at night |
+| Here's something most players never realise. The game's calendar puts Vivi's making in the middle of the year before the story starts. He's about six months old. The whole journey, every battle, every question about existence, is lived by someone who has barely been alive at all. | Text card: "Six months old" |
+| And how did a Qu end up raising him? If you follow Vivi to Quan's Dwelling, a small, easy-to-miss cave near Treno, he tells you. Quan was trying to catch the Mist itself, to taste it, and pulled out a little black mage instead. | Quan's Dwelling |
+| For the Qu, eating is how you understand the world. Quan thought about eating him. He decided it was too much trouble, and raised him instead. A people who learn everything by consuming it, and the one thing Quan chose to know by loving it instead. The story goes that his own people turned their backs on him for it. | Vivi in the cave, alone |
 | His word is sorrow. | Word card · 🎴 #23 |
 | And his question is the most honest one in the game: "How do you prove that you exist...? Maybe we don't exist..." | Gold quote · 🎴 #24 |
 | Centuries ago, Descartes tried to doubt everything, and found the one thing he couldn't doubt: the fact that he was doubting. I think, therefore I am. Vivi's question answers itself. Something that can wonder whether it exists, does. | Text on screen: "I think, therefore I am" |
@@ -276,6 +288,7 @@ The video's spine. Each chapter takes one of these and lets the game answer it.
 | And slowly Vivi's question changes. Not "am I real?", but "what will I do with the time I have?" | Vivi in battle |
 | In the ending we hear him say goodbye. He's thankful. His memories will drift up into the sky. And we see his children, small black mages carrying him forward. | Ending monologue, the little mages |
 | His sorrow never becomes bitterness. It becomes gratitude. He was made, and he stopped. But he existed. Everyone who met him knows it. That's how you prove it. | Long hold, music only |
+| And then there's his name. Vivi. In Spanish, viví means "I lived." In a game called Why Live, the little mage who asks whether he exists carries the answer in his own name, in the past tense. | Text card: "Viví · I lived" |
 
 #### Quina
 
@@ -307,9 +320,12 @@ The video's spine. Each chapter takes one of these and lets the game answer it.
 | Outside the castle she picks a new name, Dagger, from a knife, because she wants to sound like a normal person. | Naming scene |
 | But she isn't who she thinks she is either. She was born Sarah, in Madain Sari. When the eye appeared, she and her mother escaped by boat through a storm, and her mother didn't survive. The King and Queen of Alexandria had just lost their own daughter, and they raised Sarah as Garnet. | The Eye, storm at sea, the royal family |
 | Three names. A summoner, a princess, a girl who wants to be ordinary. | Sarah · Garnet · Dagger · 🎴 #33 |
+| Even her first name has a history. Sarah is the name of the princess in the very first Final Fantasy, the one Garland kidnaps in the opening quest. We'll come back to that. | FF I's Princess Sarah, then Garnet · 🎴 tag: FF I |
 | Her word is devotion. To her people, to her duty, to a mother who no longer deserves it. | Word card · 🎴 #34 |
 | Philosophers have long asked what the self is underneath its roles. If you take away the title, the name and the duty, is anyone left? Garnet has to find out. | Garnet praying in the chapel |
 | Her eidolons are torn out of her. Her mother dies in her arms. Alexandria burns. And she loses her voice. She doesn't speak because she doesn't know who she's supposed to be speaking as. | Bahamut over Alexandria, Garnet silent |
+| And there's a detail almost no one notices. In this game, each eidolon is tied to a gem. Shiva to an opal, Ifrit to a topaz, Atomos to an amethyst. And Bahamut, the dragon that kills Brahne on the beach, is tied to a garnet. The queen tore the eidolons out of her daughter, and the one bound to her daughter's name is the one that ends her. | Text card: the eidolon gems, Garnet last |
+| Even the royal family's name, Alexandros, is a quiet promise. Alexander, the holy guardian sleeping under the castle, is the kingdom's namesake. When the Invincible destroys Alexander, Alexandria loses the thing it was named for. | Alexander, then its destruction |
 | Then she cuts her hair. Not to become someone new, but to stop letting others decide who she is. | The hair-cutting scene |
 | Her line: "Someday I will be Queen, but I will always be myself." | Gold quote · 🎴 #35 |
 | That's devotion done right: giving yourself to something without giving yourself away. By the end she is Queen Garnet, and she chose it. | Coronation |
@@ -323,7 +339,7 @@ The video's spine. Each chapter takes one of these and lets the game answer it.
 | She's the last summoner still living in the village, keeping watch over the Eidolon Wall. Her word is solitude. | Word card · 🎴 #37 |
 | And under all the bossiness, one line: "I don't wanna be alone anymore..." | Gold quote · 🎴 #38 |
 | Aristotle called people social animals. Someone who lives entirely alone, he said, is either a beast or a god. Eiko is neither. She's a child, and she can't become herself without someone to become herself with. | Eiko alone at the Eidolon Wall |
-| When Kuja tries to take her eidolons, her moogle friend Mog reveals she was an eidolon all along, Madeen, protecting her. She was never as alone as she thought. | Mog becoming Madeen · 🎴 #39 |
+| When Kuja tries to take her eidolons, her moogle friend Mog reveals she was an eidolon all along, Madeen, protecting her. She was never as alone as she thought. Madeen's name echoes Maduin, the esper father of Terra in Final Fantasy VI: another eidolon who stayed close to protect a child. | Mog becoming Madeen · 🎴 #39 |
 | And in the ending, Regent Cid and his wife Hilda adopt her. The girl who had no family gets one. Found, not born. | Lindblum, Cid and Hilda · 🎴 #40 |
 | And in the very last moments of the game, she calls them mother and father. Cid can hardly believe what he's heard, and he's overjoyed. The girl who lived alone with the moogles, who once said she didn't want to be alone anymore, finally gets to say those words to someone. And a man who spent part of this story turned into a bug gets to hear them. Her solitude ends there. | Eiko with Cid and Hilda in the ending |
 | Two summoners. One so devoted to everyone else she nearly lost herself. One so alone she had no one to be devoted to. Both end up choosing who they are. | Garnet and Eiko side by side |
@@ -440,11 +456,61 @@ The video's spine. Each chapter takes one of these and lets the game answer it.
 | Notice that. The heroes begin the game on a stage, performing a play. Kuja treats the whole world as his stage, with everyone else as his cast. | The Prima Vista stage, then Kuja above Burmecia |
 | Then, on Terra, Garland tells him the truth. Kuja was made with a limit, to last only as long as he was useful. Now that Zidane exists, his time is almost up. | Kuja learning the truth |
 | It's the same thing Vivi learned. Vivi answered it by living. Kuja answers it by deciding that if he has to die, everything dies with him. | Split screen: Vivi and Kuja |
+| Look at how close they are. Both made by someone else. Both given a short life. Both learn it from the person who made them. The only difference between Vivi and Kuja is what they did next. That's the most hopeful and the most frightening thing in the game. | Text card: "Same question. Different answer." |
 
 ---
 
-### Chapter XII · Why Live?
-- **Title card:** "XII · Why Live?" · 🎴 new
+### Chapter XII · Hidden in Plain Sight
+- **Title card:** "XII · Hidden in Plain Sight" · 🎴 new
+- **Music:** Lumen, then Drift
+- **Question:** what is the game hiding in its details?
+- **Length:** about 6 min
+
+| Voice | Visuals |
+|---|---|
+| Some of the deepest ideas in Final Fantasy IX aren't in the story at all. They're hidden in mechanics most players rush past. | The menu, slowly |
+| On the Lost Continent there's a castle called Ipsen's Castle, where everything is upside down. Inside it, your weapons work in reverse. The weaker the weapon, the more damage it does. Your strongest sword barely scratches anything. | Ipsen's Castle, a weak weapon dealing big damage · 🎴 new lower third |
+| It's played as a puzzle, but think about where it sits: on the road to Terra, the world built by Garland, who believed only power and purpose matter. Right before you get there, the game makes weakness into strength. The last shall be first. | Text card: "The weakest is the strongest" |
+| Then there's the friendly monsters. All over the world, you'll meet monsters that don't want to fight. A Mu, a Ghost, a Yeti, a Garuda. They just want a gift: some ore, an emerald, a diamond. Give it, and they thank you and leave. | Friendly monster encounters |
+| Most players skip them. But help all of them, ending with Yan on Vile Island, and something changes far away. In the Chocobo's Air Garden hides the game's strongest optional boss, Ozma, a sphere of darkness. | Yan, then Ozma · 🎴 new lower third |
+| Normally Ozma floats out of reach, and only magic and ranged attacks can hit it. It drinks in shadow. After you've been kind to every friendly monster, your attacks can reach it, and shadow hurts it instead of healing it. | Ozma battle, before and after |
+| Read that again. Being kind to strangers who asked for nothing but a gift is what weakens the darkness. The game wrote its whole philosophy into a hidden boss fight. | Hold on Ozma |
+| Then the Mist. When the Iifa Tree stops and the Mist starts to fade, the airships that ran on it start to die. So Regent Cid takes apart his old ship and builds a new one, the Hilda Garde III, on steam. | Cid's workshop, the Hilda Garde III · 🎴 new lower third |
+| Remember: the Mist was the souls of Gaia's dead. When the dead are finally allowed to go home, the living have to find their own power. Progress that doesn't run on what it refused to let go. | The new airship taking off |
+| And look closely at Terran buildings. Eyes. Eyes carved into doors, walls and machines. The Invincible itself is a great eye in the sky, and it was the Eye that appeared over Madain Sari the night it fell. In Memoria you even see it again, hanging over the town it was about to destroy. | Terran eye carvings, the Invincible, Memoria's Eye |
+| Terra is a world of watchers. It observes, measures and harvests. Gaia is a world of people who live. The whole conflict, in one image: those who watch life, and those who live it. | Text card: "Watchers and the living" |
+| There's even a trace of the game that almost was. According to the official 25th anniversary Ultimania, the final boss was first meant to be Hades, a king of the underworld. You can still find him as an optional boss, and the final arena still has eyes on its walls. | Text card: "Hades was meant to be last" · Hades |
+| They swapped a god of the dead for something stranger: not a ruler of death, but nothingness itself. We'll meet it in the last chapter. | Fade |
+
+---
+
+### Chapter XIII · The Game That Remembers
+- **Title card:** "XIII · The Game That Remembers" · 🎴 new
+- **Music:** Old Runes, then 🎵 Gaia Waltz for the song
+- **Question:** what does the game remember?
+- **Length:** about 6 min
+
+| Voice | Visuals |
+|---|---|
+| Remember: this was the last Final Fantasy of its era. And it's built, from top to bottom, out of memories of the games before it. | Series logos I to VIII |
+| The very first Final Fantasy begins with a knight named Garland kidnapping Princess Sarah of Cornelia. Final Fantasy IX begins with a kidnapping of a princess whose real name is Sarah, and its villain is named Garland. The play in the opening is about a princess named Cornelia. | FF I's opening, then the Prima Vista · 🎴 tag: FF I |
+| But it flips the story. In Final Fantasy I, the princess is a prize to be rescued. In IX, she asks to be taken. She isn't saved. She escapes. | Garnet asking Zidane to kidnap her |
+| The four fiends of Final Fantasy I, the Lich, Marilith, Kraken and Tiamat, appear in Memoria. Garland's castle is called Pandemonium, the name of the final dungeon in Final Fantasy II. The mirrors you place to open the way to Terra are Doga's Artifact and Une's Mirror, the names of the two sages in Final Fantasy III, and they play their theme. | The four fiends in Memoria, Pandemonium, the mirrors · 🎴 tags: FF I, II, III |
+| Even the default party is Final Fantasy I's: a thief, a fighter, a black mage and a white mage. Zidane, Steiner, Vivi and Garnet. | The four of them side by side |
+| And Memoria itself, the final dungeon, is a place made of memories. It walks you back through the planet's past to its origin, to a single crystal. A crystal is where Final Fantasy began. | Memoria, the Crystal World |
+| So the series, at the end of an era, goes back through its own memory to the first crystal before it moves on. That's what Vivi does too. And Freya. And Garnet. Remember, then go forward. | Text card: "A series remembering itself" |
+| The game remembers older stories too. The playwright of I Want to Be Your Canary is Lord Avon, a nod to Shakespeare, the Bard of Avon. In the play, King Leo echoes King Lear, and Princess Cornelia echoes Lear's daughter Cordelia. There's a Puck, like the fairy in A Midsummer Night's Dream, and a Cinna, a name from Julius Caesar. | Text card: "Lord Avon" · the play's cast |
+| The story of the play, two lovers kept apart by their families, is Romeo and Juliet. A tragedy. And in the English version, Marcus even promises, "No cloud, no squall shall hinder us," a wink at the heroes of VII and VIII that only exists in translation. | The balcony scene on the Prima Vista |
+| Here's what's easy to miss. Shakespeare's lovers die. Final Fantasy IX stages that tragedy in its first hour, and spends the rest of the game rewriting it. At the end, Zidane steps into the play in Marcus's place, and the lovers live. | Zidane in costume at the ending |
+| And then there's the song. Melodies of Life is made from two tunes you hear all game: the world map theme, the music of travelling, and the lullaby Garnet sings, a song from her childhood in Madain Sari. | The world map, then Garnet singing on the dock |
+| The journey, and the home you came from, woven into one song. | Text card: "The journey and the home" |
+| Its Japanese lyrics were written by the game's director, Hiroyuki Ito, under the name Shiomi. The man who built this world also wrote its last words, sung by Emiko Shiratori over the credits. And they're about memory: about a song, and a life, carried on by whoever remembers it. | The credits, the song playing |
+| Freya said to be forgotten is worse than death. The game's answer is in its closing song. You aren't forgotten while someone still sings you. | Gold quote · 🎴 #53 |
+
+---
+
+### Chapter XIV · Why Live?
+- **Title card:** "XIV · Why Live?" · 🎴 new
 - **Music:** Old Runes, silence for Necron, then 🎵 Gaia Waltz from the party's answer to the end
 - **Question:** why live, when everything ends?
 - **Length:** about 5 min
@@ -453,7 +519,8 @@ The video's spine. Each chapter takes one of these and lets the game answer it.
 |---|---|
 | Kuja destroys Terra and goes to the Crystal World to destroy the source of all life. And when he reaches for the crystal, something answers. | The Crystal World · 🎴 #64 |
 | Necron. | Necron · 🎴 #65 |
-| Necron isn't a person. It's what appears when living things wish for oblivion. | Word card · 🎴 #66 |
+| Necron isn't a person. In Japanese it isn't even called Necron. Its name is Eien no Yami: Eternal Darkness. | Word card · 🎴 #66 |
+| The official Ultimania says it was awakened by Kuja's fear, despair and hatred, at the moment he learned he would die. It's what appears when a living thing wishes for oblivion. | Text card: "Eternal Darkness" |
 | Its argument: everything that lives fears death, so wouldn't it be kinder if nothing existed at all? | Necron's speech on screen · 🎴 #67 |
 | That's the question from the start of this video. And it's a real philosophical position. Some thinkers have argued that since all life involves suffering and loss, it would be better never to exist. Necron is that idea, given a body. | Hold on Necron |
 | Philosophers have answered it in many ways. Epicurus said death is nothing to us, because where death is, we are not. Heidegger said that knowing we'll die is what makes our choices matter. And Camus imagined Sisyphus, pushing his rock up the hill forever, and said we must imagine him happy. | Text on screen: the three lines, one by one |
@@ -462,6 +529,9 @@ The video's spine. Each chapter takes one of these and lets the game answer it.
 | And Kuja, dying under the Iifa Tree, finally understands. He uses the last of his strength to send the others to safety. He helps. His last act is the one thing that matters most in this game: helping someone, without needing a reason. | Kuja in the roots, Zidane holding him |
 | Look at the world afterwards. The Iifa Tree is gone. The Mist is gone. Gaia's souls can go home again. The world isn't stuck anymore. | Clear skies, no Mist |
 | And the last scene is a play. The same play, in the same theatre, where it all began. Zidane walks onto the stage, and Queen Garnet runs down the steps to meet him. | The ending embrace |
+| And notice what the ending is. A repetition. The same play, the same theatre, the same lovers, performed again. | The stage, then the opening scene side by side |
+| Nietzsche imagined a demon who tells you that you'll live your whole life again, exactly the same, every joy and every pain, forever. He said the test of a life is whether you'd curse that demon, or call it divine. | Text card: "Would you live it again?" |
+| Necron offers nothing, forever. Nietzsche's demon offers everything, again. Final Fantasy IX ends by staging its beginning one more time, and this time everyone is glad to be there. | The audience cheering |
 | It begins with a story about lovers kept apart by duty, and ends with two people choosing each other anyway. That's the whole game's answer. We don't get to choose how long. We get to choose what we do with it. | Hold on the embrace, music swells |
 
 ---
@@ -504,7 +574,9 @@ The video's spine. Each chapter takes one of these and lets the game answer it.
 | | IX · The Ties That Hold |
 | | X · How the Game Thinks |
 | | XI · The Mirrors |
-| | XII · Why Live? |
+| | XII · Hidden in Plain Sight |
+| | XIII · The Game That Remembers |
+| | XIV · Why Live? |
 | | Outro |
 
 - **Shorts to cut:**
@@ -512,6 +584,10 @@ The video's spine. Each chapter takes one of these and lets the game answer it.
   - Vivi and Descartes (Chapter VI)
   - Freya and Locke (Chapter VIII)
   - Vivi and Steiner's Magic Sword (Chapter IX)
+  - Vivi's name means "I lived" (Chapter VI)
+  - The friendly monsters and Ozma (Chapter XII)
+  - Bahamut's garnet (Chapter VII)
+  - Final Fantasy IX is Final Fantasy I, flipped (Chapter XIII)
 
 ---
 
@@ -537,22 +613,36 @@ The video's spine. Each chapter takes one of these and lets the game answer it.
   - [Hiroyuki Ito on returning to the roots, Siliconera](https://www.siliconera.com/final-fantasy-ix-director-hiroyuki-ito-talks-about-the-theme-of-returning-to-roots/)
   - [FF IX 20th anniversary interviews, Final Fantasy Portal Site](https://na.finalfantasy.com/topics/191)
   - [The team's move to Hawaii, GamesRadar](https://www.gamesradar.com/games/final-fantasy/square-had-a-kind-of-recklessness-at-that-time-during-final-fantasy-9s-development-the-team-moved-to-hawaii-without-a-solid-plan-and-some-even-splashed-out-on-themed-license-plates)
-  - [Music of Final Fantasy IX, Wikipedia](https://en.wikipedia.org/wiki/Music_of_Final_Fantasy_IX)
+  - [Music of Final Fantasy IX, Wikipedia](https://en.wikipedia.org/wiki/Music_of_Final_Fantasy_IX): Uematsu's trip to Europe, Melodies of Life's two themes, lyrics by Ito
+  - [Hades as the intended final boss, Softpedia, on the 25th Anniversary Ultimania](https://games.softpedia.com/blog/Final-Fantasy-IX-Concept-Art-Reveals-Hades-Was-Intended-as-Final-Boss-412727.shtml)
 - **Reference:**
   - [Final Fantasy IX characters, Final Fantasy Wiki](https://finalfantasy.fandom.com/wiki/Final_Fantasy_IX_characters): the eight words and quotes
   - [Characters of Final Fantasy IX, Wikipedia](https://en.wikipedia.org/wiki/Characters_of_Final_Fantasy_IX)
+  - [Necron, Final Fantasy Wiki](https://finalfantasy.fandom.com/wiki/Necron): Eternal Darkness, the Ultimania's account
+  - [Shout-outs in Final Fantasy IX, TV Tropes](https://tvtropes.org/pmwiki/pmwiki.php/ShoutOut/FinalFantasyIX): FF I to III links, Lord Avon, King Leo, Cornelia
+  - ["No cloud, no squall", Legends of Localization](https://legendsoflocalization.com/articles/ff9-cloud-squall/)
+  - [Friendly monsters and Ozma, Caves of Narshe](https://ftp.cavesofnarshe.com/ff9/friendly-monsters.php)
+  - [Eidolon jewels, Jegged](https://jegged.com/Games/Final-Fantasy-IX/Equipment/Jewels.html)
+  - [Ipsen's Castle, Gamer Guides](https://gamerguides.com/final-fantasy-ix/guide/walkthrough/disc-3/ipsen-s-castle)
+  - [Vivi facts, Game Rant](https://gamerant.com/final-fantasy-9-vivi-things-didnt-know/): his name, his age, Quan
 - **Philosophy, as used here:**
   - Descartes, *Meditations* and "I think, therefore I am" (Vivi)
-  - Epicurus, *Letter to Menoeceus*: pleasure and "death is nothing to us" (Quina, Chapter XII)
+  - Epicurus, *Letter to Menoeceus*: pleasure and "death is nothing to us" (Quina, Chapter XIV)
   - Sartre, "existence precedes essence" (Zidane)
   - Aristotle, *Politics* (people as social animals, Eiko) and purpose, or telos (Garland)
   - Locke, *An Essay Concerning Human Understanding*: memory and personal identity (Freya)
-  - Heidegger, being-toward-death (Chapter XII)
-  - Camus, *The Myth of Sisyphus* (Chapter XII)
+  - Heidegger, being-toward-death (Chapter XIV)
+  - Camus, *The Myth of Sisyphus* (Chapter XIV)
+  - Nietzsche, *The Gay Science*: eternal recurrence (Chapter XIV)
+  - The Tantalus myth (Chapter V) and "the last shall be first" (Chapter XII)
+  - Shakespeare: *Romeo and Juliet*, *King Lear*, *A Midsummer Night's Dream*, *Julius Caesar* (Chapter XIII)
 - **Confidence notes:**
   - **Canon:** the world's history, the Iifa Tree and Mist, Genomes, the eidolons and summoners, Kuja's lifespan, Zidane's origin, Garnet as Sarah, Mog as Madeen, the plot order, the ending
   - **Reported by the developers or the press:** the "return to the roots" theme, development in Hawaii, Uematsu naming it among his favourite scores
   - **Our reading, not canon:** the words for Beatrix and the villains, every philosophical link, "the further you travel, the further back in time you go", "family by choice holds"
+  - **Hidden details, checked against guides:** the gem for each eidolon, the friendly monsters' effect on Ozma, reversed weapons in Ipsen's Castle, the FF I to III references, Hades in the Ultimania, Ito writing the lyrics
+  - **Check against your capture:** Quan's Dwelling (Quan fishing for the Mist, deciding not to eat Vivi), the steam-powered Hilda Garde III, the Eye over Madain Sari as the Invincible
+  - **Our reading, not canon (new):** Tantalus as a myth reference, Bahamut's garnet as meaningful, Ipsen's Castle and Ozma as philosophy, "watchers and the living", the ending as eternal recurrence
   - **Paraphrased, so check against your capture:** Vivi's ending monologue, Necron's speech, Fratley's ending line
 
 ---
@@ -562,7 +652,27 @@ The video's spine. Each chapter takes one of these and lets the game answer it.
 - **Reused as they are:** every word card, quote card, trio card and grid card, and every existing lower third
 - **To re-render:** the six existing chapter cards, with their new numerals and titles
 - **New, rendered after you approve:**
-  - **Chapter cards:** I, II, III, IV, IX, X and XII
+  - **Chapter cards:** I, II, III, IV, IX, X, XII, XIII and XIV
   - **Disc sub-cards:** Disc 1 to Disc 4
   - **Lower thirds:** Mist Continent, Alexandria, Lindblum, Treno, Dali, Outer Continent, Conde Petie, Forgotten Continent, Lost Continent, Eidolons, The Invincible, Bran Bal, Memoria, I Want to Be Your Canary, Magic Sword, Active Time Event, Trance, Mognet, Tetra Master
   - **Philosophy text cards:** "Returning to the roots" · "Existence precedes essence" · "I think, therefore I am" · "Knowledge through experience" · "Death is nothing to us" · "Being-toward-death" · "One must imagine Sisyphus happy"
+  - **New for the deeper edition:** text cards "Two weeks in Europe" · "The last one before everything changed" · "Tantalus" · "Six months old" · "Viví · I lived" · the eidolon gems · "Same question. Different answer." · "The weakest is the strongest" · "Watchers and the living" · "Hades was meant to be last" · "A series remembering itself" · "Lord Avon" · "The journey and the home" · "Eternal Darkness" · "Would you live it again?"; lower thirds Ipsen's Castle, Ozma, Hilda Garde III, Quan's Dwelling; tag card FF I
+
+---
+
+## 12. Changes
+- **19 Dec 2026: deeper edition** (asked for: aspects nobody thinks of, as deep as possible)
+  - **Two new chapters:**
+    - XII · Hidden in Plain Sight: Ipsen's Castle reversing weapon strength, the friendly monsters weakening Ozma, the Mist giving way to steam, the eye motif on Terran buildings, Hades as the original final boss
+    - XIII · The Game That Remembers: FF IX as FF I flipped (Garland, Princess Sarah, Cornelia), the fiends, Pandemonium and the FF III mirrors, the Shakespeare in the play (Lord Avon, King Leo, Cornelia, Puck, Cinna, Romeo and Juliet), the English-only "No cloud, no squall" line, Melodies of Life built from the travel theme and Garnet's lullaby with lyrics by director Ito
+  - **Renumbered:** Why Live? is now Chapter XIV
+  - **Added to existing chapters:**
+    - I: Uematsu's two weeks in Europe; IX as the last PlayStation Final Fantasy before the series went online
+    - III: Garland's plan has run for over 5,000 years
+    - V: the Tantalus myth behind the gang's name
+    - VI: Vivi is about six months old; Quan's Dwelling and why Quan raised him instead of eating him; Vivi's name means "I lived" in Spanish
+    - VII: Sarah is FF I's princess; Bahamut is bound to a garnet and kills Brahne; Alexandros and Alexander; Madeen echoes FF VI's Maduin
+    - XI: Vivi and Kuja as the same question with different answers
+    - XIV: Necron's Japanese name (Eternal Darkness) and the Ultimania's account of it; the ending as Nietzsche's eternal recurrence
+  - **Updated:** contents, questions table, length (about 65 min), timestamps table, Shorts list, sources and confidence notes, graphics list
+  - **Unchanged:** every character's word and quote, and all other lines
