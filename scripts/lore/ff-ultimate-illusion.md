@@ -132,6 +132,8 @@
 | Start with Cid. He first appears in Final Fantasy II, an old man who owns an airship. After that, almost every game has a Cid, and almost every Cid has something to do with flight, machines or knowledge. | Cid in II · 🎴 tag: FF II |
 | He's a grumpy engineer in IV. A scholar in V. A kind old man on a dying island in VI. A pilot who dreams of space in VII. A headmaster in VIII. A regent who's been turned into an oglop in IX. A loud captain in X. A cold scientist in XII. A brilliant inventor of rebellion in XIV. A mechanic in XV. And a man who shelters the hunted in XVI. | Cid montage, one per game |
 | Never the same face. Never the same life. And yet always, somehow, Cid. | Gold text: "Always, somehow, Cid" |
+| And in IX, Cid is given one of the tenderest moments in the whole series. At the very end, he and his wife Hilda adopt Eiko, the little summoner who was the last of her village and lived alone with the moogles. And she calls them mother and father. Cid can hardly believe it, and he's overjoyed. | Eiko with Cid and Hilda in IX's ending |
+| Hold on to that, because it might be the truest form of Cid. In world after world he builds the airships that carry people home. In IX, he becomes the home. | Gold text: "He becomes the home" |
 | Then there are Biggs and Wedge, two names borrowed from Star Wars, who first walk together into the snow of Narshe in VI. They come back again and again: as soldiers, as eco-terrorists, as guards. Usually a little unlucky. Usually loyal. | Biggs and Wedge in VI, VII and X |
 | There's the chocobo and the moogle. There's Bahamut, king of dragons, who appears in almost every game. Shiva in her ice. Ifrit in his fire. Odin on his horse, cutting the world in half. | Summons montage |
 | There's the Prelude, that rising harp pattern Uematsu wrote for the first game. It plays on the title screen of most of the series. There's the crystal theme. There's the victory fanfare. The world keeps humming the same songs. | The Prelude on a harp, then the victory pose |
@@ -406,7 +408,7 @@
 | And they never do it alone. This is the other constant. The party. | Every party, posed together |
 | A thief, a little black mage, a princess and a knight. A mercenary, a sorceress and a gang of orphans. A summoner and her guardians. Four friends in a car, singing along to the radio. | IX's party, VIII's party, X's party, XV's boys |
 | Every Final Fantasy is about strangers becoming a family. That's why the campfire scenes and the quiet ship decks matter as much as the boss fights. | Camp scenes |
-| And the bonds between them carry the stories. Cloud between Aerith and Tifa, one he lost and one who remembered him when he couldn't. Squall learning, through Rinoa, that it's safe to need someone. Zidane and Garnet finding home in each other. Tidus and Yuna, a dream and a summoner, loving each other knowing it can't last. Lightning fighting for her sister Serah. Noctis, and a father who told him to walk tall. | Cloud and Tifa under the water tower, Tidus and Yuna at Macalania, Regis and Noctis |
+| And the bonds between them carry the stories. Cloud between Aerith and Tifa, one he lost and one who remembered him when he couldn't. Squall learning, through Rinoa, that it's safe to need someone. Zidane and Garnet finding home in each other. Tidus and Yuna, a dream and a summoner, loving each other knowing it can't last. Lightning fighting for her sister Serah. Eiko, the last child of Madain Sari, finally calling Cid and Hilda father and mother. Noctis, and a father who told him to walk tall. | Cloud and Tifa under the water tower, Tidus and Yuna at Macalania, Regis and Noctis |
 | These relationships are the real echoes. Names change, worlds change, but the same kinds of love come back in every dream: friendship, sacrifice, family that you choose. If anything is carried from one world to the next, it's those. | Gold text: "The same love, in every dream" |
 | Zidane says it best. You don't need a reason to help people. | Gold quote: "You don't need a reason to help people." · 🎴 #24 |
 | So why does the hero keep coming back? Because every world, in every dream, needs someone to discover who they really are. And because every world needs the people who walk beside them. | Fade on a party at night |
@@ -601,3 +603,8 @@
   - **XV (was XI):** new lines on saves, reloads and New Game Plus as player time travel, Wheeler's observer, and Penrose's cycles of time.
 - **Unchanged:** II · Echoes, XII · The Sleepers (was VIII), the intro sting and the outro.
 - **Other sections:** the questions table, contents, video card, spoilers, sources and editing timestamps were updated. The graphics list is only updated with game tags (see Graphics).
+
+### 19 Dec 2026 · Eiko, Cid and Hilda
+- **II · Echoes:** two new lines after the Cid montage. Cid and Hilda adopt Eiko in IX's ending, she calls them mother and father, and Cid becomes "the home" rather than the one who builds the airships home.
+- **XIII · A Thousand Faces:** the bonds line adds Eiko calling Cid and Hilda father and mother.
+- **Check before recording:** the exact wording of Eiko's lines in that scene (written here in my own words).
